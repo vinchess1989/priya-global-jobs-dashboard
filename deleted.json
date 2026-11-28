@@ -33828,5 +33828,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2025-12-11) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Train Performance Manager",
+    "company": "Alstom",
+    "location": "Derby, England, United Kingdom",
+    "url": "https://uk.linkedin.com/jobs/view/train-performance-manager-at-alstom-4492630345",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role is a domain-specific railway engineering position requiring extensive knowledge of railway systems and rolling stock platforms, which falls outside the candidate's core expertise in software release management, configuration management, and technical documentation.",
+    "id": "bb5102ff",
+    "source": "linkedin_uk_requirements_manager",
+    "added_at": "2026-11-29T01:57:04+02:00",
+    "posted_date": "2026-11-24",
+    "deadline": "2026-07-12",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-07-12) passed by more than 2 days and unreviewed"
   }
 ]
