@@ -1,0 +1,224 @@
+Title: Cloud & Platform Senior Lead
+Company: Cathay Pacific
+Location: Hong Kong, Hong Kong SAR
+URL: https://hk.linkedin.com/jobs/view/%E2%80%8B%E2%80%8Bcloud-platform-senior-lead%E2%80%8B-at-cathay-pacific-4496029904
+Posted: 2026-11-29
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive experience in CI/CD, cloud governance, and audit/compliance, and it is located in a target country (Hong Kong) with no US restrictions.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Cloud & Platform Senior Lead
+Cathay Pacific  Hong Kong, Hong Kong SAR
+6 hours ago   Be among the first 25 applicants
+  
+
+See who Cathay Pacific has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Role Introduction
+
+Reports to: Platform Operations Manager
+
+Lead the Cloud and Platforms team to deliver resilient, secure and highly available services across Amazon Web Services, Microsoft Azure and on‑premises platforms. You will guide resource allocation, technical direction and engineering quality to ensure platform services meet project commitments and business needs, while maintaining strong governance and compliance across all environments.
+
+You will shape the team’s technical depth through hands‑on coaching and mentoring, driving continuous improvement and capability uplift. The work spans cloud governance, infrastructure automation using Continuous Integration / Continuous Deployment and Infrastructure as Code, cloud audit preparation, risk assessment and remediation tracking. You will also serve as the escalation point for complex production, staging and test environment challenges, using your ability to break down information, assess root causes and guide technical decisions.
+
+Through close partnership with stakeholders, you will enable a Hybrid IT infrastructure that supports Cathay’s strategic technology and business roadmap. This role allows you to lead systems that keep the organisation moving forward — and help your team grow as you strengthen the foundations behind Cathay’s digital future.
+
+Key Responsibilities
+
+
+Lead the Cloud and Platforms team by allocating resources, assigning responsibilities and driving delivery across cost, quality and timelines
+Coach and mentor technical team members to uplift skills, broaden knowledge and build high‑quality engineering standards
+Engineer and operate resilient, secure and highly available cloud and on‑premises platform services using appropriate processes and tools, including CI/CD and IaC where applicable
+Establish and implement continuous improvement initiatives aligned with High Performing Team principles
+Champion technology standards and patterns across the Information Technology Department and ensure team compliance
+Define, govern and improve cloud governance standards, toolsets and best practices for unified management of cloud platforms across multi‑cloud environments
+Oversee adherence to corporate quality, security and control requirements, including leading incident and problem escalations
+Partner with stakeholders to ensure Hybrid IT infrastructure aligns with technology and business roadmaps and elicit detailed infrastructure requirements
+Analyse and reconcile complex information from multiple sources, guide design trade‑off decisions and secure sign‑off from business and Information Management stakeholders
+Provide expert technical advice on infrastructure usage, application integration and technology developments, and contribute to ITIL‑aligned process improvements
+
+
+Requirements
+
+
+Technical degree holder with at least 10 years of IT experience, including a minimum of 5 years in IT infrastructure and at least 3 years in a team management role
+Demonstrated ability to allocate work, supervise delivery and lead technical teams through effective coaching and mentoring
+Proven technical management experience across Hybrid IT environments, including public cloud infrastructure, automation using CI/CD and IaC, and associated security controls
+Strong experience in enterprise cloud governance and management, including multi‑region and multi‑cloud environments and automated toolsets for resource and environment management
+Demonstrated experience in FinOps, including budgeting, forecasting, optimisation and chargeback/showback across hybrid and multi‑cloud environments
+Hands‑on experience with CI/CD and IaC toolsets such as GitHub Enterprise, Terraform, CDK and Azure Automation
+Expertise in cloud platforms such as AWS, Azure, Alibaba Cloud or Google Cloud Platform, covering cloud networking, IAM/security controls, workload deployment and management, and cloud‑native storage and backup or recovery
+Demonstrated experience in cloud audit, risk assessment and compliance, including internal audit readiness, managing external auditors, evidence collection and remediation tracking
+Strong analytical and problem‑solving skills with the ability to make independent decisions, conduct root cause analysis, understand user behaviour and balance strategic and tactical needs; knowledge of AI Platforms & Observability is an advantage
+Knowledge of networking, storage, backup, server operating systems, middleware components and ITIL frameworks, with the ability to build cloud cost models and manage delivery teams for cloud infrastructure and application deployments
+
+
+Personal & Application Information
+
+Cathay Pacific is an Equal Opportunities Employer. Personal data provided by job applicants will be used strictly in accordance with our Applicant Personal Information Collection Statement and for recruitment purposes only. Candidates not notified within eight weeks may consider their application unsuccessful. We keep records of your data for no longer than is necessary for the purpose for which we obtained them and any other permitted linked purposes. If your application is unsuccessful, we will keep your details on file for as long as is necessary to process your application or for the purposes of further job opportunities if you agree to such longer periods.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Airlines and Aviation
+  
+
+Referrals increase your chances of interviewing at Cathay Pacific by 2x
+
+See who you know
+
+Get notified about new Platform Specialist jobs in Hong Kong, Hong Kong SAR.
+
+Sign in to create job alert
+Similar jobs
+Senior Technical Manager, Solution Architecture
+Senior Technical Manager, Solution Architecture
+The Hong Kong Jockey Club
+Sha Tin District, Hong Kong SAR
+1 week ago
+Vice President, Cloud Operations
+Vice President, Cloud Operations
+Hong Kong Exchanges and Clearing Limited (HKEX)
+Hong Kong, Hong Kong SAR
+3 weeks ago
+Manager - Platform Services & Application System
+Manager - Platform Services & Application System
+CLP
+Hong Kong SAR
+1 week ago
+Infrastructure Lead
+Infrastructure Lead
+Traze
+Hong Kong, Hong Kong SAR
+5 days ago
+Infrastructure Lead（remote available）
+Infrastructure Lead（remote available）
+Zeal Group
+Hong Kong, Hong Kong SAR
+1 week ago
+Chief Technology Officer, Asia
+Chief Technology Officer, Asia
+Louis Vuitton
+Hong Kong SAR
+3 days ago
+Show more jobs like this 
+People also viewed
+Solution Architect
+Solution Architect
+
+AXA Hong Kong and Macau
+
+Hong Kong, Hong Kong SAR
+2 months ago
+Senior Application Engineer
+Senior Application Engineer
+
+Bupa Hong Kong
+
+Hong Kong, Hong Kong SAR
+4 weeks ago
+Cloud Architect
+Cloud Architect
+
+China Mobile Hong Kong
+
+New Territories, Hong Kong SAR
+2 days ago
+Technology - Technical/ Solution Architect
+Technology - Technical/ Solution Architect
+
+Accenture
+
+Hong Kong, Hong Kong SAR
+2 months ago
+IT Operations Manager
+IT Operations Manager
+
+Lacoste
+
+Wan Chai District, Hong Kong SAR
+1 week ago
+Senior Manager, ERP, Asia
+Senior Manager, ERP, Asia
+
+Carlsberg Group
+
+Hong Kong, Hong Kong SAR
+4 days ago
+Head of Engineering
+Head of Engineering
+
+Topo Solutions - Next Level Supply Chain Platform
+
+Kwun Tong District, Hong Kong SAR
+1 week ago
+Senior Technical Project Manager
+Senior Technical Project Manager
+
+OCBC
+
+Hong Kong SAR
+2 days ago
+Director of Engineering
+Director of Engineering
+
+ioTech Solutions
+
+Hong Kong, Hong Kong SAR
+HK$1,200,000 - HK$1,800,000
+3 days ago
+Assistant Manager, Cloud Infrastructure
+Assistant Manager, Cloud Infrastructure
+
+West Kowloon Cultural District Authority
+
+Hong Kong SAR
+4 days ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
