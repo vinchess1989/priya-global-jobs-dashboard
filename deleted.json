@@ -33811,5 +33811,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": "job_descriptions/unsw_deployment_and_release_lead_565df5f2.txt",
     "deletion_reason": "Deadline (2025-12-06) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Clinical Manager",
+    "company": "Summerset Retirement Villages",
+    "location": "Blenheim, Marlborough, New Zealand",
+    "url": "https://nz.linkedin.com/jobs/view/clinical-manager-at-summerset-retirement-villages-4495234143",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires a clinical medical license (Registered Nurse) and active New Zealand Annual Practising Certificate, which the candidate does not possess.",
+    "id": "b9540eff",
+    "source": "linkedin_nz_quality_manager",
+    "added_at": "2026-11-29T01:53:40+02:00",
+    "posted_date": "2026-11-27",
+    "deadline": "2025-12-11",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2025-12-11) passed by more than 2 days and unreviewed"
   }
 ]
