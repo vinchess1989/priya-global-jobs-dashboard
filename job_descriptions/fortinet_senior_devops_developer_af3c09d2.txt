@@ -1,0 +1,292 @@
+Title: Senior DevOps Developer
+Company: Fortinet
+Location: Burnaby, British Columbia, Canada
+URL: https://ca.linkedin.com/jobs/view/senior-devops-developer-at-fortinet-4492979355
+Posted: 2026-11-22
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive experience in CI/CD pipeline ownership, DevOps automation, and release reliability in a technical, non-feature-development capacity, and it is located in a target country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Senior DevOps Developer
+Fortinet  Burnaby, British Columbia, Canada
+1 week ago  58 applicants
+  
+
+See who Fortinet has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Job Description
+
+Join Fortinet, a cybersecurity pioneer with over two decades of excellence, as we continue to shape the future of cybersecurity and redefine the intersection of networking and security. At Fortinet, our mission is to safeguard people, devices, and data everywhere.
+
+We’re seeking a Senior DevOps Developer to help modernize and scale software delivery across the Software Development Life Cycle (SDLC). This role combines strong CI/CD engineering with practical application of Generative AI to reduce repetitive engineering work, improve build and test efficiency, accelerate issue diagnosis, and strengthen software quality and security. You’ll design and optimize GitLab CI/CD pipelines, build automation and AI-assisted engineering workflows, and partner with development, QA, security, and infrastructure teams to bring measurable improvements to developer productivity and release reliability.
+
+What You’ll Do AI-Driven DevOps & Engineering
+
+
+Design, develop, and maintain GitLab CI/CD pipelines that automate build, test, code quality, security scanning, and deployment processes across the SDLC.
+Develop and integrate AI-enabled workflows into CI/CD and developer tooling, including AI-assisted code review, test-case generation, build-log analysis, failure triage, and troubleshooting.
+Build automation services and reusable pipeline templates that use APIs, scripting, and AI capabilities to reduce manual effort, improve developer productivity, and standardize software delivery.
+Evaluate and integrate Generative AI tools, models, and services into engineering workflows; create practical prototypes and take successful solutions toward production use.
+Improve the reliability, efficiency, and security of AI-assisted workflows through validation, human review, access controls, secrets management, and appropriate handling of source code and engineering data.
+Analyze CI/CD performance and recurring failures, identify opportunities for automation, and measure improvements such as reduced diagnosis time, shorter feedback loops, and fewer repetitive manual tasks.
+Collaborate with development, infrastructure, and security teams to identify SDLC pain points and deliver AI-enabled solutions that improve software quality and release outcomes.
+
+
+What We’re Looking For
+
+Software Engineering & AI
+
+
+5+ years of software engineering experience with strong proficiency in Python, Go, or similar languages.
+Hands-on experience designing CI/CD pipelines, using Docker or other container technologies, and writing Python/Bash automation scripts.
+Experience integrating APIs and building automation or internal developer tools; understanding system design, databases, and distributed systems.
+Practical familiarity with Generative AI or LLM-based applications, such as API integration, prompt design, structured-output workflows, or AI-assisted developer tools. Candidates who can demonstrate relevant projects are encouraged to apply.
+Ability to assess AI-generated output critically, validate results, and design workflows that keep engineers accountable for consequential code and release decisions.
+
+
+DevOps & Operations Mindset
+
+
+Experience deploying and maintaining production systems, CI/CD pipelines, automated testing, and deployment strategies.
+Strong debugging skills, including analyzing logs, diagnosing build and deployment failures, and implementing durable fixes.
+
+
+Cybersecurity & Responsible AI
+
+
+Understanding of secure coding practices, including input validation, authentication, and authorization.
+Experience with secrets management, API key rotation, and secure credential handling in production environments.
+Awareness of security, privacy, and governance considerations when integrating AI services with source code, build logs, artifacts, and internal engineering systems.
+
+
+Working Style
+
+
+Pragmatic and results-driven, with a focus on working solutions and measurable outcomes.
+Take ownership of problems end-to-end and work effectively across engineering, QA, security, and infrastructure teams.
+Curious and adaptable, willing to experiment with emerging AI capabilities while applying sound engineering judgment.
+
+
+Nice to Have
+
+
+Experience with GitLab environments, including runners, pipelines, and administration.
+Experience with AI-assisted code review, automated test generation, intelligent log analysis, developer productivity tooling, or AI-based incident triage.
+Experience with LLM APIs, evaluation techniques, or workflow orchestration.
+
+
+About Our Team
+
+Join a collaborative DevOps team working with global customers, internal engineering teams, and product development groups. We focus on continuous improvement, innovation, and secure, reliable software delivery. The team is exploring practical ways to apply AI to engineering challenges, reduce repetitive work, and improve the developer experience while maintaining Fortinet’s standards for security and quality.
+
+Why Join Us
+
+Help shape how AI is applied to real-world software engineering at scale. You’ll work at the intersection of DevOps automation, developer productivity, and cybersecurity, turning emerging AI capabilities into practical tools and workflows that help engineering teams deliver secure, high-quality software more efficiently. We encourage candidates from all backgrounds and identities to apply and offer a supportive work environment and a competitive Total Rewards package.
+
+The Canada base salary range for this full-time position is expected to be between $112,000- $137,000 annually. Wage ranges are based on various factors including the labour market, job type, and job level. Exact salary offers will be determined by factors such as the candidate’s subject knowledge, skill level, qualifications, and experience.
+
+Fortinet strives to provide you and your family with a comprehensive benefits package. Benefits eligibility starts on your first day of hire and comprises of 100% company paid medical, dental, and vision coverage, including a Health Spending Account and a Personal Spending Account that gives you flexibility to spend where you need it the most. Our Employee & Family Assistance Plan (EFAP) offers you and your family access to various services like counseling, legal advice, mental health resources etc. We also provide critical illness, disability, and life insurance, as well as a Group Registered Retirement Savings Plan (RRSP) with a company match to help you save faster for retirement. We offer competitive Paid Time Off and flexible leave policies, including paid health days, to help you take care of yourself and your family members.
+
+All roles are eligible to participate in the Fortinet equity program. Bonus eligibility is reviewed at time of hire and annually at the Company’s discretion.
+
+About Us
+
+Fortinet (NASDAQ: FTNT) secures the largest enterprise, service provider, and government organizations around the world. Fortinet empowers its customers with intelligent, seamless protection across the expanding attack surface and the power to take on ever-increasing performance requirements of the borderless network - today and into the future. Only the Fortinet Security Fabric architecture can deliver security without compromise to address the most critical security challenges, whether in networked, application, cloud or mobile environments. Fortinet ranks number one in the most security appliances shipped worldwide and more than 500,000 customers trust Fortinet to protect their businesses.
+
+We are committed to providing reasonable accommodations for all qualified individuals with disabilities. If you require assistance or accommodation due to a disability, please contact us at accommodations@fortinet.com.
+
+Fortinet is an equal opportunity employer. We value diversity in our company, and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, age, military/veteran status or any other applicable legally protected characteristics in the location in which the candidate is applying.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Computer and Network Security
+  
+
+Referrals increase your chances of interviewing at Fortinet by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Jobs
+Firewall Engineer jobs
+Senior DevOps Developer
+Similar jobs
+Senior DevOps Engineer
+Senior DevOps Engineer
+Pixieset
+Vancouver, British Columbia, Canada
+3 days ago
+DevOps Specialist
+DevOps Specialist
+Vancouver Coastal Health
+Vancouver, British Columbia, Canada
+2 months ago
+Senior DevOps Developer
+Senior DevOps Developer
+Fortinet
+Burnaby, British Columbia, Canada
+2 days ago
+SRE Specialist/DevOps Developer
+SRE Specialist/DevOps Developer
+Fortinet
+Burnaby, British Columbia, Canada
+6 months ago
+Senior Software Engineer (Devops)
+Senior Software Engineer (Devops)
+Electronic Arts (EA)
+Vancouver, British Columbia, Canada
+1 week ago
+Senior Software Engineer, DevOps & Security
+Senior Software Engineer, DevOps & Security
+Toast
+Vancouver, British Columbia, Canada
+$140,000 - $230,000
+2 months ago
+Show more jobs like this 
+People also viewed
+Principal DevSecOps Developer
+Principal DevSecOps Developer
+
+Upgrade, Inc.
+
+Vancouver, British Columbia, Canada
+3 weeks ago
+Senior Site Reliability Engineer
+Senior Site Reliability Engineer
+
+Walt Disney Animation Studios
+
+Vancouver, British Columbia, Canada
+1 month ago
+Staff CloudOps Developer
+Staff CloudOps Developer
+
+Corpay
+
+Vancouver, British Columbia, Canada
+1 week ago
+Infrastructure Engineer
+Infrastructure Engineer
+
+People Culture Talent
+
+Vancouver, British Columbia, Canada
+2 months ago
+Platform Engineering Analyst
+Platform Engineering Analyst
+
+The University of British Columbia
+
+Vancouver, British Columbia, Canada
+1 week ago
+System Development Engineer II
+System Development Engineer II
+
+Motorola Solutions
+
+Greater Vancouver Metropolitan Area
+4 hours ago
+Senior AI Platform Engineer
+Senior AI Platform Engineer
+
+Cactus Club Cafe
+
+Vancouver, British Columbia, Canada
+CA$170,000 - CA$195,000
+3 weeks ago
+Senior Software Developer
+Senior Software Developer
+
+Autodesk
+
+Vancouver, British Columbia, Canada
+3 days ago
+Infrastructure Software Engineer
+Infrastructure Software Engineer
+
+Connor, Clark & Lunn Investment Management (CC&L)
+
+Vancouver, British Columbia, Canada
+3 days ago
+Site Reliability Engineer
+Site Reliability Engineer
+
+PayByPhone
+
+Vancouver, British Columbia, Canada
+6 days ago
+Similar Searches
+Firewall Engineer jobs
+461 open jobs
+Senior Network Security Engineer jobs
+243 open jobs
+Channel Account Manager jobs
+1,471 open jobs
+Network Security Engineer jobs
+1,290 open jobs
+Network Development Engineer jobs
+13,965 open jobs
+Senior Network Architect jobs
+344 open jobs
+Network Security Administrator jobs
+499 open jobs
+Senior Network Engineer jobs
+1,069 open jobs
+Distribution Account Manager jobs
+145 open jobs
+Embedded System Developer jobs
+328 open jobs
+Regional Account Manager jobs
+1,131 open jobs
+Technical Marketing Engineer jobs
+196 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Fortinet
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
