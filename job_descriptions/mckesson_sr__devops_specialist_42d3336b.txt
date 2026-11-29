@@ -1,0 +1,321 @@
+Title: Sr. DevOps Specialist
+Company: McKesson
+Location: Mississauga, Ontario, Canada
+URL: https://ca.linkedin.com/jobs/view/sr-devops-specialist-at-mckesson-4496079352
+Posted: 2026-11-30
+Deadline: N/A
+Reason: The role is a strong match for her DevOps, CI/CD, and configuration management expertise in a regulated healthcare environment, and it is located in Canada, which is a target country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Sr. DevOps Specialist
+McKesson  Mississauga, Ontario, Canada
+11 hours ago  29 applicants
+  
+
+See who McKesson has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+McKesson is an impact-driven, Fortune 10 company that touches virtually every aspect of healthcare. We are known for delivering insights, products, and services that make quality care more accessible and affordable. Here, we focus on the health, happiness, and well-being of you and those we serve – we care.
+
+What you do at McKesson matters. We foster a culture where you can grow, make an impact, and are empowered to bring new ideas. Together, we thrive as we shape the future of health for patients, our communities, and our people. If you want to be part of tomorrow’s health today, we want to hear from you.
+
+Job Summary
+
+ABOUT THE ROLE
+
+McKesson is seeking a Sr. Cloud Operations professional with strong DevOps and cloud automation expertise to provide technical leadership across cloud infrastructure, platform engineering, automation, and operational excellence.
+
+This role is responsible for designing, automating, securing, and operating enterprise cloud platforms with a primary focus on Azure, secondary support for GCP, and working knowledge of AWS.
+
+The ideal candidate combines strong Infrastructure as Code, CI/CD, automation, and platform engineering expertise with mature IT operations and reliability practices, enabling highly available, secure, scalable, and repeatable cloud services. This role partners with engineering, security, operations, and vendor teams to increase automation, reduce manual operational effort, improve reliability, and establish repeatable cloud platform engineering practices.
+
+What You'll Do
+
+
+Design, implement, and support Azure-based cloud platforms, with secondary responsibilities across GCP and AWS environments.
+Build reusable platform capabilities that enable consistent, secure, and repeatable deployment and management of cloud infrastructure.
+Build and maintain enterprise Infrastructure as Code solutions using Terraform, including reusable modules, patterns, and standards for Azure and GCP.
+Build and maintain configuration-management and automation capabilities using Ansible.
+Develop automation using Python, PowerShell, and/or Bash where appropriate.
+Implement automated infrastructure provisioning, configuration, validation, patching, lifecycle, and decommissioning processes.
+Develop controls for identifying and managing Terraform/configuration drift.
+Implement policy-as-code and automated compliance controls where appropriate.
+Develop and optimize CI/CD pipelines using GitHub Actions, including reusable pipeline templates and workflows.
+Implement pipeline testing, validation, security scanning, approval, and deployment controls and support GitOps approaches for cloud and platform configuration.
+Drive operational excellence through Incident Management, Major Incident Management, Problem Management, and Change Enablement processes.
+Establish and monitor SLA/SLO objectives and use automation to improve incident detection, diagnosis, recovery, and prevention.
+Develop proactive controls for configuration drift, lifecycle expiration, stale resources, policy compliance, and operational health.
+Lead cloud security, identity, and access-management practices using IAM, Microsoft Entra ID, and cloud governance controls.
+Embed security, compliance, and Infrastructure as Code validation into deployment pipelines.
+Manage and optimize ServiceNow ITSM and CMDB processes and partner with vendors and MSPs on accountability, knowledge transfer, and continuous improvement.
+
+
+
+Basic Requirements
+
+
+7+ years of progressive experience in Platform Engineering, Cloud Engineering, Infrastructure Engineering, Site Reliability Engineering, DevOps, or Cloud Operations.
+5+ years of hands-on experience supporting Microsoft Azure environments.
+Strong hands-on experience with Terraform and Infrastructure as Code, including reusable modules and automated deployment patterns.
+Experience with configuration management and automation using Ansible.
+Experience building and supporting CI/CD pipelines using GitHub Actions or comparable platforms.
+Scripting and automation experience using Python, PowerShell, and/or Bash.
+Experience managing cloud identity and security services including IAM and Microsoft Entra ID.
+Experience leading Incident, Problem, and Change Management processes in enterprise environments.
+Bachelor's degree or equivalent combination of education and relevant experience.
+
+
+
+Preferred Skills/Experience
+
+
+Experience supporting GCP environments and working knowledge of AWS services.
+Experience with GitOps and Argo CD.
+Experience developing policy-as-code and automated cloud-governance controls.
+Experience implementing Infrastructure as Code scanning, testing, compliance validation, and drift remediation.
+Experience with cloud provisioning and lifecycle automation.
+Experience supporting Kubernetes and containerized workloads.
+Experience with FinOps practices, cloud cost optimization, budgeting, and cloud governance.
+Experience integrating automation with ServiceNow ITSM/CMDB.
+Azure, GCP, Terraform, DevOps, ITIL, or related certifications.
+Experience managing strategic vendor and MSP relationships.
+Experience in healthcare, pharmaceutical, or other highly regulated industries.
+
+
+
+Travel / Work Arrangement / Physical Requirements
+
+
+Minimal travel may be required based on business needs.
+Hybrid or remote work arrangement based on business and team requirements.
+Ability to participate in on-call rotations and support critical production incidents when necessary.
+Ability to work extended hours during major incident response activities.
+
+
+
+We are proud to offer a competitive compensation package at McKesson as part of our Total Rewards. This is determined by several factors, including performance, experience and skills, equity, regular job market evaluations, and geographical markets. In addition to base pay, other compensation, such as an annual bonus or long-term incentive opportunities may be offered. For more information regarding benefits at McKesson, please click here.
+
+Our Base Pay Range for this position:
+
+$99,100 - $132,100
+
+Career Level:
+
+IC-Professional-P4
+
+Online Recruiting-related Scams
+
+McKesson has become aware of online recruiting-related scams in which individuals who are not affiliated with or authorized by McKesson are using McKesson’s (or affiliated entities, like CoverMyMeds or RxCrossroads) name in fraudulent emails, job postings or social media messages. In light of these scams, please bear the following in mind:
+
+McKesson Talent Advisors will never solicit money or credit card information in connection with a McKesson job application.
+
+McKesson job postings are posted on our career site: careers.mckesson.com.
+
+AI Disclosure
+
+McKesson uses Artificial Intelligence tools to screen, assess, transcribe and evaluate candidates in the hiring process. Candidates are not dispositioned based on AI-generated assessments or autonomous decision-making. Disposition outcomes are based on pre-defined, job-related eligibility criteria and screening requirements established by the organization. When an applicant does not meet mandatory role qualifications or fails required prescreening questions, the system applies the corresponding disposition in accordance with those human-defined criteria.
+
+McKesson is an Equal Opportunity Employer
+
+McKesson provides equal employment opportunities to applicants and employees, without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability, age, genetic information, or any other legally protected category. For additional information on McKesson’s full Equal Employment Opportunity policies, visit our Equal Employment Opportunity page.
+
+McKesson is committed to being an Equal Employment Opportunity Employer and offers opportunities to all job seekers including job seekers with disabilities. If you need a reasonable accommodation to assist with your job search or application for employment, please contact us by sending an email to (United States) Disability_Accommodation@McKesson.com or (Canada) Accessibility@mckesson.ca. Resumes or CVs submitted to this email box will not be accepted.
+
+Join us at McKesson!
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Hospitals and Health Care
+  
+
+Referrals increase your chances of interviewing at McKesson by 2x
+
+See who you know
+
+Get notified about new DevOps Specialist jobs in Mississauga, Ontario, Canada.
+
+Sign in to create job alert
+Jobs
+Pharmacy District Manager jobs
+Sr. DevOps Specialist
+Similar jobs
+Senior DevOps Engineer
+Senior DevOps Engineer
+CanDeal
+Toronto, Ontario, Canada
+1 week ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+Fig
+Toronto, Ontario, Canada
+CA$150,000 - CA$170,000
+3 weeks ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+CARET
+Toronto, Ontario, Canada
+$140,000 - $170,000
+2 months ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+Localcoin
+Toronto, Ontario, Canada
+1 month ago
+Senior DevOps/Site Reliability Engineer
+Senior DevOps/Site Reliability Engineer
+TMX Group
+Toronto, Ontario, Canada
+2 weeks ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+PICTON Investments
+Toronto, Ontario, Canada
+1 week ago
+Show more jobs like this 
+People also viewed
+Senior DevOps / DevSecOps Engineer
+Senior DevOps / DevSecOps Engineer
+
+Capco
+
+Toronto, Ontario, Canada
+1 week ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+
+Arilot (now - Dysnix)
+
+Regional Municipality of York, Ontario, Canada
+4 months ago
+Cloud DevOps
+Cloud DevOps
+
+SOTI
+
+Mississauga, Ontario, Canada
+2 weeks ago
+Senior Platform Engineer
+Senior Platform Engineer
+
+Scotiabank
+
+Toronto, Ontario, Canada
+1 week ago
+DevOps Engineer
+DevOps Engineer
+
+Smart IT Frame LLC
+
+Mississauga, Ontario, Canada
+1 week ago
+DevOps Engineer
+DevOps Engineer
+
+SWTCH
+
+Toronto, Ontario, Canada
+1 month ago
+Senior Agentic AI DevOps Engineer
+Senior Agentic AI DevOps Engineer
+
+Siemens
+
+Kitchener, Ontario, Canada
+2 weeks ago
+Senior Infrastructure Engineer - Toronto
+Senior Infrastructure Engineer - Toronto
+
+DataVisor
+
+Toronto, Ontario, Canada
+CA$120,000 - CA$160,000
+2 weeks ago
+Staff DevOps
+Staff DevOps
+
+KEV Group
+
+Toronto, Ontario, Canada
+1 week ago
+Senior Cloud Engineer
+Senior Cloud Engineer
+
+The Nationwide Group
+
+Markham, Ontario, Canada
+CA$130,000 - CA$145,000
+1 week ago
+Similar Searches
+Pharmacy District Manager jobs
+1,363 open jobs
+Pharmacy Consultant jobs
+1,375 open jobs
+Senior Manager Corporate Development jobs
+217 open jobs
+Reimbursement Manager jobs
+347 open jobs
+Director of Pharmacy jobs
+92 open jobs
+Director of Pharmacy Operations jobs
+221 open jobs
+Justice Peace jobs
+62 open jobs
+Reimbursement Specialist jobs
+2,784 open jobs
+Director Application Development jobs
+252 open jobs
+Regional Executive Director jobs
+136 open jobs
+Patient Access Director jobs
+192 open jobs
+Assistant Professor of Nursing jobs
+56 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
