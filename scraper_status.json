@@ -1,9 +1,9 @@
 {
   "pid": 11564,
   "started_at": "2026-11-30T01:05:56+02:00",
-  "heartbeat_at": "2026-11-30T01:24:57+02:00",
+  "heartbeat_at": "2026-11-30T01:31:04+02:00",
   "phase": "reviewing",
-  "detail": "Consultant D365 Functional Business Analyst",
-  "last_scrape_ok_at": "2026-11-30T01:24:01+02:00",
+  "detail": "Product Design Specialist (Remote)",
+  "last_scrape_ok_at": "2026-11-30T01:30:06+02:00",
   "last_error": null
 }
