@@ -1,9 +1,9 @@
 {
   "pid": 68140,
   "started_at": "2026-11-29T01:10:09+02:00",
-  "heartbeat_at": "2026-11-29T02:06:56+02:00",
+  "heartbeat_at": "2026-11-29T02:09:20+02:00",
   "phase": "reviewing",
-  "detail": "Senior Project Manager",
-  "last_scrape_ok_at": "2026-11-29T02:05:38+02:00",
+  "detail": "Officer Governance and Legal",
+  "last_scrape_ok_at": "2026-11-29T02:08:23+02:00",
   "last_error": null
 }
