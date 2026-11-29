@@ -1,9 +1,9 @@
 {
   "pid": 68140,
   "started_at": "2026-11-29T01:10:09+02:00",
-  "heartbeat_at": "2026-11-29T02:21:24+02:00",
+  "heartbeat_at": "2026-11-29T02:22:30+02:00",
   "phase": "reviewing",
-  "detail": "Underwriter | Remote",
-  "last_scrape_ok_at": "2026-11-29T02:20:18+02:00",
+  "detail": "systems security analyst",
+  "last_scrape_ok_at": "2026-11-29T02:22:15+02:00",
   "last_error": null
 }

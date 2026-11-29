@@ -383243,5 +383243,53 @@
     "deadline": "N/A",
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null
+  },
+  {
+    "title": "Field Service Technician (PE)",
+    "company": "DATAFIN",
+    "location": "Gqeberha, South Africa",
+    "url": "https://www.careerjunction.co.za/field-service-technician-pe-job-2647637.aspx",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role is a hands-on Field Service Technician position requiring physical site visits and hardware maintenance, which does not align with the candidate's 15 years of experience in software release management, DevOps, and technical documentation.",
+    "id": "79934138",
+    "source": "careerjunction_configuration_manager",
+    "added_at": "2026-11-29T02:21:56+02:00",
+    "posted_date": "2026-11-26",
+    "deadline": "2026-12-21",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null
+  },
+  {
+    "title": "informatics security analyst",
+    "company": "Clearwater Seafoods",
+    "location": "Bedford, NS, Canada",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50814869",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires Canadian work authorization/residency as it is a permanent, on-site position in Canada, and the candidate requires visa sponsorship.",
+    "id": "7ef68042",
+    "source": "jobbank_ca_eu_mdr",
+    "added_at": "2026-11-29T02:22:14+02:00",
+    "posted_date": "2026-11-27",
+    "deadline": "2026-12-27",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null
+  },
+  {
+    "title": "systems security analyst",
+    "company": "City of Kelowna",
+    "location": "Kelowna, BC, Canada",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50809848",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role is a security-focused position that likely requires government security clearance eligibility, which the candidate does not possess as a non-citizen of Canada.",
+    "id": "a6e76b3a",
+    "source": "jobbank_ca_eu_mdr",
+    "added_at": "2026-11-29T02:22:14+02:00",
+    "posted_date": "2026-11-26",
+    "deadline": "2026-12-10",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null
   }
 ]
