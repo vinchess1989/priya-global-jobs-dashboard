@@ -1,0 +1,286 @@
+Title: Technical Program Manager, Model Delivery
+Company: Jobgether
+Location: Canada
+URL: https://ca.linkedin.com/jobs/view/technical-program-manager-model-delivery-at-jobgether-4495942326
+Posted: 2026-12-01
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive experience in release management, technical program coordination, and regulatory compliance in safety-critical environments, and it is located in Canada.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Technical Program Manager, Model Delivery
+Jobgether  Canada
+11 hours ago  30 applicants
+  
+
+See who Jobgether has hired for this role
+
+Apply
+Save
+This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Technical Program Manager, Model Delivery based in Canada.
+
+We are looking for an experienced Technical Program Manager to lead the end-to-end delivery of advanced AI models, from initial evaluation and selection through integration and general availability. This role will establish and manage a repeatable monthly release process, coordinating teams across research, engineering, product, safety, legal, and customer delivery. You will ensure that every model meets technical, operational, and regulatory requirements before reaching customer environments. Working in a fast-paced, highly collaborative environment, you will bring structure to complex cross-functional initiatives and drive clear decisions across multiple stakeholders. The position combines hands-on program execution with strategic oversight, helping scale model delivery through reliable processes, automation, and continuous improvement.
+
+Accountabilities
+
+Own and coordinate the complete model delivery lifecycle, ensuring first-party and third-party models move efficiently from candidate evaluation to general availability. Establish consistent release mechanisms, clear ownership, and measurable readiness criteria across all participating teams.
+
+
+Lead the end-to-end delivery of AI models on a monthly release cadence, coordinating evaluation, selection, integration, deployment, and customer availability.
+Establish standardized release processes with clearly defined owners, milestones, exit criteria, timelines, and go/no-go checkpoints.
+Manage delivery-readiness reviews covering model packaging, signed container images, documentation, serving configurations, test coverage, and deployment consistency across different environments.
+Partner with Safety and Legal teams to integrate regulatory requirements into release workflows, including EU AI Act obligations related to systemic risks.
+Coordinate ongoing compliance activities, including annual framework reviews, serious incident reporting deadlines, and access for external evaluators.
+Develop and maintain a centralized model registry containing essential information such as model names, aliases, checkpoints, sizing, routing, serving configurations, and deployment availability.
+Manage model intake and evaluation pipelines, ensuring selection decisions are assigned to the appropriate stakeholders, documented, and completed on schedule.
+Coordinate model deprecation timelines and partner communications in collaboration with customer-facing and partner teams.
+Integrate monthly model lineup updates into product release processes, ensuring routing, availability, and deployment readiness are properly managed.
+Develop scalable program management mechanisms, including templates, automation, tracking systems, and retrospectives to continuously improve delivery operations.
+Communicate program status, key decisions, risks, and external announcements clearly to executives, technical teams, customers, and partners.
+
+
+Requirements
+
+The ideal candidate brings extensive experience managing complex engineering programs and coordinating repeatable technical launches. You should combine strong program management capabilities with a practical understanding of AI model deployment, infrastructure, and evaluation processes. Excellent communication, organizational skills, and the ability to influence cross-functional stakeholders are essential.
+
+
+At least 8 years of experience as an Engineering Program Manager or Technical Program Manager, with demonstrated ownership of recurring product or technical launches.
+Proven experience implementing release-readiness checklists, go/no-go processes, and rollback criteria that are consistently adopted by engineering teams.
+Working knowledge of model serving and deployment technologies, including GPU sizing, tensor parallelism, quantization, speculative decoding, containers, Kubernetes, Helm, image signing, and private or air-gapped deployments.
+Ability to coordinate technical decisions across multiple teams, identify unresolved questions, assign ownership, establish deadlines, and communicate final decisions.
+Strong stakeholder management and influencing skills, with the ability to drive execution across research, engineering, product, and customer-facing teams without direct authority.
+Excellent written and verbal communication skills, including the ability to prepare clear updates and documentation for executives, engineers, customers, and external partners.
+Comfortable managing overlapping launches, changing priorities, and demanding delivery schedules in a fast-paced environment.
+Ability to interpret model evaluation results, understand cost-versus-performance trade-offs, and assess whether benchmarks adequately address product requirements.
+
+
+Helpful, But Not Required
+
+
+Experience launching products or models at an AI model provider or AI platform company.
+Familiarity with machine learning lifecycles, including model evaluations, checkpoints, provenance, and serving technologies such as vLLM.
+Experience managing product launches within regulated environments or under AI governance standards such as the EU AI Act or ISO 42001.
+Knowledge of model routing, AI gateways, or agent platforms.
+Experience delivering enterprise software solutions to regulated customers.
+
+
+Benefits
+
+
+Competitive annual salary of CA$220,000–CA$315,000, depending on qualifications, experience, and location.
+Equity participation.
+Weekly lunch stipend of CA$75 or equivalent in local currency.
+Comprehensive health and dental coverage, including a dedicated mental health budget.
+Retirement savings support through RRSP matching or equivalent pension programs.
+100% parental leave salary top-up for up to six months, available to either parent.
+Six weeks of paid vacation (30 working days).
+Annual enrichment benefits covering arts and culture, fitness and wellness, quality time, and workspace improvements.
+Education and learning stipend for conferences, courses, and professional coaching.
+Remote-friendly working arrangements with access to international offices.
+Co-working benefit for employees working remotely outside office locations.
+CA$500 home office stipend to help establish a comfortable and productive workspace.
+Travel budget for remote employees to visit other offices.
+Annual company-wide offsite.
+Office-based perks, including daily lunch programs, snacks, and regular community and social events.
+
+
+How Jobgether Works
+
+We use an AI-powered matching process to ensure your application is reviewed quickly, objectively, and fairly against the role's core requirements. Our system identifies the top-fitting candidates, and this shortlist is then shared directly with the hiring company. The final decision and next steps (interviews, assessments) are managed by their internal team.
+
+We appreciate your interest and wish you the best!
+
+Why Apply Through Jobgether?
+
+Data Privacy Notice: By submitting your application, you acknowledge that Jobgether will process your personal data to evaluate your candidacy and share relevant information with the hiring employer. This processing is based on legitimate interest and pre-contractual measures under applicable data protection laws (including GDPR). You may exercise your rights (access, rectification, erasure, objection) at any time.
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
+
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Internet Marketplace Platforms
+  
+
+Referrals increase your chances of interviewing at Jobgether by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Jobs
+Senior Technical Program Manager jobs
+Technical Program Manager, Model Delivery
+Similar jobs
+Technical Program Manager, Model Delivery
+Technical Program Manager, Model Delivery
+Cohere
+Toronto, Ontario, Canada
+2 days ago
+Technical Program Manager, Model Delivery
+Technical Program Manager, Model Delivery
+Cohere
+Montreal, Quebec, Canada
+2 days ago
+Lead Technical Program Manager - Remote
+Lead Technical Program Manager - Remote
+Pencil
+Toronto, Ontario, Canada
+2 weeks ago
+Technical Program Manager
+Technical Program Manager
+Encore Corporate Travel
+Montreal, Quebec, Canada
+2 weeks ago
+Principal Technical Program Manager
+Principal Technical Program Manager
+PAR Technology
+Toronto, Ontario, Canada
+4 days ago
+Technical Program Manager, Model Performance
+Technical Program Manager, Model Performance
+Baseten
+Montreal, Quebec, Canada
+$165,000 - $330,000
+3 months ago
+Show more jobs like this 
+People also viewed
+Lead, Technical Program Manager
+Lead, Technical Program Manager
+
+StackAdapt
+
+Canada
+2 weeks ago
+Principal Technical Program Manager, Engineering
+Principal Technical Program Manager, Engineering
+
+SecurityScorecard
+
+Halifax, Nova Scotia, Canada
+CA$200,000 - CA$280,000
+1 week ago
+Senior Technical Program Manager - Digital Engineering Experiences
+Senior Technical Program Manager - Digital Engineering Experiences
+
+lululemon
+
+Vancouver, British Columbia, Canada
+3 days ago
+Senior Program Manager
+Senior Program Manager
+
+AutoCanada
+
+Edmonton, Alberta, Canada
+2 weeks ago
+Technical Program Manager
+Technical Program Manager
+
+Clever Digital Marketing
+
+Canada
+CA$100,000 - CA$125,000
+2 days ago
+Senior Technical Program Manager (Delivery)
+Senior Technical Program Manager (Delivery)
+
+IREN
+
+Vancouver, British Columbia, Canada
+3 months ago
+Technical Project Manager
+Technical Project Manager
+
+Vantage
+
+Toronto, Ontario, Canada
+3 weeks ago
+Technical Program Manager
+Technical Program Manager
+
+PointClickCare
+
+Mississauga, Ontario, Canada
+CA$144,000 - CA$160,000
+5 days ago
+Staff Technical Program Manager, Platform Services
+Staff Technical Program Manager, Platform Services
+
+Motive
+
+Vancouver, British Columbia, Canada
+1 week ago
+Staff Technical Program Manager
+Staff Technical Program Manager
+
+OpenLoop
+
+Greater Toronto Area, Canada
+2 weeks ago
+Similar Searches
+Senior Technical Program Manager jobs
+496 open jobs
+Principal Program Manager jobs
+4,151 open jobs
+Senior Manager Program Management jobs
+1,113 open jobs
+Program Manager jobs
+9,384 open jobs
+Engineering Program Manager jobs
+1,034 open jobs
+Infrastructure Program Manager jobs
+108 open jobs
+Senior Program Manager jobs
+1,923 open jobs
+Director Program Management jobs
+5,503 open jobs
+Environmental Protection Specialist jobs
+409 open jobs
+Senior Application Architect jobs
+3,616 open jobs
+Director of Hardware Engineering jobs
+148 open jobs
+Technical Project Manager jobs
+3,607 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
