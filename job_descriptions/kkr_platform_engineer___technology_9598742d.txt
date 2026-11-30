@@ -1,0 +1,242 @@
+Title: Platform Engineer – Technology – Lead
+Company: KKR
+Location: Dublin, County Dublin, Ireland
+URL: https://ie.linkedin.com/jobs/view/platform-engineer-%E2%80%93-technology-%E2%80%93-lead-at-kkr-4459992851
+Posted: 2026-11-29
+Deadline: N/A
+Reason: The role is a strong match for her background in platform engineering, CI/CD, and configuration management within a regulated environment, and it is located in an eligible country (Ireland).
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Platform Engineer – Technology – Lead
+KKR  Dublin, County Dublin, Ireland
+2 days ago  124 applicants
+  
+
+See who KKR has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Company Overview
+
+KKR is a leading global investment firm that offers alternative asset management as well as capital markets and insurance solutions. KKR aims to generate attractive investment returns by following a patient and disciplined investment approach, employing world-class people, and supporting growth in its portfolio companies and communities. KKR sponsors investment funds that invest in private equity, credit and real assets and has strategic partners that manage hedge funds. KKR’s insurance subsidiaries offer retirement, life and reinsurance products under the management of Global Atlantic Financial Group. References to KKR’s investments may include the activities of its sponsored funds and insurance subsidiaries.
+
+Team Overview
+
+KKR's Technology team is responsible for building and supporting the firm's technological foundation, including a globally distributed infrastructure, information security, and the application and data platforms. Within Technology, the ADAPT team (Application, Data and AI Platform Team) owns the firm's engineering platform, developer experience, AI tooling and the SaaS integration fabric that connects our core enterprise systems. ADAPT drives a culture of technology excellence through workflow automation, self-service tooling, and modern integration patterns across AWS, Jira / Jira Service Management / Confluence, ServiceNow, and adjacent SaaS estates. The team partners with application engineering, cybersecurity, infrastructure, and business functions to deliver agility, resilience, and high impact at global scale.
+
+Position Summary
+
+KKR is seeking a Vice President, Platform Engineering to lead a technical projects within the ADAPT team, focused on the AWS-native platform, our Atlassian and ServiceNow ecosystems, and the cloud integrations that connect them to the firm's business systems. This is a hands-on leadership role: you will own the strategy and delivery for developer-facing platform services, integration patterns, and automation that materially improve engineering velocity and operational quality. You will partner with peers across Technology, Cybersecurity, and the business to modernize the firm's toolchain, retire bespoke glue code in favour of well-governed integration platforms, and set the standard for how platform engineering is done at KKR. The successful candidate combines deep AWS and integration engineering expertise with the leadership judgement to shape a multi-year roadmap and mentor a global team.
+
+Responsibilities
+
+
+Platform Strategy & Roadmap: Own the vision and multi-year roadmap for the ADAPT platform – AWS-native services, CI/CD, Infrastructure as Code, and the integration fabric spanning Atlassian, ServiceNow, and adjacent SaaS. Translate business priorities into a prioritized delivery plan.
+AWS Cloud Engineering: Lead the design, build, and operation of secure, scalable AWS foundations (accounts, networking, IAM, EKS/ECS, serverless, data services). Drive Infrastructure as Code (Terraform), landing-zone patterns, and cost, resilience, and security guardrails.
+Atlassian & ServiceNow Platform Ownership: Own the engineering strategy for Jira, Jira Service Management, Confluence, and ServiceNow – including platform administration standards, workflow design, app/plugin governance, and roadmap alignment with HR, IT Service Management, and business users.
+Cloud Integrations & Automation: Architect and deliver enterprise integrations between AWS, Atlassian, ServiceNow, Workday, and other core SaaS platforms using event-driven and API-first patterns (REST/GraphQL, webhooks, iPaaS/EventBridge, Kafka). Replace bespoke scripts with well-governed, observable, reusable integration services.
+Developer Experience & Enablement: Build the paved roads, reusable components, and self-service tooling that accelerate the software development lifecycle. Establish and evolve CI/CD standards, developer portals, and internal APIs that reduce cognitive load for application teams.
+Operational Excellence & Security: Ensure the ADAPT platform meets the firm's availability, security, and compliance requirements. Partner with Cybersecurity on secure-by-design controls, secrets management, and identity federation across the integration surface.
+Cross-Functional Partnership: Work closely with application engineering, HC Technology, IT Operations, and business stakeholders to understand needs, sequence delivery, and land change successfully. Represent ADAPT in senior technical forums and vendor relationships.
+Technical Leadership & Mentorship: Partner with a team of platform and integration engineers across geographies. Set the technical bar, review designs, and evangelize modern platform engineering practices across KKR Technology.
+
+
+Qualifications
+
+
+Bachelor's degree in Computer Science, Engineering, or a related field; advanced technical degree a plus.
+10+ years of hands-on experience in platform engineering, DevOps, or cloud/integration engineering, including 3+ years leading senior technical projects.
+Expert-level, hands-on experience with AWS (compute, networking, IAM, container/serverless services) and Infrastructure as Code (Terraform).
+Deep experience delivering enterprise integrations across Atlassian (Jira / JSM / Confluence) and ServiceNow, including workflow design, APIs, webhooks, and third-party app governance.
+Strong track record designing event-driven, API-first cloud integrations between SaaS platforms (e.g., AWS ↔ ServiceNow) using iPaaS, EventBridge, Kafka, or equivalent patterns.
+Fluent in modern CI/CD, containerization (Kubernetes/Docker), observability, and secure-by-design cloud architecture; strong programming/scripting skills (Python, TypeScript/JavaScript, or Java).
+Demonstrated success delivering platform and developer-experience improvements with measurable impact on velocity, reliability, or cost.
+Excellent communication and stakeholder-management skills; able to influence engineers, business partners, and senior leadership. Experience in financial services or another regulated environment preferred.
+
+
+CRITICAL COMPETENCIES FOR SUCCESS
+
+
+Technical depth and pragmatism – makes sound architectural choices grounded in real production experience across AWS, Atlassian, and ServiceNow.
+Systems thinking on integrations – sees the full data and event flow across SaaS platforms and designs for resilience, observability, and governance rather than point fixes.
+Developer empathy – relentlessly focused on reducing friction for application engineers through paved roads and self-service.
+Delivery orientation – sequences and lands complex, cross-team change on realistic timelines; balances long-term platform investment with near-term business outcomes.
+Leadership and mentorship – attracts, develops, and retains strong engineers; sets a clear technical bar and gives direct, useful feedback.
+Stakeholder influence – communicates clearly with technical and non-technical audiences and builds durable partnerships across Technology and the business.
+Operational and security mindset – treats availability, resilience, and secure-by-design as first-class outcomes, not afterthoughts.
+Curiosity and continuous learning – tracks the evolving cloud, platform, and integration landscape and applies it judiciously to KKR's context.
+
+
+KKR is an equal opportunity employer. Individuals seeking employment are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, sexual orientation, or any other category protected by applicable law.
+
+KKR will provide reasonable accommodations as required by applicable federal, state, and/or local laws. Individuals seeking an accommodation for the application or interview process should email Benefits@kkr.com. Emails sent for unrelated issues, such as following up on an application, will not receive a response.
+
+If you are a qualified individual with a disability or a disabled veteran, you may request a reasonable accommodation if you are unable or limited in your ability to use or access https://www.kkr.com/careers because of your disability. You can request reasonable accommodations by sending an email to Benefits@kkr.com. Only emails left for this purpose will be returned.
+
+Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. This notice applies only to applicants and employees who work or will work in Massachusetts, in accordance with applicable state law.
+
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Financial Services
+  
+
+Referrals increase your chances of interviewing at KKR by 2x
+
+See who you know
+
+Get notified about new Platform Engineer jobs in Dublin, County Dublin, Ireland.
+
+Sign in to create job alert
+Similar jobs
+Site Reliability Engineer, Dublin
+Site Reliability Engineer, Dublin
+Apple
+Dublin, County Dublin, Ireland
+6 months ago
+Platform Engineer
+Platform Engineer
+Archer Recruitment
+Dublin, County Dublin, Ireland
+€100,000 - €120,000
+1 week ago
+Site Reliability Engineer
+Site Reliability Engineer
+Apple
+Dublin, County Dublin, Ireland
+4 months ago
+Software Engineering Lead - Infrastructure Platforms
+Software Engineering Lead - Infrastructure Platforms
+JPMorganChase
+Dublin, County Dublin, Ireland
+2 weeks ago
+Senior Manager, Platform Engineering
+Senior Manager, Platform Engineering
+Prove
+Dublin, County Dublin, Ireland
+2 weeks ago
+Technical Lead
+Technical Lead
+Fiserv
+Dublin, County Dublin, Ireland
+2 weeks ago
+Show more jobs like this 
+People also viewed
+Technical Lead
+Technical Lead
+
+Fruition Group Ireland
+
+Dublin, County Dublin, Ireland
+4 days ago
+Senior Principal Engineer (IRE)
+Senior Principal Engineer (IRE)
+
+Bentley Systems
+
+Dublin, County Dublin, Ireland
+2 weeks ago
+Platform Manager Integrations
+Platform Manager Integrations
+
+Primark
+
+Dublin, County Dublin, Ireland
+6 days ago
+Senior Service Engineer
+Senior Service Engineer
+
+Microsoft
+
+Dublin, County Dublin, Ireland
+2 weeks ago
+Senior Manager, Engineering
+Senior Manager, Engineering
+
+Prudentia Sciences
+
+Dublin, County Dublin, Ireland
+$250,000 - $312,000
+3 days ago
+Site Reliability Engineer - Cloud Infrastructure
+Site Reliability Engineer - Cloud Infrastructure
+
+TikTok
+
+Dublin, County Dublin, Ireland
+1 week ago
+Production Systems Engineer
+Production Systems Engineer
+
+Meta
+
+Dublin, County Dublin, Ireland
+2 days ago
+Technical Architect - Manager
+Technical Architect - Manager
+
+Accenture
+
+Dublin, County Dublin, Ireland
+2 weeks ago
+Platform Engineering Manager - Design Engineering & Cloud Enablement (IRE)
+Platform Engineering Manager - Design Engineering & Cloud Enablement (IRE)
+
+Inizio
+
+Dublin, County Dublin, Ireland
+2 weeks ago
+Sr. Manager, Solution Engineer, Visualization, Analytics & Collaboration
+Sr. Manager, Solution Engineer, Visualization, Analytics & Collaboration
+
+Pfizer
+
+Dublin, County Dublin, Ireland
+17 minutes ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
