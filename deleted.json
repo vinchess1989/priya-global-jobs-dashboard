@@ -34389,5 +34389,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": "job_descriptions/recru_it_functional_analyst_054cf608.txt",
     "deletion_reason": "Deadline (2026-11-29) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Senior Quality Engineer",
+    "company": "Qantas",
+    "location": "Adelaide, South Australia, Australia",
+    "url": "https://au.linkedin.com/jobs/view/senior-quality-engineer-at-qantas-4496312143",
+    "visited": "yes",
+    "matches_requirements": "maybe",
+    "reason": "The role is a strong technical fit for her background in CI/CD and quality engineering, but it does not explicitly mention visa sponsorship, which is required for her to work in Australia.",
+    "id": "a797268b",
+    "source": "linkedin_au_quality_engineer",
+    "added_at": "2026-12-01T01:30:51+02:00",
+    "posted_date": "19 tuntia sitten",
+    "deadline": "2024-12-14",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2024-12-14) passed by more than 2 days and unreviewed"
   }
 ]
