@@ -1,9 +1,9 @@
 {
   "pid": 20968,
   "started_at": "2026-12-01T01:13:30+02:00",
-  "heartbeat_at": "2026-12-01T01:55:53+02:00",
+  "heartbeat_at": "2026-12-01T01:59:09+02:00",
   "phase": "reviewing",
-  "detail": "Senior Manager / Manager (Digital Platform System), SG Cares Office, Resilience",
-  "last_scrape_ok_at": "2026-12-01T01:54:28+02:00",
+  "detail": "Manager, Quality Engineering",
+  "last_scrape_ok_at": "2026-12-01T01:58:03+02:00",
   "last_error": null
 }
