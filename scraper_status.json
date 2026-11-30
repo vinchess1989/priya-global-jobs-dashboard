@@ -1,9 +1,9 @@
 {
   "pid": 11564,
   "started_at": "2026-11-30T01:05:56+02:00",
-  "heartbeat_at": "2026-11-30T02:18:17+02:00",
-  "phase": "scraped",
-  "detail": "0 new jobs",
+  "heartbeat_at": "2026-11-30T02:18:27+02:00",
+  "phase": "run_finished",
+  "detail": "59 lower-yield targets and 0 jobs left for the next run",
   "last_scrape_ok_at": "2026-11-30T02:18:17+02:00",
   "last_error": {
     "at": "2026-11-30T02:07:58+02:00",
