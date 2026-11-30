@@ -1,12 +1,12 @@
 {
   "pid": 11564,
   "started_at": "2026-11-30T01:05:56+02:00",
-  "heartbeat_at": "2026-11-30T02:07:39+02:00",
+  "heartbeat_at": "2026-11-30T02:10:02+02:00",
   "phase": "reviewing",
-  "detail": "Supervising Social Worker",
-  "last_scrape_ok_at": "2026-11-30T02:06:11+02:00",
+  "detail": "Project Analyst (System Development) - Business & System Development",
+  "last_scrape_ok_at": "2026-11-30T02:08:49+02:00",
   "last_error": {
-    "at": "2026-11-30T02:03:00+02:00",
-    "message": "irishjobs_configuration_manager: Page.goto: Navigation to \"https://www.irishjobs.ie/jobs/configuration-manager\" is interrupted by another navigation to \"about:blank\"\nCall log:\n  - navigating to \"https://www.irishjobs.ie/jobs/configuration-manager\", waiting until \"load\"\n"
+    "at": "2026-11-30T02:07:58+02:00",
+    "message": "reed_requirements_manager: Page.goto: Navigation to \"https://www.reed.co.uk/jobs/requirements-manager-jobs\" is interrupted by another navigation to \"about:blank\"\nCall log:\n  - navigating to \"https://www.reed.co.uk/jobs/requirements-manager-jobs\", waiting until \"load\"\n"
   }
 }

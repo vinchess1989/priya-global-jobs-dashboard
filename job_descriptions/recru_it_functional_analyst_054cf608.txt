@@ -1,0 +1,371 @@
+Title: Functional Analyst
+Company: RECRU-IT
+Location: South Africa
+URL: https://www.careerjunction.co.za/functional-analyst-job-2646809.aspx
+Posted: 2026-11-28
+Deadline: 2026-11-29
+Reason: The role aligns perfectly with the candidate's expertise in requirements traceability, documentation, and quality gatekeeping within a technical delivery environment.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+Your privacy
+
+This site uses cookies and similar technologies to collect and process personal data that recollects your activities and preferences. Some of the personal data, stored on your device, is processed by trusted service providers. We do this to personalise our site, services and the adverts you are shown on and off our website. Click 'I accept' to consent to the use of these technologies or 'Settings' if you wish to manage your settings. You can always change the setting by going to the Cookie Policy page. Necessary cookies enable core functionality such as security, network management, and accessibility. You may disable these by changing your browser settings, but this may affect how the website functions.
+
+SETTINGS
+I ACCEPT
+SIGN IN / SIGN UP
+×
+ 
+Location
+Location
+Work From Home
+Gauteng
+    Johannesburg South
+    Johannesburg Region
+    Pretoria Region
+    East Rand
+    West Rand
+    Vaal
+Western Cape
+    Cape Town Region
+    Winelands
+    West Coast
+    Garden Route
+    Overberg
+    Karoo
+KwaZulu-Natal
+    Durban Region
+    North Coast
+    Midlands & Interior
+    South Coast
+Eastern Cape
+Free State
+Mpumalanga
+Limpopo
+North West
+Northern Cape
+International
+ 
+In All Categories
+In All Categories
+Admin, Office & Support
+Agriculture, Fishing & Forestry
+Architecture & Engineering
+Building & Construction
+Business & Management
+Cleaning, Maintenance & Repair
+Community & Social Welfare
+Design, Media & Arts
+Education, Training & Library
+Finance
+Information Technology
+Legal
+Manufacturing & Assembly
+Marketing
+Medical & Health
+Mining
+Personal Appearance
+Restaurant & Hospitality
+Sales
+Science & Technology
+Security & Emergency Services
+Sport & Fitness
+Telecommunication
+Transportation
+Travel & Tourism
+Warehousing & Logistics
+Other
+SEARCH
+ 
+
+SHARE THIS JOB
+
+FUNCTIONAL ANALYST
+RECRU-IT
+R Undisclosed
+Contract Senior position
+South Africa
+Posted 28 Nov 2026 by Recru-it
+Expires in 1 day
+Job 2646809 - Ref PE011769
+ SAVE APPLY NOW
+ABOUT THE POSITION
+
+Function: Delivery / Solution Design
+Level: Mid to Senior (5+ years)
+
+Role purpose:
+Sit between the business and the build team. Take business requirements — often incomplete, verbal, or expressed as outcomes rather than needs — and convert them into functional specifications the business can sign off, and technical specifications engineers can implement without further interpretation.
+ 
+The role owns the requirement from the moment it is raised until it is delivered, tested and accepted. Success is measured by how few clarifications cycles the build team needs and how little rework surfaces in UAT.
+ 
+Key responsibilities:
+Requirements elicitation and analysis:
+
+
+
+Run workshops, interviews and process walkthroughs with business stakeholders, subject matter experts and operations teams.
+Challenge stated requirements to establish the underlying business need, the decision being supported, and the value being sought.
+Identify gaps, contradictions, duplication and unstated assumptions in the source requirements, and drive them to resolution rather than escalating them unresolved.
+Document current-state ("as-is") processes and define target-state ("to-be") processes, including the operational and control changes required.
+Assess regulatory, audit and data-protection implications of each requirement and flag where compliance input is needed.
+
+ 
+Functional specification:
+
+
+Author functional specification documents that define system behaviour in business terms: process flows, use cases or user stories, business rules, decision tables, validation logic, calculation logic, roles and permissions, notifications, and reporting outputs.
+Define exception paths, error handling and edge cases explicitly — not only the happy path.
+Write clear, testable acceptance criteria for every requirement.
+Secure formal business sign-off on the functional specification before build commences.
+
+ 
+Technical specification:
+
+
+Translate the approved functional specification into a technical specification that engineering can build against, covering:
+System and component architecture in scope, and the changes required to each.
+Data model changes: entities, attributes, data types, cardinality, referential integrity, retention.
+Integration and interface specifications: API contracts, request/response payloads, protocols, authentication, error and retry behaviour, throughput and volumetrics.
+Data migration and transformation rules, including source-to-target field mappings and cleansing logic.
+Configuration versus customisation decisions, with rationale.
+Non-functional requirements: performance, availability, scalability, security, auditability, logging and monitoring.
+Work with solution architects and developers to validate technical feasibility, sizing and effort, and to reconcile the specification with platform constraints.
+Document assumptions, dependencies, constraints and out-of-scope items.
+
+ 
+Delivery and quality support:
+
+
+Maintain a requirements traceability matrix linking business requirement ? functional specification ? technical specification ? test case ? delivered feature.
+Groom and maintain the backlog; ensure work items entering a sprint meet the team's definition of ready.
+Support developers through build, acting as the authority on intended behaviour.
+Author or review test scenarios; support SIT and UAT, triage defects, and distinguish genuine defects from change requests.
+Contribute to release notes, training material, user guides and operational handover documentation.
+
+ 
+Change and stakeholder management:
+
+
+Run impact assessments on change requests: effort, risk, dependencies, cost and schedule implications.
+Manage version control and change history across all specification artefacts.
+Keep business and technical stakeholders aligned on scope, sequencing and trade-offs, and communicate decisions and their consequences clearly to both audiences.
+
+ 
+Deliverables owned by this role:
+
+
+Requirements catalogue / business requirements analysis
+Functional specification document (FSD)
+Technical specification document (TSD)
+Process models (BPMN or equivalent) — as-is and to-be
+Data dictionary and source-to-target mappings
+Interface / integration specification
+User stories with acceptance criteria
+Requirements traceability matrix
+UAT test scenarios and support for execution
+Impact assessments for change requests
+
+Function: Delivery / Solution Design
+Level: Mid to Senior (5+ years)
+
+Role purpose:
+Sit between the business and the build team. Take business requirements — often incomplete, verbal, or expressed as outcomes rather than needs — and convert them into functional specifications the business can sign off, and technical specifications engineers can implement without further interpretation.
+ 
+The role owns the requirement from the moment it is raised until it is delivered, tested and accepted. Success is measured by how few clarifications cycles the build team needs and how little rework surfaces in UAT.
+ 
+Key responsibilities:
+Requirements elicitation and analysis:
+
+
+Run workshops, interviews and process walkthroughs with business stakeholders, subject matter experts and operations teams.
+Challenge stated requirements to establish the underlying business need, the decision being supported, and the value being sought.
+Identify gaps, contradictions, duplication and unstated assumptions in the source requirements, and drive them to resolution rather than escalating them unresolved.
+Document current-state ("as-is") processes and define target-state ("to-be") processes, including the operational and control changes required.
+Assess regulatory, audit and data-protection implications of each requirement and flag where compliance input is needed.
+
+ 
+Functional specification:
+
+
+Author functional specification documents that define system behaviour in business terms: process flows, use cases or user stories, business rules, decision tables, validation logic, calculation logic, roles and permissions, notifications, and reporting outputs.
+Define exception paths, error handling and edge cases explicitly — not only the happy path.
+Write clear, testable acceptance criteria for every requirement.
+Secure formal business sign-off on the functional specification before build commences.
+
+ 
+Technical specification:
+
+
+Translate the approved functional specification into a technical specification that engineering can build against, covering:
+System and component architecture in scope, and the changes required to each.
+Data model changes: entities, attributes, data types, cardinality, referential integrity, retention.
+Integration and interface specifications: API contracts, request/response payloads, protocols, authentication, error and retry behaviour, throughput and volumetrics.
+Data migration and transformation rules, including source-to-target field mappings and cleansing logic.
+Configuration versus customisation decisions, with rationale.
+Non-functional requirements: performance, availability, scalability, security, auditability, logging and monitoring.
+Work with solution architects and developers to validate technical feasibility, sizing and effort, and to reconcile the specification with platform constraints.
+Document assumptions, dependencies, constraints and out-of-scope items.
+
+ 
+Delivery and quality support:
+
+
+Maintain a requirements traceability matrix linking business requirement ? functional specification ? technical specification ? test case ? delivered feature.
+Groom and maintain the backlog; ensure work items entering a sprint meet the team's definition of ready.
+Support developers through build, acting as the authority on intended behaviour.
+Author or review test scenarios; support SIT and UAT, triage defects, and distinguish genuine defects from change requests.
+Contribute to release notes, training material, user guides and operational handover documentation.
+
+ 
+Change and stakeholder management:
+
+
+Run impact assessments on change requests: effort, risk, dependencies, cost and schedule implications.
+Manage version control and change history across all specification artefacts.
+Keep business and technical stakeholders aligned on scope, sequencing and trade-offs, and communicate decisions and their consequences clearly to both audiences.
+
+ 
+Deliverables owned by this role:
+
+
+Requirements catalogue / business requirements analysis
+Functional specification document (FSD)
+Technical specification document (TSD)
+Process models (BPMN or equivalent) — as-is and to-be
+Data dictionary and source-to-target mappings
+Interface / integration specification
+User stories with acceptance criteria
+Requirements traceability matrix
+UAT test scenarios and support for execution
+Impact assessments for change requests
+
+Desired Skills:
+
+(5+ years
+Delivery / Solution Design
+System and component architecture
+Data model changes:
+Integration and interface speci
+Configuration versus customisation
+
+APPLY NOW
+RECRU-IT
+
+VIEW AGENCY PROFILE
+
+SEE ALL RECRU-IT JOBS
+
+ABOUT THE AGENCY
+
+Recruit IT Recruitment IT Recruitment and Talent Sourcing Specialists Offices in Cape Town and Port Elizabeth as well as Consultants working remotely across the country Telephone number 087 805 8536 www.recru-it.co.za >recru-it* COMPANY PROFILE Certified at a BEE Procurement Recognition Level of 110% >Introduction* >recru-it*was established in August 2005 & specializes in and focuses on the full spectrum of positions within the IT and oth...
+
+read more
+
+Receive a daily digest of all new jobs matching this job. Your information is safe with us and you can cancel any time.
+
+EMAIL ME JOBS LIKE THIS
+ 
+
+SHARE THIS JOB
+
+RECOMMENDED JOBS FOR YOU
+Test Analyst
+
+Paracon
+
+Contract Senior position
+
+Pretoria
+
+Expires in 3 days
+
+Quality Control Support – Test Engineer (Based In QATAR)
+
+Recru-it
+
+Contract Senior position
+
+South Africa
+
+Expires in 18 days
+
+Senior Software Tester (Life Insurance Exp.)
+
+GoldenRule
+
+Permanent Senior position
+
+Centurion
+
+Expires in 28 days
+
+Junior Sales Developer (Cape Town &Amp; Johannesburg)
+
+Dynexity
+
+Permanent Intermediate position
+
+South Africa
+
+Expires in 24 days
+
+Intermediate Tester (Life Insurance Exp.)
+
+GoldenRule
+
+Permanent Intermediate position
+
+Centurion
+
+Expires in 27 days
+
+Business Analyst
+
+QE Services (QE Services)
+
+Contract Intermediate position
+
+Bellville
+
+Expires in 27 days
+
+Email me jobs similar to: FUNCTIONAL ANALYST
+JOB SEEKERS
+SITE
+Home / Search Jobs
+My Jobs
+My Alerts
+My Profile & CV
+ASSISTANCE
+FAQ & Support
+ACCOUNT
+Sign In | Sign Up
+AGENCIES & EMPLOYERS
+SITE
+Home / Find Talent
+Recruit Assist
+ASSISTANCE
+FAQ & Support
+ACCOUNT
+Sign Up | Sign In
+Sales Enquiry
+CAREERJUNCTION
+INFO
+About Us / Contact Us
+Work for Us
+Sister Sites
+Our Partners
+CareerJunction Blog
+How It Works
+
+© 2026 Copyright: www.careerjunction.co.za
+
+ 
+
+PAIA,Privacy, Cookies & Terms
+
+    
