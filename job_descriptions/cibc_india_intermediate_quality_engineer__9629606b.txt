@@ -1,0 +1,292 @@
+Title: Intermediate Quality Engineer - ETL Testing [T500-31160]
+Company: CIBC India
+Location: Hyderabad, Telangana, India
+URL: https://in.linkedin.com/jobs/view/intermediate-quality-engineer-etl-testing-t500-31160-at-cibc-india-4496324407
+Posted: 2026-12-01
+Deadline: N/A
+Reason: The role aligns with the candidate's background in quality engineering, CI/CD, and automation, and it is located in India, which is one of the target countries.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Intermediate Quality Engineer - ETL Testing [T500-31160]
+CIBC India  Hyderabad, Telangana, India
+15 hours ago  178 applicants
+  
+
+See who CIBC India has hired for this role
+
+Apply
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+
+About CIBC:
+
+CIBC is a leading North American bank, with a history of more than 150 years of living our purpose - to help make your ambition a reality. Client relationships are at the center of our strategy, and our growth is enabled by a highly engaged and connected global team. From digital banking to community impact, we’re proud to drive progress for our clients and our communities. Recognized for our culture, award-winning innovation and community investment, CIBC continues to evolve by putting people and progress at the centre of everything we do.
+
+
+
+
+About CIBC India:
+
+CIBC India is a technology and operations hub in Hyderabad, where you’ll be part of our highly engaged and global team, and play a central role in supporting our growth. Whether you’re driving innovation in digital banking or streamlining client onboarding, you’ll be part of a culture recognized for excellence and investment in people. At CIBC India, people and progress are at the center of what we do: you’ll develop skills, collaborate with industry leaders, and see your ideas realized in a culture that values progress and belonging. We provide cutting-edge resources, ongoing learning, and a supportive environment where people come first. If you’re ready to create meaningful change and build your future, CIBC India is where your ambition meets opportunity.
+
+
+
+
+What CIBC India Offers:
+
+At CIBC India, your goals are a priority. We start with your strengths and ambitions and strive to create opportunities to tap into your potential. We aspire to give you a career that goes well beyond your compensation.
+
+We work to recognize you in meaningful, personalized ways including competitive fixed pay, performance-based incentive programs, a family-first benefits program, employer contributions for your retirement, attractive time off and leave offerings, wellbeing support, and MomentMakers, our social, points-based recognition program.
+
+Our spaces and technological toolkit will make it simple to bring together great minds to create innovative solutions that make a difference for our clients worldwide
+
+We cultivate a culture where you can express your ambition through initiatives like Purpose Day, a paid day off dedicated for you to use to invest in your growth and development.
+
+
+
+
+What You’ll Be Doing (position summary):
+
+The Quality Engineer is responsible for developing and executing manual and automated test scenarios and scripts for system integration and acceptance testing of banking platforms, in compliance with established controls and standards The role collaborates with development teams to ensure quality deliverables, analyzes test results, and provides actionable insights to stakeholders The Quality Engineer also contributes to process improvement initiatives and maintains quality metrics, supporting the continuous improvement of testing practices within the organization.
+
+At CIBC India we enable the work environment most optimal for you to thrive in your role. Details on your work arrangement (including on-site and remote work) will be discussed at the time of your interview.
+
+
+
+
+Scope of the role:
+
+Strong understanding and working experience of cloud, AI agentic testing
+AI Agentic, Automation & Functional Testing: Combination of automation scripting and AI pipeline driven testing.
+Strong understanding and experience of software development lifecycle, system architecture, APIs and microservices, databases and data validation, cloud platforms, and DevOps practices
+Strong understanding and working experience with CT, CD practices
+Strong working experience in building and supporting automation framework in the SDLC
+Support AI adoption across software development
+Able to review technical designs/specs, identify quality risks and transform into executable test scenarios/scripts
+Test Documentation and Automation Scripting: Preparing Test Strategy Test Plans and automated Test scripts
+Business Logic Testing: Applying complex logic to test business rules and data transformations
+
+
+
+
+Must Have skills:
+
+5+ years of experience in Quality Assurance/Testing (Backend Database testing primarily)
+Automation Testing (Any tools - Tosca DI/Selenium/ParaSoft SOAtest/Postman/RestAssured/ Cucumber)
+Demonstrated experience and understanding of software development lifecycle, system architecture, APIs and microservices, databases and data validation, cloud platforms, and DevOps practices
+Experience testing Azure Data Factory Essentials / Azure SQL Database and Azure Storage Basics
+For automation and test script development - Python/Scala/Spark
+Strong database knowledge - RDBMS (Relational Database Management Systems)/Source-toTarget Mapping (STM)/ ETL testing
+SQL scripting expertise - Ability to write complex SQL queries
+Copilot or any LLM experience - For AI-assisted coding and automation
+Defect and Test management tools (Any tool - JIRA/ Confluence, OpenText, ALM)
+Additional inputs on skills for profile screening: Strong understanding of QE Processes and Software Testing Life Cycle (STLC) Experience in preparing test plans and test cases & responsible for execution Work on multiple projects hence good time & work management Excellent communication skills
+
+
+
+
+Good to Have:
+
+Experience implementing and support CI/CD and Continuous Testing practices for data and AI
+solutions.
+Agile methodology experience
+BI Tools reporting testing
+Working knowledge of cloud/Azure environment (e.g., Databricks) – Strongly desired
+Unix knowledge - For running and initiating jobs in UAT/SIT environments
+
+
+
+
+Privacy:
+
+By proceeding with the creation of a profile and submitting an application in response to this job posting, you acknowledge and agree that your personal data will be collected, used, retained and disclosed by CIBC India and its affiliates, as described in the Candidate Privacy Statement.
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Financial Services
+  
+
+Referrals increase your chances of interviewing at CIBC India by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Jobs
+Supplier Quality Engineer jobs
+Intermediate Quality Engineer - ETL Testing [T500-31160]
+Similar jobs
+Quality Engineer
+Quality Engineer
+Accenture in India
+Hyderabad, Telangana, India
+1 month ago
+Intermediate Quality Engineer - ETL Testing [T500-31032]
+Intermediate Quality Engineer - ETL Testing [T500-31032]
+CIBC India
+Hyderabad, Telangana, India
+6 days ago
+Quality Engineer
+Quality Engineer
+Coforge
+Hyderabad, Telangana, India
+3 weeks ago
+Quality Engineer [T500-30990]
+Quality Engineer [T500-30990]
+CIBC India
+Hyderabad, Telangana, India
+6 days ago
+Test Engineer – D&A
+Test Engineer – D&A
+CGI
+Hyderabad, Telangana, India
+1 day ago
+Risk Analytics - QA Engineer( ETL & Data Testing)- Staff
+Risk Analytics - QA Engineer( ETL & Data Testing)- Staff
+EY
+Hyderabad, Telangana, India
+1 week ago
+Show more jobs like this 
+People also viewed
+IT Testing Engineer II
+IT Testing Engineer II
+
+Conduent
+
+Hyderabad, Telangana, India
+1 week ago
+Quality Engineer [T500-29186]
+Quality Engineer [T500-29186]
+
+CIBC India
+
+Hyderabad, Telangana, India
+1 week ago
+Intermediate Quality Engineer [T500-26665]
+Intermediate Quality Engineer [T500-26665]
+
+CIBC India
+
+Hyderabad, Telangana, India
+1 week ago
+QE Consultant - ETL Testing [T500-30887]
+QE Consultant - ETL Testing [T500-30887]
+
+CIBC India
+
+Hyderabad, Telangana, India
+1 week ago
+Quality Engineer (Tester, Manual)
+Quality Engineer (Tester, Manual)
+
+Accenture in India
+
+Hyderabad, Telangana, India
+2 weeks ago
+Quality Engineering Lead
+Quality Engineering Lead
+
+Accenture in India
+
+Hyderabad, Telangana, India
+2 months ago
+QA Engineer II [T500-30722]
+QA Engineer II [T500-30722]
+
+CIBC India
+
+Hyderabad, Telangana, India
+2 weeks ago
+Intermediate Quality Engineer [T500-30904]
+Intermediate Quality Engineer [T500-30904]
+
+CIBC India
+
+Hyderabad, Telangana, India
+1 week ago
+Quality Engineer
+Quality Engineer
+
+Accenture in India
+
+Hyderabad, Telangana, India
+1 month ago
+Quality Engineer
+Quality Engineer
+
+Accenture in India
+
+Hyderabad, Telangana, India
+1 month ago
+Similar Searches
+Supplier Quality Engineer jobs
+811 open jobs
+Assistant Manager Materials jobs
+90 open jobs
+Manufacturing Quality Engineer jobs
+918 open jobs
+Senior Quality Engineer jobs
+1,424 open jobs
+Customer Quality Engineer jobs
+1,020 open jobs
+Advanced Quality Engineer jobs
+559 open jobs
+Quality System Engineer jobs
+1,825 open jobs
+Project Quality Engineer jobs
+1,123 open jobs
+Quality Assurance Quality Control Engineer jobs
+453 open jobs
+Quality Control Engineer jobs
+1,958 open jobs
+Product Quality Engineer jobs
+1,538 open jobs
+Principal Quality Engineer jobs
+583 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at CIBC India
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
