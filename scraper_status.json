@@ -1,9 +1,9 @@
 {
   "pid": 20968,
   "started_at": "2026-12-01T01:13:30+02:00",
-  "heartbeat_at": "2026-12-01T01:32:44+02:00",
+  "heartbeat_at": "2026-12-01T01:34:39+02:00",
   "phase": "reviewing",
-  "detail": "Quality Assurance Advisor: SSN AUKUS Build",
-  "last_scrape_ok_at": "2026-12-01T01:31:39+02:00",
+  "detail": "Technicien SAV et Qualification H/F",
+  "last_scrape_ok_at": "2026-12-01T01:33:44+02:00",
   "last_error": null
 }
