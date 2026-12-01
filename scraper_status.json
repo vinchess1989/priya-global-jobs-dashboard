@@ -1,9 +1,9 @@
 {
   "pid": 77072,
   "started_at": "2026-12-02T01:15:18+02:00",
-  "heartbeat_at": "2026-12-02T01:33:51+02:00",
+  "heartbeat_at": "2026-12-02T01:36:50+02:00",
   "phase": "reviewing",
-  "detail": "Senior DevOps Engineer",
-  "last_scrape_ok_at": "2026-12-02T01:32:54+02:00",
+  "detail": "Principal Software Engineer",
+  "last_scrape_ok_at": "2026-12-02T01:35:53+02:00",
   "last_error": null
 }
