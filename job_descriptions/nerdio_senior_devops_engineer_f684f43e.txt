@@ -1,0 +1,145 @@
+Title: Senior DevOps Engineer
+Company: Nerdio
+Location: Research VIC, Australia (Remote)
+URL: https://au.jora.com/job/DevOps-Engineer-456f9c3c43f8e84753819c345ecd5bb5
+Posted: 20h ago
+Deadline: N/A
+Reason: The role is a strong match for her DevOps and CI/CD expertise, and the posting explicitly mentions benefits for international employees outside the US, indicating potential for sponsorship or remote work in her target regions.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+Search
+Sign in
+What
+Where
+Search jobs
+Senior DevOps Engineer
+Nerdio
+–
+Research VIC
+Remote
+20h ago, from Nerdio
+Apply on company site
+
+About Nerdio
+
+At Nerdio, our mission is to simplify the lives of IT professionals and maximize their Microsoft cloud and end user computing investments. 
+
+We support organizations of all sizes looking to deploy, manage, and cost-optimize native Microsoft technologies. We partner with Enterprises and Managed Service Providers all over the world to add value on top of their existing native Microsoft investments like Azure Virtual Desktop (AVD), Windows 365, and Microsoft Intune. 
+
+Created in 2016, Nerdio has always taken a market-leading and collaborative approach to cloud deployment and management. In fact, our product roadmap is greatly influenced by the regular feedback we receive from having seen companies deploy AVD into production environments several thousand times using Nerdio technology. 
+
+Today, Nerdio is used in over 50 countries by more than 15,000 organizations of every size and vertical. We’re committed to delivering exceptional service and support, which starts with identifying and supporting the best staff possible. 
+
+We are a fast-moving, nimble company looking for individuals who are collaborative, empathetic, driven and who love to move at the speed of light. If you want to be part of the AVD transformation that Microsoft and Nerdio are leading, then we want to speak with you.
+
+About the Role
+
+We are looking for a Senior DevOps Engineer to build and run the hybrid environments our Azure Virtual Desktop, Windows 365, and Microsoft Intune management products are developed, tested, and demoed on, and to own the CI/CD platform our engineering teams ship through. This is a hands-on role embedded with product engineering, QA, and security, spanning Azure, Azure Arc, Nutanix AHV, and VMware vSphere on OVHcloud, alongside Azure DevOps and GitHub Enterprise.
+
+Much of the work happens in proof-of-concept, lab, and pre-production environments that have no existing runbook. You will build them from scratch, debug issues that cross several vendors at once, and write everything down so the next team can pick it up. You will own environments end to end, act as the first responder when pipelines or integrations break, and explain technical trade-offs clearly to developers, QA, security, and procurement.
+
+What You'll Do
+
+Hybrid Virtual Desktop Infrastructure
+
+Own hybrid AVD environments end to end. Design, build, and maintain hybrid AVD environments on Azure, Nutanix AHV, and VMware vSphere, connected to Azure through Azure Arc, ExpressRoute, and partner interconnects.
+Automate with infrastructure as code. Write and maintain Terraform for session host deployment, Arc onboarding, and host pool configuration, and produce Windows golden images that clone and onboard reliably without manual steps.
+Build and repair the network layer. Run the networking underneath: firewall gateways (pfSense), VLANs, NAT, DNS, DHCP, BGP sessions, and overlay networking, debugging with route tables and packet captures rather than portal status alone.
+Operate the platforms day to day. Administer Nutanix Prism, vCenter, Active Directory, domain controllers, and Entra Connect across development, QA, sales demo, and support environments.
+
+CI/CD and Source Control Platform 
+
+Own the delivery platform. Administer Azure DevOps and GitHub Enterprise, including pipelines, service connections, environments and approvals, GitHub Apps, and repository governance.
+Keep builds fast and reliable. Maintain self-hosted build agents and runners, and own the agent image pipeline built on Azure VM Image Builder and Compute Gallery, so that adding a tool is a versioned, reversible change.
+Make delivery secure by default. Use OIDC and workload identity federation instead of stored secrets, and maintain the code-signing pipeline backed by an HSM certificate in Azure Key Vault.
+Govern GitHub at scale. Manage GitHub Enterprise capacity and policy, including larger runners, Actions storage and retention, and CodeQL code scanning.
+
+Identity, Security, and Access
+
+Design access for engineering. Manage Entra ID, PIM, RBAC, service principals, and conditional access so engineers get time-limited, least-privilege access instead of standing rights.
+Harden integrations. Move integrations off personal tokens onto service identities and GitHub Apps, and respond to security reviews with practical, well-reasoned recommendations.
+
+Operations and Support
+
+Be the first responder. Triage failing pipelines, broken build agents, and integration outages, find the root cause, and publish clear incident write-ups so problems do not recur.
+Enable developers and QA. Turn requests from developers, QA, and product into test infrastructure and automation, and propose the right technical approach.
+Manage vendors. Drive issues with OVHcloud, Microsoft, GitHub, and other vendors to resolution through clear, evidence-backed tickets.
+Watch the cost. Monitor cloud and tooling cost across 15+ Azure tenants and GitHub Enterprise usage, and improve allocation and spend continuously.
+Document everything. Produce runbooks, knowledge base articles, and handover documents as a core part of the job, not an afterthought.
+
+Required Qualifications
+
+5+ years of experience in Azure infrastructure or DevOps engineering, including designing, building, and running environments, not only monitoring them.
+Hands-on experience with Azure Virtual Desktop, Azure Arc, Entra ID, and Active Directory.
+Strong Terraform and PowerShell skills, plus working knowledge of Bicep/ARM, Azure CLI, and Bash.
+Experience building and running CI/CD in Azure DevOps Pipelines and GitHub Actions, including YAML pipelines and self-hosted agents or runners.
+Solid networking fundamentals across routing, BGP, DNS, DHCP, NAT, and VLANs, with the ability to tell a connected circuit apart from working routes.
+Depth in Windows infrastructure, including Windows Server, AD and DNS, sysprep, golden images, and domain join.
+Practical experience with Azure identity and security, including RBAC, PIM, service principals, conditional access, and Key Vault.
+Comfort owning environments end to end with no existing documentation, and debugging across several vendors at once.
+Excellent written and verbal communication, including runbooks, incident write-ups, and explaining trade-offs to non-infrastructure colleagues.
+
+Preferred Qualifications
+
+Nutanix AHV/Prism or VMware vSphere administration.
+Experience with ExpressRoute or other private interconnects, and with OVHcloud or comparable hosting providers.
+Experience with Hyper-V and SCVMM, Azure Stack HCI, or SCCM/ConfigMgr.
+Code signing and PKI experience, including Key Vault HSM, Authenticode, and EV certificates.
+Experience with Azure VM Image Builder and Compute Gallery.
+GitHub Enterprise administration, including larger runners, GitHub Apps, and CodeQL.
+Experience in the Microsoft end-user computing ecosystem, including Windows 365 and Microsoft Intune.
+
+What Success Looks Like
+
+Hybrid AVD environments across Azure, Nutanix, and vSphere are reproducible from code and documented well enough for anyone on the team to rebuild.
+Pipelines and build agents are reliable, and failures are diagnosed quickly, written up, and prevented from recurring.
+Engineering access is time-limited and least-privilege, and integrations run on service identities rather than personal credentials.
+Developers, QA, and product get the infrastructure they need without waiting, and cloud and tooling cost stays visible and under control.
+
+Benefits and Incentives
+
+Competitive Base and Incentive Plan
+Stock Options
+Health and Welfare Plans*
+Life and Disability Plans*
+Retirement Plan*
+Unlimited Flexible Paid Time Off, including your birthday off!
+Collaborative Team Culture
+
+* Benefits for international employees, outside the US, vary by country. 
+
+Nerdio is committed to a diverse and inclusive workplace. Nerdio is an equal opportunity employer and does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status. 
+
+Apply on company site
+Be careful - Don’t provide your bank or credit card details when applying for jobs. Don't transfer any money or complete suspicious online surveys. If you see something suspicious, report this job ad.
+Email to yourself or a friend
+Email job
+Discover Jora
+Browse jobs
+Browse salaries
+Find recruiter
+About
+FAQ
+Blog
+Reviews
+Browse Jobs in Australia
+Jobs in Sydney
+Jobs in Melbourne
+Jobs in Hobart
+Jobs in Brisbane
+Jobs in Perth
+Jobs in Darwin
+Jobs in Adelaide
+Connect with us
+LinkedIn
+TikTok
+Facebook
+YouTube
+Get the Jora app
+Contact us
+Privacy Statement
+Terms of Service
+©2026 Job Seeker Pty Ltd
