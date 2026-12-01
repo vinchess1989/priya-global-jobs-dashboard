@@ -35086,5 +35086,39 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": "job_descriptions/jetstar_airways_data_platform_engineer_253a335d.txt",
     "deletion_reason": "Deadline (2025-12-15) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Quality Engineer",
+    "company": "Metso",
+    "location": "Beresfield, New South Wales, Australia",
+    "url": "https://au.linkedin.com/jobs/view/quality-engineer-at-metso-4496262659",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires a Bachelor's degree in mechanical engineering and hands-on experience with metallurgical/material failure analysis, which does not align with the candidate's background in software/firmware engineering and technical communication.",
+    "id": "200e7297",
+    "source": "linkedin_au_quality_engineer",
+    "added_at": "2026-12-02T01:37:48+02:00",
+    "posted_date": "2026-12-02",
+    "deadline": "2026-11-04",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-11-04) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Document Controller",
+    "company": "Tianqi Lithium Energy Australia",
+    "location": "Kwinana Beach, Western Australia, Australia",
+    "url": "https://au.linkedin.com/jobs/view/document-controller-at-tianqi-lithium-energy-australia-4488284111",
+    "visited": "yes",
+    "matches_requirements": "maybe",
+    "reason": "The role aligns with her documentation and quality control background, but it is a mid-level document control position that does not explicitly mention visa sponsorship, which would be required for her to work in Australia.",
+    "id": "1a2d0127",
+    "source": "linkedin_au_documentation_specialist",
+    "added_at": "2026-12-02T01:38:31+02:00",
+    "posted_date": "2026-11-18",
+    "deadline": "2026-11-26",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-11-26) passed by more than 2 days and unreviewed"
   }
 ]

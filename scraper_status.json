@@ -1,9 +1,9 @@
 {
   "pid": 77072,
   "started_at": "2026-12-02T01:15:18+02:00",
-  "heartbeat_at": "2026-12-02T01:36:50+02:00",
+  "heartbeat_at": "2026-12-02T01:40:24+02:00",
   "phase": "reviewing",
-  "detail": "Principal Software Engineer",
-  "last_scrape_ok_at": "2026-12-02T01:35:53+02:00",
+  "detail": "Quality Coordinator",
+  "last_scrape_ok_at": "2026-12-02T01:38:32+02:00",
   "last_error": null
 }
