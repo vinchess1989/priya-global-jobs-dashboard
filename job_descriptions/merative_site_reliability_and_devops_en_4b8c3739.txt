@@ -1,0 +1,306 @@
+Title: Site Reliability and DevOps Engineering Lead
+Company: Merative
+Location: Ireland
+URL: https://ie.linkedin.com/jobs/view/site-reliability-and-devops-engineering-lead-at-merative-4494871441
+Posted: 2026-12-02
+Deadline: N/A
+Reason: The role is a strong match for her background in DevOps, CI/CD, and release management within a regulated, mission-critical healthcare software environment, and it is located in Ireland.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Site Reliability and DevOps Engineering Lead
+Merative  Ireland
+7 hours ago   Be among the first 25 applicants
+  
+
+See who Merative has hired for this role
+
+Apply 
+Save
+Micromedex by Merative is a trusted clinical decision support solution used by clinicians in thousands of hospitals, health systems, payers, and government agencies worldwide. For over 50 years, we’ve delivered evidence-based drug, toxicology, and disease information to help clinicians make confident, timely decisions and educate patients at the point of care. Today, Micromedex is evolving. With a modernized homepage and AI-powered search, clinicians can now find precise answers faster—supported by rigorously validated, evidence-based content. Our portfolio includes drug reference, IV compatibility, pediatric dosing, toxicology databases, and integrated calculators, all accessible via web and mobile. By combining authoritative content with intuitive, AI-enhanced tools, Micromedex empowers healthcare organizations to improve medication safety, reduce adverse events, and deliver better patient outcomes.
+
+Micromedex is seeking a highly skilled Platform Reliability & DevOps Engineering Lead who combines deep hands-on expertise in cloud services, infrastructure, and automation with a strong architectural understanding of distributed, high-availability systems.
+
+You will lead the platform team, ensuring our mission-critical clinical platform is highly available (24×7), performant, scalable, and secure.
+
+This role is both strategic and hands-on: you will define and drive the platform reliability and DevOps strategy, continuously improving system resilience and CI/CD capability, while partnering closely with engineering teams and vendors to embed operational excellence across the software lifecycle.
+
+You will be accountable for the end-to-end reliability, operability, and delivery capability of the Micromedex platform, unifying Site Reliability Engineering, DevOps, and CI/CD ownership into a single platform function. This includes owning platform reliability outcomes, DevOps enablement, and delivery pipelines to support scalable, high-availability systems and faster, safer releases.
+
+You are passionate about automation, proactive in addressing reliability and performance challenges, and committed to maintaining the trust of clinicians worldwide through resilient system design, strong operational discipline, and rapid incident response.
+
+Responsibilities:
+
+People & Team Leadership
+
+
+Lead, mentor, and grow Platform / DevOps engineers
+Build a high-performing Platform team
+Drive accountability for platform reliability and delivery outcomes
+Lead vendors to deliver capabilities in production.
+
+
+
+Production Engineering & Platform Operations
+
+
+Ensure platform capabilities accelerate product delivery, remove bottlenecks.
+Defines and enforces platform engineering standards and DevOps practices across all teams and vendors
+Lead capacity planning, performance optimization, and cost efficiency
+Define operational standards, runbooks, and reliability practices
+Accountable for platform reliability outcomes at enterprise/product level
+
+
+
+Platform Strategy and Leadership
+
+
+Act as technical authority across platform, reliability, and delivery
+Define platform strategy and roadmap
+Govern delivery across internal teams and vendors
+
+
+
+Platform Reliability Ownership
+
+
+Own SLIs, SLOs, and error budgets
+Lead resilience engineering, observability, and failure design
+Drive proactive risk reduction and continuous improvement
+Own incident management frameworks and continuous improvement
+
+
+
+CI/CD and Release Engineering
+
+
+Own end-to-end pipeline architecture and release automation
+Standardize, secure, and fully automate pipelines
+Drive continuous integration, delivery, and validation practices
+
+
+
+Incident Leadership
+
+
+Lead Sev1 response, escalation, and recovery
+Own RCA and drive systemic fixes (not point fixes)
+
+
+
+Introduce AI-enabled pipeline optimization and quality gates
+
+
+Embed AI into monitoring, risk prediction, and CI/CD optimization
+Drive automation to reduce operational toil and improve decision-making
+
+
+
+Required Skills:
+
+
+Bachelor’s degree in computer science, Engineering, or a related field.
+8+ years of hands-on experience in software operations, DevOps and Site Reliability Engineering, including managing large-scale, mission-critical systems.
+Strong proficiency in at least one programming or scripting language (e.g., Python, Bash, or Java) for automation and tool integration.
+Excellent understanding of modern software delivery pipelines and DevOps practices, including CI/CD, configuration management, and version control (Git).
+Demonstrated experience in releasing to and operating mission-critical, high-availability SaaS platforms, while providing technical leadership to Platform teams and effectively influencing stakeholders and vendors across Product, Architecture, and Operations.
+Expertise in Site Reliability Engineering, DevOps, and Platform Engineering, driving reliability through SLI/SLOs, incident management, CI/CD architecture, and release automation.
+Experience with Cloud, Systems & Infrastructure (DB2, Oracle, Infinispan, OpenLiberty) & Automation-first engineering with proven usage of AI (self-healing, triage).
+Expertise with Java application platforms and runtimes (performance tuning, troubleshooting, production operations)
+Expertise in designing and scaling distributed, fault-tolerant systems, with strong database optimization capabilities across DB2, Oracle, and PostgreSQL environments.
+Experience with multi-region/active-active environments, observability frameworks (monitoring, logging, tracing), and embedding reliability engineering practices throughout the SDLC.
+Clear and confident communication skills with ability to lead teams and collaborate effectively across engineering, product, and architecture teams.
+Proven track record ensuring high availability and performance in production environments, with expertise in fault-tolerant, distributed system design.
+Exceptional problem-solving skills, with experience diagnosing complex system issues under pressure and driving them to resolution.
+Self-driven and proactive, with a passion for automating manual processes and continuously improving systems to enhance reliability and team productivity.
+
+
+
+Preferred Skills:
+
+
+DB2, Oracle, Infinispan, OpenLiberty, Azure
+Infrastructure as Code (Terraform or similar)
+Containerisation and orchestration (Docker/Kubernetes)
+
+
+
+Compensation
+
+The salary range provided in this job posting is intended to reflect the general market value for the position. The actual salary offered may vary based on factors such as the candidate’s experience, qualifications, skills, and the specific requirements of the role. This range may also be subject to change as market conditions evolve. We encourage open communication throughout the interview process to discuss compensation expectations. For base-salary + commission sales roles, the range represents On-Target Earnings.
+
+Min – Max :
+
+€71,273.53 - €106,910.29 (EUR)
+
+Benefits
+
+The benefits described represent the current offerings at our organization, however, benefits are subject to change and may vary by location and employment status. We strive to provide a comprehensive benefits package that supports our employees’ health, wellness, and financial goals. Please note that benefits may be discussed in more detail during the hiring process.
+
+
+Vacation to help you rest, recharge, and connect with loved ones
+Paid leave benefits
+Health plan cover through Irish Life Health
+Employer and employee pension contributions
+Bike2work program/benefits
+Tuition reimbursement, life insurance, EAP – and more!
+
+
+
+It is the policy of Merative to provide equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, HIV status, or any other characteristic protected by federal, state or local law. In addition, Merative will provide reasonable accommodations for qualified individuals with disabilities.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+IT Services and IT Consulting
+  
+
+Referrals increase your chances of interviewing at Merative by 2x
+
+See who you know
+
+Get notified about new DevOps Manager jobs in Ireland.
+
+Sign in to create job alert
+Similar jobs
+Staff Site Relability Engineer
+Staff Site Relability Engineer
+Overstory
+Ireland
+5 days ago
+Senior Site Reliability Engineer
+Senior Site Reliability Engineer
+Camunda
+County Galway, Ireland
+2 days ago
+Senior Platform Engineer
+Senior Platform Engineer
+Attio
+Ireland
+1 week ago
+DevOps Engineer (Observability)
+DevOps Engineer (Observability)
+Twilio
+Ireland
+1 week ago
+Site Reliability Engineer - Platform Reliability
+Site Reliability Engineer - Platform Reliability
+Elastic
+Ireland
+€72,800 - €115,100
+6 days ago
+Site Reliability Engineer
+Site Reliability Engineer
+McAfee
+Cork, County Cork, Ireland
+2 weeks ago
+Show more jobs like this 
+People also viewed
+Engineering Manager, Site Reliability Engineering
+Engineering Manager, Site Reliability Engineering
+
+General Motors
+
+Limerick, County Limerick, Ireland
+3 weeks ago
+DevSecOps Engineer
+DevSecOps Engineer
+
+Holafly
+
+Ireland
+1 day ago
+Forward Deploy Engineer - EMEA
+Forward Deploy Engineer - EMEA
+
+honeycomb.io
+
+Ireland
+5 hours ago
+Site Reliability Engineering Technical Lead
+Site Reliability Engineering Technical Lead
+
+AMCS Group
+
+Limerick, County Limerick, Ireland
+1 day ago
+IT Dev Senior Manager Irish Life
+IT Dev Senior Manager Irish Life
+
+Irish Life
+
+Dublin, County Dublin, Ireland
+4 days ago
+Senior Lead SRE (DSS)
+Senior Lead SRE (DSS)
+
+JPMorganChase
+
+Dublin, County Dublin, Ireland
+3 days ago
+Engineering Manager – Developer Infrastructure
+Engineering Manager – Developer Infrastructure
+
+nineDots.io
+
+Ireland
+4 days ago
+Senior Site Reliability Engineer
+Senior Site Reliability Engineer
+
+JuiceX
+
+Ireland
+2 months ago
+Sr. Cloud Engineer
+Sr. Cloud Engineer
+
+McKesson
+
+Cork, County Cork, Ireland
+4 days ago
+Senior Software Engineer, Platform
+Senior Software Engineer, Platform
+
+Astronomer
+
+Dublin, County Dublin, Ireland
+1 week ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
