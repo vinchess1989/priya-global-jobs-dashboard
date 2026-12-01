@@ -390955,5 +390955,53 @@
     "deadline": "Open until filled",
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null
+  },
+  {
+    "title": "Software Engineering Manager",
+    "company": "Capital One UK",
+    "location": "London, United Kingdom",
+    "url": "https://www.cv-library.co.uk/job/225884697/software-engineering-manager",
+    "visited": "yes",
+    "matches_requirements": "maybe",
+    "reason": "The role is a strong fit for her experience in regulated environments and CI/CD, but it is a management position that emphasizes backend development leadership, which borders on the 'pure feature-development' exclusion.",
+    "id": "4d34175d",
+    "source": "cv_library_release_manager",
+    "added_at": "2026-12-01T02:24:45+02:00",
+    "posted_date": "2026-11-30",
+    "deadline": "N/A",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null
+  },
+  {
+    "title": "IT Data Project Manager",
+    "company": "Extract from page",
+    "location": "Extract from page",
+    "url": "https://www.cv-library.co.uk/job/225888162/it-data-project-manager",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The job description is inaccessible due to a security block, making it impossible to verify the role requirements, location, or company details.",
+    "id": "0e0d334b",
+    "source": "cv_library_release_manager",
+    "added_at": "2026-12-01T02:24:45+02:00",
+    "posted_date": "N/A",
+    "deadline": "N/A",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null
+  },
+  {
+    "title": "Service Manager",
+    "company": "Extract from page",
+    "location": "Extract from page",
+    "url": "https://www.cv-library.co.uk/job/225887386/service-manager",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The job description is inaccessible due to a security block, preventing verification of the role's requirements, location, and company details.",
+    "id": "7d3582af",
+    "source": "cv_library_release_manager",
+    "added_at": "2026-12-01T02:24:45+02:00",
+    "posted_date": "N/A",
+    "deadline": "N/A",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null
   }
 ]
