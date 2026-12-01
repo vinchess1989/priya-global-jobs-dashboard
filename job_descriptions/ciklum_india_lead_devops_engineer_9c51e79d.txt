@@ -1,0 +1,229 @@
+Title: Lead DevOps Engineer
+Company: Ciklum India
+Location: Chennai, Tamil Nadu, India
+URL: https://in.linkedin.com/jobs/view/lead-devops-engineer-at-ciklum-india-4496326939
+Posted: 2026-12-01
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive experience in DevOps, CI/CD pipeline ownership, and release management, and it is located in India, one of her target countries.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Lead DevOps Engineer
+Ciklum India  Chennai, Tamil Nadu, India
+1 day ago  46 applicants
+  
+
+See who Ciklum India has hired for this role
+
+Apply 
+Save
+Job Description
+
+Ciklum is looking for a Lead DevOps Engineer to join our team full-time in India.
+
+We are a custom product engineering company that supports both multinational organizations and scaling startups to solve their most complex business challenges. With a global team of over 4,000 highly skilled developers, consultants, analysts and product owners, we engineer technology that redefines industries and shapes the way people live.
+
+About The Role
+
+As a Lead DevOps Engineer, become a part of a cross-functional development team engineering experiences of tomorrow.
+
+Responsibilities
+
+
+Set up dev, test and prod environments in the client’s AWS accounts, working with cloud governance on network paths and standards
+Build CI/CD pipelines for the gateway, adapters and supporting services
+Configure secrets management, service accounts and credential rotation
+Implement logging, tracing and observability baselines with correlation IDs
+Deploy the API gateway (AWS API Gateway or Kong) using vendor-neutral policies
+Produce the deployment view, environment and connectivity matrix, and credentials request
+Build monitoring, alerting, runbooks, rollback plans and the operational handover pack
+Support production releases through change control and hypercare
+
+
+Requirements
+
+
+4+ years in DevOps or platform engineering on AWS
+Infrastructure as code (Terraform or CloudFormation) and CI/CD tooling (GitHub Actions, GitLab CI, Jenkins or similar)
+Experience with AWS API Gateway or Kong, Lambda or containers (ECS/EKS), and VPC networking
+Secrets management (AWS Secrets Manager or Vault) and IAM best practice
+Observability tooling such as CloudWatch, OpenTelemetry or Datadog
+Experience writing runbooks and handing over to client operations teams
+Comfortable working within enterprise change control and cloud governance
+Nice to have: AWS certification, or experience supporting conversational AI or contact centre platforms
+
+
+What’s in it for you?
+
+
+Strong community: Work alongside top professionals in a friendly, open-door environment
+Growth focus: Take on large-scale projects with a global impact and expand your expertise
+Tailored learning: Boost your skills with internal events (meetups, conferences, workshops), Udemy access, language courses, and company-paid certifications
+Endless opportunities: Explore diverse domains through internal mobility, finding the best fit to gain hands-on experience with cutting-edge technologies
+Care: We’ve got you covered with company-paid medical insurance, mental health support, and financial & legal consultations
+
+
+About Us
+
+At Ciklum, we are always exploring innovations, empowering each other to achieve more, and engineering solutions that matter. With us, you’ll work with cutting-edge technologies, contribute to impactful projects, and be part of a One Team culture that values collaboration and progress.
+
+India is a strategic innovation hub for Ciklum, with growing teams in Chennai and Pune leading advancements in EdgeTech, AR/VR, IoT, and beyond. Join us to collaborate on game-changing solutions and take your career to the next level.
+
+Explore, empower, engineer with Ciklum!
+
+Interested already? We would love to get to know you! Submit your application. We can’t wait to see you at Ciklum.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+IT Services and IT Consulting
+  
+
+Referrals increase your chances of interviewing at Ciklum India by 2x
+
+See who you know
+
+Get notified about new DevOps Engineer jobs in Chennai, Tamil Nadu, India.
+
+Sign in to create job alert
+Similar jobs
+Senior/Lead DevOps Engineer
+Senior/Lead DevOps Engineer
+Ericsson
+Chennai, Tamil Nadu, India
+1 week ago
+Staff DevOps Engineer / Team Lead - Chennai, India
+Staff DevOps Engineer / Team Lead - Chennai, India
+Exasol
+Chennai, Tamil Nadu, India
+2 weeks ago
+Principal Engineer DevOps
+Principal Engineer DevOps
+Lexitas
+Chennai, Tamil Nadu, India
+1 week ago
+DevOps Engineer
+DevOps Engineer
+Accenture in India
+Chennai, Tamil Nadu, India
+2 months ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+IDFC FIRST Bank
+Chennai, Tamil Nadu, India
+1 week ago
+Lead Engineer - DevOps
+Lead Engineer - DevOps
+ValGenesis
+Chennai, Tamil Nadu, India
+2 weeks ago
+Show more jobs like this 
+People also viewed
+Devops Production Support
+Devops Production Support
+
+Intuitive Apps Inc.
+
+Chennai, Tamil Nadu, India
+1 month ago
+Google Cloud Platform Lead
+Google Cloud Platform Lead
+
+WPP
+
+Chennai, Tamil Nadu, India
+2 weeks ago
+Devops Engineer
+Devops Engineer
+
+Kumaran Systems
+
+Chennai, Tamil Nadu, India
+3 days ago
+DevOps Technology Lead Analyst - Vice President
+DevOps Technology Lead Analyst - Vice President
+
+Citi
+
+Chennai, Tamil Nadu, India
+4 days ago
+Cloud Platforms Infrastructure Engineer
+Cloud Platforms Infrastructure Engineer
+
+Guidehouse
+
+Chennai, Tamil Nadu, India
+1 day ago
+30275-DEV OPS L4 (7.1-9 years)-CHE
+30275-DEV OPS L4 (7.1-9 years)-CHE
+
+CGI
+
+Chennai, Tamil Nadu, India
+2 weeks ago
+DevOps Engineer
+DevOps Engineer
+
+Nokia
+
+Chennai, Tamil Nadu, India
+2 weeks ago
+Senior DevOps Engineer – Observability Platform
+Senior DevOps Engineer – Observability Platform
+
+Qualcomm
+
+Chennai, Tamil Nadu, India
+2 weeks ago
+Lead Azure DevOps Engineer
+Lead Azure DevOps Engineer
+
+UST
+
+Chennai, Tamil Nadu, India
+1 week ago
+Staff Site Reliability Engineer
+Staff Site Reliability Engineer
+
+Trimble Inc.
+
+Chennai, Tamil Nadu, India
+2 weeks ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Ciklum India
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

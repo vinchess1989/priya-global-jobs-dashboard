@@ -1,0 +1,328 @@
+Title: Senior DevOps Engineer
+Company: NiCE
+Location: Pune City, Maharashtra, India
+URL: https://in.linkedin.com/jobs/view/senior-devops-engineer-at-nice-4494827785
+Posted: 2026-12-02
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive experience in CI/CD, release automation, and DevOps, and it is located in India, which is one of her target countries.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Senior DevOps Engineer
+NiCE  Pune City, Maharashtra, India
+12 hours ago  52 applicants
+  
+
+See who NiCE has hired for this role
+
+Apply 
+Save
+At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you.
+
+So, what's the role all about?
+
+We are seeking a highly skilled Senior DevOps Engineer to join our engineering organization. In this role, you will be responsible for designing, automating, and optimizing cloud infrastructure, CI/CD pipelines, and observability frameworks that support mission-critical applications. You will collaborate closely with engineering, quality, product, and operations teams to improve deployment efficiency, system reliability, scalability, and operational excellence.
+
+How will you make an impact?
+
+Cloud Infrastructure & Platform Engineering
+
+
+Design, implement, and manage highly available and scalable cloud infrastructure on AWS.
+Build and maintain Infrastructure as Code (IaC) solutions using Terraform and AWS CloudFormation.
+Manage networking, security, access controls, and cloud governance across multiple environments.
+Optimize platform performance, availability, and cost efficiency.
+
+
+CI/CD & Release Automation
+
+
+Develop, maintain, and enhance CI/CD pipelines using Jenkins and GitHub Actions.
+Automate build, test, deployment, and release processes to accelerate software delivery.
+Implement deployment strategies including rollback mechanisms, approval gates, and environment promotion workflows.
+Drive continuous improvement initiatives to increase release velocity and deployment reliability.
+
+
+Containerization & Kubernetes Management
+
+
+Manage Kubernetes environments, with strong preference for Amazon EKS.
+Provision, scale, troubleshoot, and optimize Kubernetes clusters and workloads.
+Containerize applications using Docker and deploy services on ECS and EKS.
+Ensure cluster security, networking, observability, and operational best practices.
+
+
+Observability & Reliability Engineering
+
+
+Design, implement, and optimize monitoring, logging, and alerting solutions.
+Configure and maintain observability platforms including Prometheus, Grafana, and OpenTelemetry (OTEL).
+Improve system visibility, incident response, and troubleshooting capabilities.
+Establish platform health metrics and operational dashboards.
+
+
+AI-Driven Automation
+
+
+Leverage modern AI-powered tools such as GitHub Copilot to improve development and operational efficiency.
+Drive adoption of AI-assisted workflows within DevOps practices.
+Explore AI-driven automation opportunities across CI/CD, infrastructure management, and operational processes.
+
+
+Collaboration & Continuous Improvement
+
+
+Partner with Engineering, QA, Product, and Operations teams to streamline development and deployment processes.
+Champion DevOps best practices and automation-first approaches.
+Contribute to infrastructure modernization, reliability initiatives, and engineering excellence programs.
+Participate in production support and on-call rotations as required.
+
+
+Have you got what it takes?
+
+Required Qualifications
+
+
+Bachelor's degree in Computer Science, Information Technology, Engineering, or related field.
+6-9 years of hands-on experience in DevOps, Site Reliability Engineering, or Cloud Platform Engineering.
+Strong experience managing Kubernetes environments, preferably Amazon EKS.
+Deep expertise with AWS services including:
+EC2
+ECS
+EKS
+S3
+RDS
+IAM
+VPC
+CloudFront
+Route 53
+Strong experience with Infrastructure as Code using Terraform and AWS CloudFormation.
+Proven expertise in CI/CD pipeline development using Jenkins and GitHub Actions.
+Proficiency in Python, Shell scripting, or Groovy.
+Strong understanding of Docker and container orchestration technologies.
+Experience implementing monitoring and observability solutions using Prometheus, Grafana, CloudWatch, ELK, and OpenTelemetry.
+Excellent problem-solving, communication, and stakeholder management skills.
+
+
+Preferred Qualifications
+
+
+Experience with Kafka and AWS MSK.
+Experience supporting large-scale cloud-native applications.
+Familiarity with security best practices for Kubernetes and cloud platforms.
+Exposure to AI-driven engineering and automation practices.
+
+
+Preferred Certifications
+
+
+AWS Certified DevOps Engineer – Professional
+AWS Certified Solutions Architect
+Certified Kubernetes Administrator (CKA)
+HashiCorp Terraform Associate
+
+
+What's in it for you?
+
+Join an ever-growing, market-disrupting global organization where you'll work with cutting-edge cloud, DevOps, and AI technologies while helping build highly scalable systems that power millions of customer interactions worldwide.
+
+Known for its award-winning culture, NICE offers a fast-paced environment, opportunities for professional growth, and the chance to work with some of the industry's most talented engineers.
+
+Requisition ID: 12065
+
+Reporting into: Tech Manager, Engineering, CX
+
+Role Type: Individual Contributor
+
+About NiCE
+
+NICE Ltd. (NASDAQ: NICE) software products are used by 25,000+ global businesses, including 85 of the Fortune 100 corporations, to deliver extraordinary customer experiences, fight financial crime and ensure public safety. Every day, NiCE software manages more than 120 million customer interactions and monitors 3+ billion financial transactions.
+
+Known as an innovation powerhouse that excels in AI, cloud and digital, NiCE is consistently recognized as the market leader in its domains, with over 8,500 employees across 30+ countries.
+
+NiCE is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, age, sex, marital status, ancestry, neurotype, physical or mental disability, veteran status, gender identity, sexual orientation or any other category protected by law.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Software Development
+  
+
+Referrals increase your chances of interviewing at NiCE by 2x
+
+See who you know
+
+Get notified about new DevOps Engineer jobs in Pune City, Maharashtra, India.
+
+Sign in to create job alert
+Jobs
+Oracle Database Consultant jobs
+Senior DevOps Engineer
+Similar jobs
+Senior DevOps Engineer
+Senior DevOps Engineer
+Siemens
+Pune Division, Maharashtra, India
+2 weeks ago
+Senior DevOps and Infrastructure Engineer
+Senior DevOps and Infrastructure Engineer
+NVIDIA
+Pune City, Maharashtra, India
+1 week ago
+Senior DevOps Engineer - Assistant Vice President
+Senior DevOps Engineer - Assistant Vice President
+Citi
+Pune Division, Maharashtra, India
+4 days ago
+DevOps Engineer
+DevOps Engineer
+Barclays
+Pune Division, Maharashtra, India
+2 months ago
+Cloud & DevOps Infrastructure Engineer
+Cloud & DevOps Infrastructure Engineer
+Barclays
+Pune Division, Maharashtra, India
+3 days ago
+DevOps Engineer
+DevOps Engineer
+Accenture in India
+Pune Division, Maharashtra, India
+2 weeks ago
+Show more jobs like this 
+People also viewed
+Cloud Platform Engineer
+Cloud Platform Engineer
+
+PUMA Group
+
+Pune Division, Maharashtra, India
+4 days ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+
+ACA Group
+
+Pune Division, Maharashtra, India
+6 days ago
+Senior Software Engineer - DevOps
+Senior Software Engineer - DevOps
+
+Rapid7
+
+Pune Division, Maharashtra, India
+2 weeks ago
+DevOps SE III
+DevOps SE III
+
+Keywords Studios
+
+Pune Division, Maharashtra, India
+1 week ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+
+Qualys
+
+Pune Division, Maharashtra, India
+1 week ago
+Senior Software Engineer - (DevOps / SRE)
+Senior Software Engineer - (DevOps / SRE)
+
+Rapid7
+
+Pune Division, Maharashtra, India
+6 days ago
+SRE Engineer
+SRE Engineer
+
+Siemens Digital Industries Software
+
+Pune Division, Maharashtra, India
+1 week ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+
+thinkbridge
+
+Pune Division, Maharashtra, India
+6 days ago
+DevOps Engineer
+DevOps Engineer
+
+Mphasis
+
+Pune District, Maharashtra, India
+1 week ago
+Sr. DevOps Engineer
+Sr. DevOps Engineer
+
+Ascentt
+
+Pune Division, Maharashtra, India
+2 months ago
+Similar Searches
+Oracle Database Consultant jobs
+467 open jobs
+Senior Content Developer jobs
+720 open jobs
+Financial Sales Consultant jobs
+2,357 open jobs
+Staff Technical Writer jobs
+127 open jobs
+Commission Manager jobs
+2,318 open jobs
+Government Sales Manager jobs
+28 open jobs
+Regional Business Head jobs
+1,681 open jobs
+Channel Account Executive jobs
+834 open jobs
+Director Channel Sales jobs
+350 open jobs
+Partner Account Executive jobs
+505 open jobs
+Logistics Account Manager jobs
+14 open jobs
+Lead Infrastructure Engineer jobs
+1,352 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at NiCE
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

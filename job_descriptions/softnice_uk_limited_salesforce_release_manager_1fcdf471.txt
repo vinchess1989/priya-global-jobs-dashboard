@@ -1,0 +1,326 @@
+Title: Salesforce Release Manager
+Company: SOFTNICE UK LIMITED
+Location: London Area, United Kingdom
+URL: https://uk.linkedin.com/jobs/view/salesforce-release-manager-at-softnice-uk-limited-4494829916
+Posted: 2026-12-02
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive experience in Salesforce release management, CI/CD, and configuration management, and it is located in a target country (UK).
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Salesforce Release Manager
+SOFTNICE UK LIMITED  London Area, United Kingdom
+10 hours ago   Be among the first 25 applicants
+  
+
+See who SOFTNICE UK LIMITED has hired for this role
+
+Apply
+Save
+
+Role Overview
+
+We are seeking an experienced Salesforce Release Manager with 8+ years of hands-on experience in managing complex Salesforce release cycles, environments, and deployment pipelines on the Azure platform. The ideal candidate will own the end-to-end release process across multiple Salesforce orgs, ensure deployment quality, and drive continuous improvement in release automation and governance. This role is based in London and follows a hybrid working model.
+
+
+
+
+
+
+
+Key Responsibilities
+
+Own and manage the full Salesforce release lifecycle, including planning, scheduling, coordination, and execution.
+Define and enforce release management standards, governance, and approval workflows.
+Coordinate releases across multiple Salesforce environments such as development, UAT, staging, and production.
+Manage deployment pipelines using Salesforce-native release tools integrated with Azure DevOps.
+Integrate Salesforce deployments with Azure Pipelines for CI/CD, and manage source and branching using Azure Repos.
+Collaborate with development, QA, business analysis, and product teams to align release scope and timelines.
+Manage source control strategies, branching models, and merge processes using Azure Repos.
+Oversee sandbox strategy, refresh cycles, and environment hygiene.
+Identify and mitigate release risks, dependencies, and conflicts.
+Drive automation of repetitive release tasks and improve deployment reliability.
+Maintain release documentation, runbooks, and post-release reviews.
+Track and report release KPIs such as deployment success rate, lead time, change failure rate, and rollback frequency.
+Ensure compliance with internal change management policies and external regulatory requirements.
+Mentor and coach release engineers and DevOps team members.
+Stay current with Salesforce release management tools, DevOps practices, and Azure platform updates.
+
+
+
+
+
+
+
+Required Qualifications
+
+8+ years of experience in Salesforce release management, Salesforce DevOps, or Salesforce platform engineering.
+3+ years of experience in a lead, manager, or senior technical role.
+Deep hands-on experience with Salesforce deployment tools:
+Salesforce DevOps Center
+Gearset
+Copado
+Flosum
+Ant Migration Tool
+Salesforce CLI
+Strong experience with Azure DevOps Services, including Azure Pipelines and Azure Repos.
+Proficiency in source control and branching strategies using Azure Repos.
+Solid understanding of Salesforce architecture:
+Sales Cloud, Service Cloud, Experience Cloud, or similar
+Apex, VisualForce, Lightening Web Components
+Salesforce APIs and integrations
+Experience with sandbox management and environment strategy.
+Experience with release governance, change management, and approval processes.
+Familiarity with agile methods such as Scrum or Kanban.
+Excellent communication, coordination, and stakeholder management skills.
+Strong problem-solving and analytical thinking.
+
+
+
+
+
+
+
+Preferred Qualifications
+
+Salesforce certifications such as:
+Salesforce Certified Administrator
+Salesforce Certified Platform Developer
+Salesforce Certified Advanced Administrator
+Salesforce Certified DevOps Specialist
+Microsoft Azure certification such as Azure Solutions Architect or Azure DevOps Engineer Expert.
+Experience with Salesforce release management in large enterprise orgs.
+Experience with multi-org or multi-tenant Salesforce landscapes.
+Knowledge of containerization and orchestration on Azure:
+Docker containers
+Azure Kubernets Service (AKSS)
+Experience with test automation in Salesforce using Provar, Selenium, or similar.
+Experience with monitoring and observability using Azure Monitor and Application Insights.
+Exposure to Salesforce security, sharing rules, and compliance requirements.
+Experience leading distributed or remote release teams.
+
+
+
+
+
+
+
+Leadership and Soft Skills
+
+Strong mentoring and team development ability.
+Ability to make release decisions and defend deployment strategy choices.
+Excellent coordination and negotiation skills across multiple teams.
+Strong ownership and accountability for release outcomes.
+Ability to work under release pressure and manage multiple priorities.
+Clear written and verbal communication with technical and non-technical partners.
+Ability to drive process improvement and adoption of new release practices.
+
+
+
+
+
+
+
+Key Performance Indicators
+
+Release deployment success rate.
+Change failure rate and rollback frequency.
+Lead time from code commit to production deployment.
+Release cycle time and predictability.
+Environment stability and sandbox refresh success.
+Automation adoption across release tasks.
+Team skill growth and release process maturity.
+
+
+
+
+
+
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Contract
+Industries
+IT Services and IT Consulting
+  
+
+Referrals increase your chances of interviewing at SOFTNICE UK LIMITED by 2x
+
+See who you know
+
+Get notified about new Release Manager jobs in London Area, United Kingdom.
+
+Sign in to create job alert
+Jobs
+Change And Release Manager jobs
+Salesforce Release Manager
+Similar jobs
+Salesforce Release Manager
+Salesforce Release Manager
+SoftNice
+London Area, United Kingdom
+9 hours ago
+Salesforce Release Manager
+Salesforce Release Manager
+Infinity Quest
+London Area, United Kingdom
+12 hours ago
+Salesforce Release Manager
+Salesforce Release Manager
+Codeconvergence Limited (CCL)
+Greater London, England, United Kingdom
+12 hours ago
+Delivery Manager
+Delivery Manager
+Exclaimer
+London, England, United Kingdom
+£80,000 - £85,000
+4 days ago
+Salesforce Copado Release Manager
+Salesforce Copado Release Manager
+Insight International (UK) Ltd
+London Area, United Kingdom
+14 hours ago
+Release Manager
+Release Manager
+Elexon
+London Area, United Kingdom
+8 hours ago
+Show more jobs like this 
+People also viewed
+Lead Platform Manager
+Lead Platform Manager
+
+Reconomy
+
+London Area, United Kingdom
+5 days ago
+Platform Manager (Customer)
+Platform Manager (Customer)
+
+Burberry
+
+London, England, United Kingdom
+5 days ago
+Technical Program Manager
+Technical Program Manager
+
+Sony Interactive Entertainment
+
+London, England, United Kingdom
+1 week ago
+Payments - Product Delivery Manager International onboarding - Digital & Design - Vice President - London
+Payments - Product Delivery Manager International onboarding - Digital & Design - Vice President - London
+
+JPMorganChase
+
+Greater London, England, United Kingdom
+2 weeks ago
+Senior Product Delivery Manager
+Senior Product Delivery Manager
+
+EY
+
+London, England, United Kingdom
+1 week ago
+Technical Delivery Lead - OSS
+Technical Delivery Lead - OSS
+
+Sky
+
+London Area, United Kingdom
+1 week ago
+Programme Lead – Salesforce & Digital Transformation
+Programme Lead – Salesforce & Digital Transformation
+
+Steadman Brown
+
+London Area, United Kingdom
+£80,000 - £90,000
+4 days ago
+Salesforce Release Manager
+Salesforce Release Manager
+
+Falcon Smart IT (FalconSmartIT)
+
+London Area, United Kingdom
+11 hours ago
+Salesforce Release Manager
+Salesforce Release Manager
+
+Falcon Smart IT (FalconSmartIT)
+
+London, England, United Kingdom
+12 hours ago
+Manager, GTM Platform Engineering
+Manager, GTM Platform Engineering
+
+Harvey
+
+London Area, United Kingdom
+1 week ago
+Similar Searches
+Change And Release Manager jobs
+228 open jobs
+Unix Consultant jobs
+319 open jobs
+Release Engineer jobs
+2,904 open jobs
+Deployment Manager jobs
+11,482 open jobs
+Build And Release Engineer jobs
+2,631 open jobs
+Configuration Manager jobs
+661 open jobs
+Change Manager jobs
+19,466 open jobs
+Problem Manager jobs
+4,516 open jobs
+Contract Test Engineer jobs
+393 open jobs
+Assistant Professor of Mathematics jobs
+120 open jobs
+Delivery Manager jobs
+32,530 open jobs
+Game Producer jobs
+190 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at SOFTNICE UK LIMITED
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
