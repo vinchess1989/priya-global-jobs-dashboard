@@ -1,9 +1,9 @@
 {
   "pid": 77072,
   "started_at": "2026-12-02T01:15:18+02:00",
-  "heartbeat_at": "2026-12-02T01:21:51+02:00",
+  "heartbeat_at": "2026-12-02T01:25:50+02:00",
   "phase": "reviewing",
-  "detail": "Data Platform Engineer",
-  "last_scrape_ok_at": "2026-12-02T01:19:30+02:00",
+  "detail": "Senior DevOps Engineer",
+  "last_scrape_ok_at": "2026-12-02T01:23:57+02:00",
   "last_error": null
 }

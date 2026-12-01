@@ -1,0 +1,328 @@
+Title: Sr Dev Ops Engineer I
+Company: Jeppesen ForeFlight
+Location: Montreal, Quebec, Canada
+URL: https://ca.linkedin.com/jobs/view/sr-dev-ops-engineer-i-at-jeppesen-foreflight-4494070685
+Posted: 1 viikko sitten
+Deadline: Open until filled
+Reason: The role aligns with her DevOps and release management background, is located in an eligible country (Canada), and explicitly offers visa sponsorship.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn kunnioittaa yksityisyyttäsi
+
+LinkedIn ja kolmannet osapuolet käyttävät välttämättömiä ja ei-välttämättömiä evästeitä palvelujemme tarjoamiseen, suojaamiseen, analysointiin ja parantamiseen sekä osuvien mainosten näyttämiseen sinulle (mukaan lukien ammattilais- ja työpaikkailmoitukset) LinkedInissä ja niiden ulkopuolella. Lisätietoja on evästekäytännössämme.
+
+Hyväksy ei-välttämättömien evästeiden käyttö valitsemalla Hyväksy tai estä niiden käyttö valitsemalla Hylkää. Voit päivittää valintasi milloin tahansa asetuksista.
+
+Hyväksy Hylkää
+Hyppää pääsisältöön
+LinkedIn
+Työt
+Poista teksti
+Poista teksti
+Kirjaudu sisään
+Liity nyt
+Sr Dev Ops Engineer I
+Jeppesen ForeFlight  Montreal, Quebec, Canada
+1 viikko sitten  87 Hakijoiden
+  
+
+Katso, kuka Jeppesen ForeFlight on palkattu tähän rooliin
+
+Hae 
+Tallenna
+Arvioi sopivuuttasi tekoälyn avulla
+
+Hanki tekoälypohjaisia neuvoja tähän työhön ja muita eksklusiivisia ominaisuuksia.
+
+Olenko sopiva tähän työhön?
+Räätälöi ansioluetteloni
+Cloud Deployment & DevOps Engineer
+
+Level 3 (3–6 years) –Montreal, Canada
+
+Jeppesen ForeFlight is one of the largest software development companies in Gothenburg. We develop innovative optimization solutions for the world's leading airlines. We are dedicated to continuous improvement, delivering more value to our clients, and exploring emerging technologies such as quantum computing, AI, and big data analytics.
+
+Jeppesen is looking for a Cloud Deployment & DevOps Engineer for our Digital Solutions & Analytics implementation department, based in Montreal, Canada. You will join a newly established team that supports internal implementation projects by managing deployed applications and configuration environments – spanning AWS, Customer Managed Deployments (CMD), and, for some projects, internal VM/RHEL-based servers – as well as the build pipelines and tooling around them. This is a Hybrid opportunity from Montreal Canada
+
+Key Responsibilities
+
+What You'll Do
+
+
+Manage and support deployed applications and configuration environments across AWS, Customer Managed Deployments, and (for some projects) on-premises/VM-based infrastructure.
+Support deployment-related tooling and build pipelines, and coach implementation teams on how applications are deployed, maintained, and extended throughout the project lifecycle.
+Provide technical support to projects as needed, and take part in customer-facing discussions on application security and other deployment topics.
+Work closely with our product development organization to evolve the toolchain, deployment solutions, and processes – making daily work easier and more efficient for implementation teams and developers.
+As part of a brand-new team, help define ways of working, and be comfortable both reaching out to other teams for guidance and taking initiative yourself.
+Support the long-term move from VM/server-based configuration environments toward cloud-based, Kubernetes-driven deployments.
+
+
+
+You'll take an active, hands-on role deploying and maintaining applications and configuration environments, supporting implementation teams day to day, and contributing ideas as we shape a brand-new team's ways of working.
+
+Basic Qualifications
+
+
+3–6 years of relevant working experience in cloud deployment, DevOps, or platform engineering
+Experience working with Python
+Experience with Kubernetes and container technologies (e.g., Docker)
+Experience working within AWS
+Experience with Oracle and/or PostgreSQL
+Experience with GitHub workflows/actions; exposure to GitLab pipelines is a plus
+Growing familiarity with cloud security and authentication/authorization concepts
+Advanced knowledge of English, both spoken and written
+Good presentation and communication skills
+
+
+
+Preferred Qualifications
+
+
+MSc or BSc in Computer Science, Software Engineering, or equivalent
+Experience with Jeppesen Crew or Operations planning applications and how they are deployed
+Experience with observability tools such as Grafana
+Software testing using Behave/Gherkin
+RST documentation
+VS Code extensions
+
+
+
+If you're ready to make a difference in the aviation industry, we encourage you to apply by sending your CV in English. We are continuously scanning CVs and would love to hear from you soon!
+
+Employer is willing to sponsor applicants for employment visa status.
+
+About Jeppesen ForeFlight
+
+Jeppesen ForeFlight is a leading provider of innovative aviation software solutions, serving the Commercial, Business, Military, and General Aviation sectors globally. Combining Jeppesen’s 90-year legacy of accurate aeronautical data with ForeFlight’s expertise in cutting-edge aviation technology, the company delivers an integrated suite of tools designed to enhance safety, improve operational efficiency, and sharpen decision-making.
+
+Why You Should Join: (Canada)
+
+Benefits
+
+At Jeppesen ForeFlight, we know you want a rewarding career. To do that, you need challenging projects, a good work environment, and awesome coworkers. We believe in our employees and empower them to make a direct impact on our products and services messaging. We strive to provide employees and their loved ones with a world-class benefits experience, focused on supporting their physical, financial, and emotional wellbeing. Our benefits package includes but is not limited to the following:
+
+
+Comprehensive medical, dental, and vision coverage with employer paid health premiums for employees and dependents
+Employer paid life and AD&D insurance
+A health care spending account
+Short and long term disability insurance
+Virtual health
+Fitness reimbursement program
+DPSP and RRSP retirement plans
+3 weeks of PTO for new hires
+Employee Assistance Program
+2 days off to volunteer annually (effective in 2026)
+Employee referral program (effective in 2026)
+Flight rewards and flight stipend (effective in 2026)
+
+
+
+Ingénieur en déploiement cloud et DevOps
+
+Jeppesen ForeFlight est l'une des plus grandes entreprises de développement logiciel à Göteborg. Nous développons des solutions d'optimisation innovantes pour les principales compagnies aériennes mondiales. Nous sommes dédiés à l'amélioration continue, à offrir plus de valeur à nos clients et à explorer les technologies émergentes telles que l'informatique quantique, l'IA et l'analyse des mégadonnées.
+
+Jeppesen recherche un ingénieur en déploiement cloud et DevOps pour notre département de mise en œuvre des solutions numériques et de l'analytique, basé à Montréal, Canada. Vous rejoindrez une équipe nouvellement créée qui soutient les projets de mise en œuvre internes en gérant les applications déployées et les environnements de configuration – couvrant AWS, les déploiements gérés par le client (CMD) et, pour certains projets, les serveurs VM/RHEL internes – ainsi que les pipelines de construction et les outils qui les entourent. Il s'agit d'une opportunité hybride de Montréal, Canada
+
+Responsabilités Clés
+
+Ce que tu vas faire
+
+
+Gérer et soutenir les applications déployées et les environnements de configuration à travers AWS, les déploiements gérés par le client et (pour certains projets) l'infrastructure locale ou basée sur VM.
+Soutenir les outils liés au déploiement et construire des pipelines, et coacher les équipes de mise en œuvre sur la manière dont les applications sont déployées, maintenues et étendues tout au long du cycle de vie du projet.
+Fournir un soutien technique aux projets au besoin et participer aux discussions en contact direct avec les clients sur la sécurité des applications et d'autres sujets de déploiement.
+Travaillez en étroite collaboration avec notre organisation de développement de produits pour faire évoluer la chaîne d'outils, les solutions de déploiement et les processus – rendant le travail quotidien plus facile et plus efficace pour les équipes de mise en œuvre et les développeurs.
+Au sein d'une toute nouvelle équipe, aidez à définir des façons de travailler, et sentez-vous à l'aise à la fois de demander conseil à d'autres équipes et de prendre vous-même l'initiative.
+Soutenir la transition à long terme des environnements de configuration basés sur VM/serveur vers des déploiements basés sur le cloud et pilotés par Kubernetes.
+
+
+
+Vous assumerez un rôle actif et pratique, déployant et entretenant des applications et des environnements de configuration, soutenant les équipes de mise en œuvre au quotidien et apportant des idées alors que nous façonnons les façons de travailler d'une toute nouvelle équipe.
+
+Qualifications De Base
+
+
+3 à 6 ans d'expérience de travail pertinente en déploiement cloud, DevOps ou ingénierie de plateforme
+Expérience de travail avec Python
+Expérience avec Kubernetes et les technologies de conteneurs (par exemple, Docker)
+Expérience de travail au sein d'AWS
+Expérience avec Oracle et/ou PostgreSQL
+Expérience avec les flux de travail/actions GitHub; l'exposition aux pipelines GitLab est un plus
+Une familiarité croissante avec la sécurité cloud et les concepts d'authentification/autorisation
+Connaissances avancées de l'anglais, autant à l'oral qu'à l'écrit
+Bonnes compétences en présentation et en communication
+
+
+
+Qualifications Préférées
+
+
+MSc ou BSc en informatique, génie logiciel ou équivalent
+Expérience avec les applications de planification d'équipage ou d'opérations Jeppesen et leur façon de déployer
+Expérience avec des outils d'observabilité comme Grafana
+Tests logiciels utilisant Behave/Gherkin
+Documentation RST
+Extensions VS Code
+
+
+
+Si vous êtes prêt à faire une différence dans l'industrie aéronautique, nous vous encourageons à postuler en envoyant votre CV en anglais. Nous scannons continuellement les CV et serions ravis d'avoir de vos nouvelles bientôt!
+
+L'employeur est disposé à parrainer des demandeurs pour le statut de visa d'emploi.
+
+À Propos De Jeppesen ForeFlight
+
+Jeppesen ForeFlight est un fournisseur de premier plan de solutions logicielles aéronautiques innovantes, desservant les secteurs commercial, commercial, militaire et général à l'échelle mondiale. Combinant l'héritage de 90 ans de données aéronautiques précises de Jeppesen avec l'expertise de ForeFlight en technologies aéronautiques de pointe, l'entreprise propose une suite intégrée d'outils conçus pour améliorer la sécurité, accroître l'efficacité opérationnelle et affiner la prise de décision.
+
+Pourquoi vous devriez adhérer : (Canada)
+
+Chez Jeppesen ForeFlight, Nous Savons Que Vous Souhaitez Une Carrière Enrichissante. Pour Cela, Vous Avez Besoin De Projets Stimulants, D'un Bon Environnement De Travail Et De Collègues Formidables. Nous Croyons En Nos Employés Et Leur Donnons Les Moyens D'avoir Un Impact Direct Sur La Communication De Nos Produits Et Services. Nous Nous Efforçons D'offrir Aux Employés Et à Leurs Proches Une Expérience D'avantages Sociaux De Classe Mondiale, Axée Sur Le Soutien à Leur Bien-être Physique, Financier Et Émotionnel. Notre Forfait D'avantages Sociaux Inclut, Sans S'y Limiter, Les Éléments Suivants
+
+
+Couverture médicale, dentaire et visuelle complète avec primes d'assurance maladie payées par l'employeur pour les employés et les personnes à charge
+Assurance vie et AD&D payée par l'employeur
+Un compte de dépenses en soins de santé
+Assurance invalidité à court et long terme
+Santé virtuelle
+Programme de remboursement de la condition physique
+DPSP et régimes de retraite REER
+3 semaines de congé payé pour les nouveaux employés
+Programme d'aide aux employés
+2 jours de congé par année pour faire du bénévolat (à compter de 2026)
+Programme de recommandation d'employés (en vigueur en 2026)
+Récompenses de vol et allocation de vol (en vigueur depuis 2026)
+Show more 
+Seniority level
+Keskijohto
+Työn tyyppi
+Kokopäiväinen
+Industries
+Ohjelmistokehitys
+  
+
+Lähetteet lisäävät mahdollisuuksiasi haastatteluun Jeppesen ForeFlight 2x
+
+Katso, kenet tunnet
+
+Saat ilmoituksen uusista DevOps-insinööri työpaikoista .Montreal, Quebec, Canada
+
+Kirjaudu sisään luodaksesi työpaikkahälytyksen
+Samankaltaiset työpaikat
+Senior DevOps Engineering Specialist
+Senior DevOps Engineering Specialist
+SAP
+Montreal, Quebec, Canada
+140 000,00 CAD - 190 000,00 CAD
+9 minuuttia sitten
+Senior Software Engineer — Platform & DevOps
+Senior Software Engineer — Platform & DevOps
+Pricepoint
+Montreal, Quebec, Canada
+2 viikkoa sitten
+Senior DevOps Engineer
+Senior DevOps Engineer
+Bounteous
+Montreal, Quebec, Canada
+1 viikko sitten
+Senior Platform Engineer
+Senior Platform Engineer
+Flinks
+Montreal, Quebec, Canada
+4 viikkoa sitten
+Senior Devops Engineer
+Senior Devops Engineer
+Capgemini
+Montreal, Quebec, Canada
+3 viikkoa sitten
+DevOps Engineer
+DevOps Engineer
+Studios Wizards of the Coast
+Montreal, Quebec, Canada
+2 viikkoa sitten
+Show more jobs like this 
+Muita katsottuja
+DevOps/SRE intermédiaire
+DevOps/SRE intermédiaire
+
+CGI
+
+Montreal, Quebec, Canada
+1 viikko sitten
+Senior IT Infrastructure Administrator, DevOps
+Senior IT Infrastructure Administrator, DevOps
+
+Style Analytics
+
+Montreal, Quebec, Canada
+3 viikkoa sitten
+DevOps
+DevOps
+
+OPAL-RT TECHNOLOGIES
+
+Montreal, Quebec, Canada
+1 viikko sitten
+Bilingual Devops /SRE ( AWS )
+Bilingual Devops /SRE ( AWS )
+
+Highspring
+
+Montreal, Quebec, Canada
+2 kuukautta sitten
+DevOps Sysadmin
+DevOps Sysadmin
+
+TEHORA inc.
+
+Montreal, Quebec, Canada
+2 kuukautta sitten
+Développeur(euse) DevOps sénior, outils d’IA internes / Senior DevOps Engineer, Internal AI Tooling
+Développeur(euse) DevOps sénior, outils d’IA internes / Senior DevOps Engineer, Internal AI Tooling
+
+Unity
+
+Montreal, Quebec, Canada
+5 päivää sitten
+DevOps Developer - Hybrid
+DevOps Developer - Hybrid
+
+ISAAC Instruments
+
+St-Bruno-de-Montarville, Quebec, Canada
+1 kuukausi sitten
+Site Reliability Engineer
+Site Reliability Engineer
+
+Banque Nationale du Canada
+
+Montreal, Quebec, Canada
+4 viikkoa sitten
+Infrastructure Engineer
+Infrastructure Engineer
+
+People Culture Talent
+
+Montreal, Quebec, Canada
+2 kuukautta sitten
+Développeur(-euse) principal(e), DevSecOps – Plateforme de développement
+Développeur(-euse) principal(e), DevSecOps – Plateforme de développement
+
+La Caisse (Caisse de dépôt et placement du Québec)
+
+Montreal, Quebec, Canada
+1 viikko sitten
+LinkedIn
+© 2026
+Tietoja
+Saavutettavuus
+Käyttäjäsopimus
+Tietosuojakäytäntö
+Evästekäytännöt
+Tekijänoikeuskäytännöt
+Brändikäytäntö
+Vieraiden hallinta
+Yhteisön ohjeet
+Kieli

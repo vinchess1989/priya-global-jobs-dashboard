@@ -1,0 +1,338 @@
+Title: DevOps Engineer
+Company: Tata Consultancy Services
+Location: Toronto, Ontario, Canada
+URL: https://ca.linkedin.com/jobs/view/devops-engineer-at-tata-consultancy-services-4495961971
+Posted: 1 päivä sitten
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive background in CI/CD, Linux/RHEL, and production support, and it is located in a target country (Canada) with no mention of citizenship or clearance restrictions.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn kunnioittaa yksityisyyttäsi
+
+LinkedIn ja kolmannet osapuolet käyttävät välttämättömiä ja ei-välttämättömiä evästeitä palvelujemme tarjoamiseen, suojaamiseen, analysointiin ja parantamiseen sekä osuvien mainosten näyttämiseen sinulle (mukaan lukien ammattilais- ja työpaikkailmoitukset) LinkedInissä ja niiden ulkopuolella. Lisätietoja on evästekäytännössämme.
+
+Hyväksy ei-välttämättömien evästeiden käyttö valitsemalla Hyväksy tai estä niiden käyttö valitsemalla Hylkää. Voit päivittää valintasi milloin tahansa asetuksista.
+
+Hyväksy Hylkää
+Hyppää pääsisältöön
+LinkedIn
+Työt
+Poista teksti
+Poista teksti
+Kirjaudu sisään
+Liity nyt
+DevOps Engineer
+Tata Consultancy Services  Toronto, Ontario, Canada
+1 päivä sitten  57 Hakijoiden
+  
+
+Katso, kuka Tata Consultancy Services on palkattu tähän rooliin
+
+Hae
+Tallenna
+Arvioi sopivuuttasi tekoälyn avulla
+
+Hanki tekoälypohjaisia neuvoja tähän työhön ja muita eksklusiivisia ominaisuuksia.
+
+Olenko sopiva tähän työhön?
+Räätälöi ansioluetteloni
+Tata Consultancy Services provided pay range
+
+This range is provided by Tata Consultancy Services. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more.
+
+Base pay range
+100 000,00 CAD /v - 120 000,00 CAD /vuosi
+
+Lähetä työpaikkailmoitus suoraan lähettäjältä Tata Consultancy Services
+
+sai cb navin
+sai cb navin
+
+Inclusion without Exception
+
+
+
+
+Tata Consultancy Services (TCS) is an equal opportunity employer, and embraces diversity in race, nationality, ethnicity, gender, age, physical ability, neurodiversity, and sexual orientation, to create a workforce that reflects the societies we operate in. Our continued commitment to Culture and Diversity is reflected in our people stories across our workforce and implemented through equitable workplace policies and processes.
+
+
+
+
+Tata Consultancy Services (BSE: 532540, NSE: TCS) is the technology partner of choice for industry-leading organizations worldwide. Since its inception in 1968, TCS has upheld the highest standards of innovation, engineering excellence and customer service.
+
+It has set an aspiration to become the world's largest AI-led technology services company and is enabling its clients to transform themselves across the full AI stack, from infrastructure to intelligence.
+
+
+
+
+Rooted in the heritage of the Tata Group, TCS is focused on creating long term value for its clients, its investors, its employees, and the community at large. With a highly skilled workforce spread across 56 countries and 194 service delivery centers across the world, the company has been recognized as a top employer in six continents. With the ability to rapidly apply and scale new technologies, the company has built long term partnerships with its clients. Many of these relationships have endured into decades and navigated every technology cycle, from mainframes in the 1970s to artificial intelligence today.
+
+
+
+
+Required skill set
+
+
+
+
+Role Summary
+
+
+
+
+Demonstrated experience supporting highly available enterprise applications. The ideal candidate will have
+
+strong hands-on expertise in Linux/RHEL, CI/CD, SecDevOps, cloud and container platforms, Infrastructure as
+
+Code, automation, vulnerability management, and production support.
+
+
+
+
+Key Responsibilities
+
+● Configure, deploy, administer, troubleshoot, and support large-scale, highly available enterprise applications.
+
+● Manage Linux/Unix environments, preferably Red Hat Enterprise Linux (RHEL), including patching, security
+
+hardening, performance analysis, and production support.
+
+● Design, develop, and support CI/CD and SecDevOps pipelines for building, scanning, testing, packaging, and
+
+deploying applications.
+
+● Integrate security scanning and vulnerability controls into CI/CD pipelines to support shift-left security.
+
+● Automate infrastructure and application deployments using Ansible, Terraform, Chef, or Puppet.
+
+● Develop automation using Python, Bash, Java, and Ansible.
+
+● Support applications deployed on Docker, Kubernetes, Microsoft Azure, GCP, and PCF environments.
+
+● Perform vulnerability remediation, patch management, software currency, OS hardening, and secure
+
+configuration management.
+
+● Support CI/CD toolchains including Jenkins, Gradle, Bitbucket, Artifactory, and Jira.
+
+● Troubleshoot networking and application connectivity involving TCP/IP, DNS, HTTP/HTTPS, TLS, certificates,
+
+load balancers, and firewalls.
+
+● Support secure customer-facing applications across production and pre-production environments.
+
+● Apply working knowledge of IAM/CIAM, authentication, authorization, and application security.
+
+Top 3 Required Skills
+
+1. Linux / RHEL & Production Support
+
+● Strong demonstrated experience in enterprise application engineering and production support.
+
+● Strong hands-on expertise with Linux/Unix and RHEL.
+
+● Linux administration, troubleshooting, patching, hardening, logging, certificates, TLS, and performance
+
+analysis.
+
+● Experience supporting highly available, customer-facing production applications.
+
+2. CI/CD / SecDevOps
+
+● Good years of hands-on CI/CD and SecDevOps pipeline experience.
+
+● Strong experience with Jenkins, Gradle, Bitbucket, Artifactory, and Jira.
+
+● Experience integrating security scanning, vulnerability controls, and shift-left security into pipelines.
+
+● Strong vulnerability remediation, patch management, and security-hardening experience
+
+3. Cloud / Containers / Infrastructure as Code
+
+● Hands-on experience with Docker and Kubernetes.
+
+● Cloud experience with Microsoft Azure, with GCP/PCF exposure beneficial.
+
+● Strong hands-on experience with Ansible, Terraform, Chef, or Puppet.
+
+● Strong scripting/automation skills using Python and Bash, with Java/Ansible experience beneficial
+
+
+
+
+Salary Range - CA$ 100,000 - CA$ 120,000 Per Year
+
+
+
+
+Tata Consultancy Services Canada Inc. is committed to meeting the accessibility needs of all individuals in accordance with the Accessibility for Ontarians with Disabilities Act (AODA) and the Ontario Human Rights Code (OHRC). Should you require accommodation during the recruitment and selection process, please inform Human Resources.
+
+
+
+
+Thank you for your interest in TCS. Candidates that meet the qualifications for this position will be contacted within a 2-week period. We invite you to continue to apply for other opportunities that match your profile.
+
+Show more 
+Seniority level
+Keskijohto
+Työn tyyppi
+Kokopäiväinen
+Industries
+IT-palvelut ja -konsultointi
+  
+
+Lähetteet lisäävät mahdollisuuksiasi haastatteluun Tata Consultancy Services 2x
+
+Katso, kenet tunnet
+
+Saat ilmoituksen uusista DevOps-insinööri työpaikoista .Toronto, Ontario, Canada
+
+Kirjaudu sisään luodaksesi työpaikkahälytyksen
+Työpaikat
+Citrix-valvoja Työpaikkoja
+DevOps Engineer
+Samankaltaiset työpaikat
+Engineer, DevOps
+Engineer, DevOps
+Recurrent Energy
+Kitchener, Ontario, Canada
+1 kuukausi sitten
+DevSecOps Engineer
+DevSecOps Engineer
+KPMG Canada
+Windsor, Ontario, Canada
+4 päivää sitten
+DevSecOps Engineer
+DevSecOps Engineer
+KPMG Canada
+Kitchener, Ontario, Canada
+4 päivää sitten
+DevOps Engineer
+DevOps Engineer
+SOVRA
+Algoma Unorganized North Part, Ontario, Canada
+2 viikkoa sitten
+DevOps Specialist
+DevOps Specialist
+WinAir
+London, Ontario, Canada
+2 viikkoa sitten
+DevOps Engineer
+DevOps Engineer
+Capgemini
+Mississauga, Ontario, Canada
+2 viikkoa sitten
+Show more jobs like this 
+Muita katsottuja
+Site Reliability Engineer
+Site Reliability Engineer
+
+TextNow
+
+Waterloo, Ontario, Canada
+4 tuntia sitten
+DevOps Engineer
+DevOps Engineer
+
+Equinix
+
+Toronto, Ontario, Canada
+1 viikko sitten
+Platform & Site Reliability Engineer
+Platform & Site Reliability Engineer
+
+adidas
+
+Woodbridge, Ontario, Canada
+1 viikko sitten
+DevOps Specialist
+DevOps Specialist
+
+MDA Space
+
+Brampton, Ontario, Canada
+9 tuntia sitten
+DevSecOps Engineer
+DevSecOps Engineer
+
+KPMG Canada
+
+Hamilton, Ontario, Canada
+4 päivää sitten
+DevSecOps Engineer
+DevSecOps Engineer
+
+KPMG Canada
+
+Ottawa, Ontario, Canada
+4 päivää sitten
+DevSecOps Engineer
+DevSecOps Engineer
+
+KPMG Canada
+
+Ottawa, Ontario, Canada
+4 päivää sitten
+DevSecOps Engineer
+DevSecOps Engineer
+
+KPMG Canada
+
+Kingston, Ontario, Canada
+4 päivää sitten
+DevSecOps Engineer
+DevSecOps Engineer
+
+KPMG Canada
+
+Sault Ste. Marie, Ontario, Canada
+4 päivää sitten
+DevSecOps Engineer
+DevSecOps Engineer
+
+KPMG Canada
+
+North Bay, Ontario, Canada
+4 päivää sitten
+Samankaltaisia hakuja
+Citrix-valvoja Työpaikkoja
+883 avointa työpaikkaa
+Prosessiavustaja Työpaikkoja
+2 544 avointa työpaikkaa
+Tietokantasuunnittelija Työpaikkoja
+366 avointa työpaikkaa
+Automaatiotestausanalyytikko Työpaikkoja
+201 avointa työpaikkaa
+Java-ohjelmistosuunnittelija Työpaikkoja
+2 724 avointa työpaikkaa
+Henkilökohtainen pankkiedustaja Työpaikkoja
+399 avointa työpaikkaa
+Kehittäjä Työpaikkoja
+19 120 avointa työpaikkaa
+Windows Server -pääkäyttäjä Työpaikkoja
+266 avointa työpaikkaa
+Windows-pääkäyttäjä Työpaikkoja
+946 avointa työpaikkaa
+SQL-kehittäjä Työpaikkoja
+751 avointa työpaikkaa
+Exchange-pääkäyttäjä Työpaikkoja
+935 avointa työpaikkaa
+Tuotantotuki-insinööri Työpaikkoja
+14 315 avointa työpaikkaa
+Näytä lisää 
+Lisää hakuja 
+LinkedIn
+© 2026
+Tietoja
+Saavutettavuus
+Käyttäjäsopimus
+Tietosuojakäytäntö
+Evästekäytännöt
+Tekijänoikeuskäytännöt
+Brändikäytäntö
+Vieraiden hallinta
+Yhteisön ohjeet
+Kieli

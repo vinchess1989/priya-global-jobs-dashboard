@@ -1,0 +1,285 @@
+Title: Senior Cloud Automation Engineer (Remote Ontario)
+Company: Smile Digital Health
+Location: Toronto, Ontario, Canada
+URL: https://ca.linkedin.com/jobs/view/senior-cloud-automation-engineer-remote-ontario-at-smile-digital-health-4496537024
+Posted: 1 päivä sitten
+Deadline: Open until filled
+Reason: The role aligns perfectly with her extensive experience in CI/CD, release engineering, and automation within a regulated healthcare environment, and it is based in Canada, which is a target country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn kunnioittaa yksityisyyttäsi
+
+LinkedIn ja kolmannet osapuolet käyttävät välttämättömiä ja ei-välttämättömiä evästeitä palvelujemme tarjoamiseen, suojaamiseen, analysointiin ja parantamiseen sekä osuvien mainosten näyttämiseen sinulle (mukaan lukien ammattilais- ja työpaikkailmoitukset) LinkedInissä ja niiden ulkopuolella. Lisätietoja on evästekäytännössämme.
+
+Hyväksy ei-välttämättömien evästeiden käyttö valitsemalla Hyväksy tai estä niiden käyttö valitsemalla Hylkää. Voit päivittää valintasi milloin tahansa asetuksista.
+
+Hyväksy Hylkää
+Hyppää pääsisältöön
+LinkedIn
+Työt
+Poista teksti
+Poista teksti
+Kirjaudu sisään
+Liity nyt
+Senior Cloud Automation Engineer (Remote Ontario)
+Smile Digital Health  Toronto, Ontario, Canada
+1 päivä sitten  117 Hakijoiden
+  
+
+Katso, kuka Smile Digital Health on palkattu tähän rooliin
+
+Hae 
+Tallenna
+Arvioi sopivuuttasi tekoälyn avulla
+
+Hanki tekoälypohjaisia neuvoja tähän työhön ja muita eksklusiivisia ominaisuuksia.
+
+Olenko sopiva tähän työhön?
+Räätälöi ansioluetteloni
+Smile Digital Health provided pay range
+
+This range is provided by Smile Digital Health. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more.
+
+Base pay range
+130 000,00 CAD /v - 145 000,00 CAD /vuosi
+Working for a company like Smile Digital Health means supporting our mandate for #BetterGlobalHealth. We strive towards this goal every day, and the results can be seen in the impact of our innovative health data platform and data management solutions, which are used in over 20 countries. We were #19 on Deloitte's Technology Fast 50 Ranking for 2024!
+
+Smile Digital Health makes it easy for healthcare stakeholders to collect and exchange data with our leading FHIR-based data liberation platform.
+
+At its heart, the Smile platform enables people and organizations to better manage healthcare data. We help generate and liberate structured healthcare data to ensure effective delivery across care teams and health systems bringing #BetterGlobalHealth to patients everyday!
+
+Apply today and find plenty of reasons to SMILE!
+The Senior Cloud Automation Engineer is responsible for designing, building, operating and improving production-grade automation for Smile Digital Health, its clients and partners. This role will be responsible for the pipelines, infrastructure as code, environments and recovery procedures, that the platform runs on.
+
+This Engineer will merge direct platform engineering expertise with driving strategic changes in how the department designs, deploys, and maintains its infrastructure. Key responsibilities include managing build and release engineering, orchestrating the Terraform and Helm infrastructure, provisioning on-demand environments, and implementing automated recovery. This role works closely with Platform Engineering, Solution Engineering, Service Operations and Engineering Practice & QA to remove unnecessary repetitive, manual work and effectively optimize a build from the time the client commits to a running environment faster, decrease platform costs, and utilize AI to enhance the platform’s engineering and operations.
+
+Responsibilities:
+
+Own build and release engineering by reviewing the current repositories and CI setup, then consolidate duplicated Azure DevOps pipeline YAML onto shared reusable templates with change detection and automated quality gates.
+Identify and eliminate manual efforts for cross-functional teams and replace them with scheduled, auditable automation. For example, automating patching, certificate and secret rotation, environment scaling, and recurring reports
+Implement GitOps-based continuous delivery - declarative, Git-driven deployments with automated reconciliation, drift detection and rollback.
+Automate line-of-business environments end to end, provisioned and torn down on demand across every Azure service and application involved.
+Automate business continuity and disaster recovery through backup validation, restore and failover, recurring DR drills, and measured RTO and RPO.
+Ensure Helm and Terraform are easy to upgrade by charting reuse and configuration validation, versioned modules, and state boundaries that limit how far an upgrade reaches.
+Run in-cluster platform services deployed through Helm, harden workloads for availability and capacity: health probes, replica counts, and right-sized requests, limits and autoscaling.
+Ensure that the Terraform configuration is regularly maintained.
+Build and maintain Build Agent images for streamlining tooling available for the builds.
+Automate the guardrails such as policy-as-code, security and IaC scanning in the pipeline, and alerts and dashboards defined as code.
+Implement AI-assisted engineering in the platform team’s day-to-day work
+Contribute to the department’s AI enablement, package knowledge into reusable skills and runbooks in the shared skill library.
+Work with the development and operations teams to find automation gaps, prioritize them, and close them.
+Troubleshoot production and staging issues and document what you automate so others can operate it.
+
+
+
+Requirements:
+
+7+ years of hands-on cloud engineering, DevOps and/or platform engineering experience, including at least 1-2+ years with infrastructure as code and CI/CD automation on Microsoft Azure in production.
+Post-secondary education in Computer Science, Engineering, or similar and/or equivalent work experience.
+Practical in-depth knowledge and expertise in Terraform, Helm and Azure DevOps pipelines, and GitOps delivery (Argo CD or Flux).
+Strong Terraform skills including, but not limited to, experience with module design, provider version management, state management and refactoring.
+Expertise in Helm chart authoring and refactoring, including recent experience with Kubernetes and AKS.
+Demonstrated knowledge across Azure (AKS, Key Vault, Storage, Azure SQL, PostgreSQL, networking, identity) and observability as code (Azure Monitor and/or Grafana, Prometheus, OpenTelemetry).
+Hands-on experience automating backup, restore and failover with measured RTO and RPO.
+Hands-on experience with agentic coding tools (Claude Code or equivalent), keeping confidential data out of them and reviewing what they produce.
+Hands-on experience running, hardening and right-sizing production workloads on Kubernetes
+Hands-on Kafka operations: topic and partition design, consumer group sizing, and throughput and latency trade-offs. Experience migrating between Kafka platforms (HDInsight, Confluent, MSK or self-managed) is a strong asset.
+Strong Python and Bash skills, able to build maintainable tooling, not glue scripts.
+A demonstrable record of replacing manual processes with automation.
+FinOps practice and Azure Cost Management, an asset.
+Regulated environment experience (healthcare, PHI), an asset.
+Certifications: HashiCorp Terraform Associate; Microsoft AZ-104, AZ-400, AZ-305; CKA or CKAD, an asset.
+Observability as code with Azure Monitor, Grafana, Prometheus, or OpenTelemetry; Azure cost optimization, an asset.
+
+
+
+Smile discloses that artificial intelligence (AI) may be used in portions of the recruitment and selection process, such as resume screening or application assessment. All hiring decisions are ultimately made by qualified human decision-makers, and AI tools are used to support — not replace — fair and equitable hiring practices.
+
+This position is a new role, created to support Smile’s continued growth and commitment to operational excellence.
+
+Some of the benefits we offer:
+
+Remote Work Environment
+Flexible Time Away From Work Policy including PTO, Personal and Sick Days
+Competitive Salary and Health/Medical Benefits
+RRSP/TFSA/401K Employee Contribution
+Life and Disability
+Employee Assistance Program
+FHIR Study Program and Skillsoft Learning
+Super HAPI Fun Club
+
+
+
+Smile's core values include respect, inclusion, embracing our differences, and celebrating shared values because our people are the foundation of our success. We are big on creating a sense of belonging and empowering each other to bring our authentic selves to work. We are dedicated to fostering a workplace that values diversity, equity, and inclusion.
+
+We welcome and encourage candidates of all backgrounds to apply. Candidates are encouraged to inform us if they wish to discuss or require accommodations during interviews or while working at Smile.
+
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.
+Show more 
+Seniority level
+Ei päde
+Työn tyyppi
+Kokopäiväinen
+Industries
+Yrityskonsultointi ja -palvelut, IT-palvelut ja -konsultointi ja Ammattilaisten koulutus ja valmennus
+  
+
+Lähetteet lisäävät mahdollisuuksiasi haastatteluun Smile Digital Health 2x
+
+Katso, kenet tunnet
+
+Saat ilmoituksen uusista vanhempi automaatiosuunnittelija työpaikoista .Toronto, Ontario, Canada
+
+Kirjaudu sisään luodaksesi työpaikkahälytyksen
+Työpaikat
+vanhempi valvontasuunnittelija Työpaikkoja
+Senior Cloud Automation Engineer (Remote Ontario)
+Samankaltaiset työpaikat
+Senior Platform Engineer
+Senior Platform Engineer
+ThoughtExchange
+Canada
+2 viikkoa sitten
+Senior Infrastructure Engineer
+Senior Infrastructure Engineer
+Mercury
+Canada
+2 viikkoa sitten
+Cloud Engineer
+Cloud Engineer
+Lone Wolf Technologies
+Toronto, Ontario, Canada
+120 000,00 CAD - 140 000,00 CAD
+1 viikko sitten
+Senior DevOps
+Senior DevOps
+Safe Software
+Canada
+23 tuntia sitten
+Site Reliability Engineer, Infrastructure Platforms — AMER (Intermediate to Senior Staff)
+Site Reliability Engineer, Infrastructure Platforms — AMER (Intermediate to Senior Staff)
+GitLab
+Canada
+1 viikko sitten
+Senior Site Reliability Engineer - (Canada-Remote)
+Senior Site Reliability Engineer - (Canada-Remote)
+ClickHouse
+Toronto, Ontario, Canada
+150 000,00 CAD - 230 000,00 CAD
+3 viikkoa sitten
+Show more jobs like this 
+Muita katsottuja
+Automation and Monitoring Developer
+Automation and Monitoring Developer
+
+UST
+
+Ontario, Canada
+1 viikko sitten
+Senior DevOps / DevSecOps Engineer
+Senior DevOps / DevSecOps Engineer
+
+Nevvon
+
+Ontario, Canada
+1 kuukausi sitten
+Senior SRE Developer
+Senior SRE Developer
+
+nesto
+
+Canada
+1 viikko sitten
+Senior CloudOps/DevOps Engineer
+Senior CloudOps/DevOps Engineer
+
+insightsoftware
+
+Canada
+5 päivää sitten
+Site Reliability Engineer
+Site Reliability Engineer
+
+Iris Software Inc.
+
+Canada
+90 000,00 CAD - 100 000,00 CAD
+4 viikkoa sitten
+Software Engineer, Infrastructure
+Software Engineer, Infrastructure
+
+Keycard
+
+Canada
+1 kuukausi sitten
+Senior Site Reliability Engineer
+Senior Site Reliability Engineer
+
+Canonical
+
+Toronto, Ontario, Canada
+2 viikkoa sitten
+Senior DevOps Developer (Coming Soon!)
+Senior DevOps Developer (Coming Soon!)
+
+Nuclear Promise X
+
+Ontario, Canada
+3 päivää sitten
+Staff DevOps Engineer
+Staff DevOps Engineer
+
+Terawatt
+
+Toronto, Ontario, Canada
+145 000,00 CAD - 170 000,00 CAD
+1 kuukausi sitten
+Senior Site Reliability Engineer
+Senior Site Reliability Engineer
+
+Lightspeed Commerce
+
+Canada
+1 viikko sitten
+Samankaltaisia hakuja
+vanhempi valvontasuunnittelija Työpaikkoja
+1 089 avointa työpaikkaa
+Prosessiautomaatiosuunnittelija Työpaikkoja
+799 avointa työpaikkaa
+Websphere-pääkäyttäjä Työpaikkoja
+35 avointa työpaikkaa
+Automaatiosuunnittelija Työpaikkoja
+17 515 avointa työpaikkaa
+Integraatiotesti-insinööri Työpaikkoja
+13 840 avointa työpaikkaa
+Sähköprojektisuunnittelija Työpaikkoja
+1 869 avointa työpaikkaa
+Automaatiovetäjä Työpaikkoja
+1 624 avointa työpaikkaa
+vanhempi laadunvarmistusinsinööri Työpaikkoja
+226 avointa työpaikkaa
+Ohjelmaintegrointisuunnittelija Työpaikkoja
+848 avointa työpaikkaa
+Instrumenttien valvontasuunnittelija Työpaikkoja
+158 avointa työpaikkaa
+Designjulkistussuunnittelija Työpaikkoja
+626 avointa työpaikkaa
+Sähkölaitteistosuunnittelija Työpaikkoja
+232 avointa työpaikkaa
+Näytä lisää 
+Lisää hakuja 
+LinkedIn
+© 2026
+Tietoja
+Saavutettavuus
+Käyttäjäsopimus
+Tietosuojakäytäntö
+Evästekäytännöt
+Tekijänoikeuskäytännöt
+Brändikäytäntö
+Vieraiden hallinta
+Yhteisön ohjeet
+Kieli
