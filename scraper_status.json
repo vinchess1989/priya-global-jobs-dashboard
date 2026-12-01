@@ -1,9 +1,9 @@
 {
   "pid": 77072,
   "started_at": "2026-12-02T01:15:18+02:00",
-  "heartbeat_at": "2026-12-02T01:51:36+02:00",
+  "heartbeat_at": "2026-12-02T01:54:28+02:00",
   "phase": "reviewing",
-  "detail": "D365 Platform Lead",
-  "last_scrape_ok_at": "2026-12-02T01:50:09+02:00",
+  "detail": "Senior Software Engineer - Testing",
+  "last_scrape_ok_at": "2026-12-02T01:53:31+02:00",
   "last_error": null
 }
