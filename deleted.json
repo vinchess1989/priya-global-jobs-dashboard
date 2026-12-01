@@ -35069,5 +35069,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-11-30) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Data Platform Engineer",
+    "company": "Jetstar Airways",
+    "location": "Melbourne, Victoria, Australia",
+    "url": "https://au.linkedin.com/jobs/view/data-platform-engineer-at-jetstar-airways-4496526312",
+    "visited": "yes",
+    "matches_requirements": "yes",
+    "reason": "The role aligns with the candidate's DevOps and platform engineering expertise, and it is located in Australia, which is a target country.",
+    "id": "253a335d",
+    "source": "linkedin_au_devops_engineer",
+    "added_at": "2026-12-02T01:19:29+02:00",
+    "posted_date": "2026-12-01",
+    "deadline": "2025-12-15",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": "job_descriptions/jetstar_airways_data_platform_engineer_253a335d.txt",
+    "deletion_reason": "Deadline (2025-12-15) passed by more than 2 days and unreviewed"
   }
 ]

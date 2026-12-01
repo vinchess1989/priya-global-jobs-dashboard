@@ -1,0 +1,319 @@
+Title: Data Platform Engineer
+Company: Jetstar Airways
+Location: Melbourne, Victoria, Australia
+URL: https://au.linkedin.com/jobs/view/data-platform-engineer-at-jetstar-airways-4496526312
+Posted: 2026-12-01
+Deadline: 2025-12-15
+Reason: The role aligns with the candidate's DevOps and platform engineering expertise, and it is located in Australia, which is a target country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Data Platform Engineer
+Jetstar Airways  Melbourne, Victoria, Australia
+1 day ago  42 applicants
+  
+
+See who Jetstar Airways has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+
+We’re Jetstar. You may know us for our famous low fares, but did you also know that we’ve flown more than 400 million customers since we launched in Australia in 2004? In fact, each week we operate around 3,000 flights to nearly 40 destinations across Australia, New Zealand, Asia and the Pacific. We also operate a fleet of more than 80 aircraft, including state-of-the-art Airbus A320/21 NEO aircraft and the Airbus A320 family and Boeing 787-8s. Every day we enable more people to takeoff to more places, more often.
+
+
+
+
+Impressive numbers? What's even more impressive is the team of extraordinary people taking off together day in day out, flight after flight.
+
+
+
+
+Our people are the real jet stars!
+
+
+
+
+Job Description
+
+Build self-service capabilities and reusable engineering patterns that accelerate delivery
+Work with modern cloud, automation and data platform technologies
+Permanent role based at Jetstar HQ in Melbourne, with flexible hybrid working and travel benefits from day one
+
+
+
+
+Jetstar thrives on innovation. We’re always looking for ambitious and proactive people who challenge conventions, simplify complexity and find smarter ways to deliver.
+
+
+
+
+We’re looking for a Data Platform Engineer to help build and evolve our Cloud Data Platform as an internal product. You’ll develop reusable capabilities, automation and engineering patterns that enable data and analytics teams to deliver securely, reliably and at scale.
+
+
+
+
+This is an opportunity to work at the intersection of data, cloud and platform engineering. You’ll help create self-service experiences that reduce manual effort, improve developer experience and embed security and governance by design. Working closely with engineers and technology teams, you’ll turn common requirements into practical platform capabilities that make it easier and faster to take data products from idea to production.
+
+
+
+
+What You’ll Do
+
+Build and enhance scalable cloud platform capabilities that support data and analytics workloads.
+Develop self-service tooling that enables teams to provision environments, infrastructure and pipelines using automation and Infrastructure as Code.
+Create reusable CI/CD patterns that support reliable deployment and release of data, infrastructure and analytics workloads.
+Automate platform processes to reduce manual hand-offs and improve the experience for engineering teams.
+Embed security and governance into platform capabilities, including identity, access, secrets management and automated controls.
+Improve platform reliability and observability through effective monitoring, logging, alerting and operational practices.
+Partner with engineering teams to understand recurring challenges and translate them into reusable platform solutions.
+Explore emerging technologies and contribute to practical solutions that improve platform capability and engineering productivity.
+Support cloud cost optimisation through effective resource management, visibility and FinOps principles.
+Contribute to engineering standards and knowledge sharing, helping continuously improve the way we build and operate our platform.
+
+
+
+
+What You’ll Bring
+
+You’re a hands-on engineer who enjoys solving complex problems, automating repetitive work and building capabilities that make other engineers more productive.
+
+
+
+
+Ideally, You’ll Bring
+
+Experience in platform engineering, DevOps, cloud engineering, data engineering, SRE or a similar engineering role.
+Hands-on experience working with cloud infrastructure and cloud-native environments, ideally supporting data or analytics workloads.
+Experience with Infrastructure as Code, with exposure to Terraform highly regarded.
+Experience building or supporting CI/CD pipelines and automated deployment processes.
+Understanding of data platforms, data pipelines or modern analytics environments.
+Experience with monitoring, logging, alerting and observability practices.
+Knowledge of containerisation and orchestration, including technologies such as Docker and Kubernetes.
+Understanding of cloud security principles, including identity and access management, secrets management and secure delivery practices.
+Exposure to FinOps or cloud cost optimisation would be valuable.
+A collaborative mindset, strong problem-solving skills and the ability to work effectively with engineers and stakeholders across different technology areas.
+
+
+
+
+Your Life At Jetstar Is Unlike Any Other
+
+
+
+
+Live the travel dream: You and your nominated travel companions can takeoff more with our famous Qantas Group Staff Travel discount.
+
+
+
+
+Make work feel like a holiday: Join a fun, driven team where work feels like a holiday. Our people take every opportunity to takeoff together and find ways to help their teammates soar.
+
+
+
+
+There’s a place for everyone at Jetstar: For us, travel and meeting new people go hand in hand. We invite our people to get involved in various Employee Network Groups that play an important role in creating our inclusive and supportive culture that we are fiercely proud of. We believe that teams with a diversity of ideas and experiences are more creative, innovative and solve problems quickly. We welcome applications from anyone who wants to takeoff with us. If you have support or access requirements, just reach out and let us know what you need.
+
+
+
+
+We’re Jetstar. Let’s take off together
+
+
+
+
+We can’t wait to hear from you.
+
+
+
+
+Applications will close on the 15th December - Apply at the earliest to be considered!
+
+Show more 
+Seniority level
+Associate
+Employment type
+Full-time
+Industries
+Airlines and Aviation
+  
+
+Referrals increase your chances of interviewing at Jetstar Airways by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Jobs
+Site Reliability Engineer jobs
+Data Platform Engineer
+Similar jobs
+Full Stack Data Engineer
+Full Stack Data Engineer
+Save the Children Australia
+Melbourne, Victoria, Australia
+1 week ago
+Data Ops Support Engineer
+Data Ops Support Engineer
+Accenture Australia
+Melbourne, Victoria, Australia
+2 weeks ago
+Data Integration Engineer
+Data Integration Engineer
+Leidos
+Scoresby, Victoria, Australia
+3 months ago
+Data Engineer
+Data Engineer
+Cleanaway Waste Management
+Melbourne, Victoria, Australia
+1 week ago
+Data Engineer
+Data Engineer
+Optus
+Melbourne, Victoria, Australia
+1 week ago
+Data Engineer
+Data Engineer
+NTT DATA, Inc.
+Melbourne, Victoria, Australia
+4 days ago
+Show more jobs like this 
+People also viewed
+Senior Data Engineer
+Senior Data Engineer
+
+Momentum Energy
+
+Melbourne, Victoria, Australia
+1 week ago
+Data Migration and Integration Engineer
+Data Migration and Integration Engineer
+
+Hays
+
+Melbourne, Victoria, Australia
+1 week ago
+Data and AI Platform Analyst
+Data and AI Platform Analyst
+
+Melbourne Racing Club
+
+Caulfield East, Victoria, Australia
+3 weeks ago
+Software Developer - AI & Automation
+Software Developer - AI & Automation
+
+Infoxchange
+
+Melbourne, Victoria, Australia
+1 day ago
+Technology Lead
+Technology Lead
+
+Ampstek
+
+Melbourne, Victoria, Australia
+1 week ago
+Senior Architect & Engineer
+Senior Architect & Engineer
+
+Slalom
+
+Melbourne, Victoria, Australia
+15 hours ago
+Platform Engineer
+Platform Engineer
+
+Kaluza
+
+Melbourne, Victoria, Australia
+2 weeks ago
+Data Warehouse Architect
+Data Warehouse Architect
+
+Leidos
+
+Scoresby, Victoria, Australia
+3 months ago
+Senior Consulting Engineer - Australia
+Senior Consulting Engineer - Australia
+
+ClickHouse
+
+Melbourne, Victoria, Australia
+3 weeks ago
+Software Engineer
+Software Engineer
+
+ANZ
+
+Melbourne, Victoria, Australia
+5 days ago
+Similar Searches
+Site Reliability Engineer jobs
+3,532 open jobs
+Platform Architect jobs
+1,605 open jobs
+Build And Release Engineer jobs
+578 open jobs
+Infrastructure Engineer jobs
+2,368 open jobs
+Linux Engineer jobs
+790 open jobs
+Senior Infrastructure Engineer jobs
+925 open jobs
+Virtualization Engineer jobs
+595 open jobs
+Cloud Architect jobs
+1,606 open jobs
+Pipeline Engineer jobs
+1,171 open jobs
+Contract Database Administrator jobs
+31 open jobs
+Chief Software Engineer jobs
+736 open jobs
+Senior Reliability Engineer jobs
+122 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Jetstar Airways
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

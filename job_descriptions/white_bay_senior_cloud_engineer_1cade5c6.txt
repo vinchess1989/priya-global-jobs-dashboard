@@ -1,0 +1,329 @@
+Title: Senior Cloud Engineer
+Company: White Bay
+Location: Sydney, New South Wales, Australia
+URL: https://au.linkedin.com/jobs/view/senior-cloud-engineer-at-white-bay-4483829726
+Posted: 2026-12-02
+Deadline: Open until filled
+Reason: The role aligns with the candidate's extensive experience in CI/CD, infrastructure automation, and release management, and it is located in an eligible country (Australia).
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Senior Cloud Engineer
+White Bay  Sydney, New South Wales, Australia
+23 minutes ago  79 applicants
+  
+
+See who White Bay has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+White Bay provided pay range
+
+This range is provided by White Bay. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more.
+
+Base pay range
+A$170,000.00/yr - A$180,000.00/yr
+
+Direct message the job poster from White Bay
+
+Shaun Deacon (MBA, Assoc CIPD)
+Shaun Deacon (MBA, Assoc CIPD)
+
+Our client is an established, profitable Australian SaaS business whose platform supports core operations across the insurance industry. As the business grows, they are building a more scalable and consistent AWS platform to support multiple customers and environments.
+
+
+
+
+They are looking for a Senior Cloud Engineer to help shape that platform, improve how applications are deployed and keep existing customer environments running reliably.
+
+
+
+
+The opportunity
+
+Working closely with the existing cloud engineering lead, you will contribute to technical decisions, influence the roadmap and take ownership of work from design through to implementation.
+
+
+
+
+The platform supports a Java application across customer production, testing and development environments. The focus is on making those environments easier to deploy, operate and scale through automation, standardisation and sound engineering.
+
+
+
+
+AWS and Kubernetes are central to the environment, including EKS Auto Mode. Practical Kubernetes experience is important, and experience gained on other Kubernetes platforms is relevant when combined with strong AWS capability.
+
+
+
+
+What you will be doing
+
+Design, build and improve AWS infrastructure supporting a growing SaaS platform.
+Deploy and operate containerised applications using Kubernetes and Amazon EKS.
+Develop repeatable infrastructure and deployment processes across customer environments.
+Use infrastructure as code and automation to improve consistency and reduce manual work.
+Strengthen platform reliability, security, monitoring and operational support.
+Support existing production systems while contributing to the new platform.
+Work closely with software engineering and delivery teams to troubleshoot issues and onboard customers.
+Own agreed initiatives through to completion, contributing ideas and making technical decisions along the way.
+
+
+
+
+What you will bring
+
+Strong hands-on experience building and operating production AWS infrastructure.
+Practical Kubernetes knowledge, including deploying applications, configuring resources and troubleshooting workloads.
+An understanding of how networking, identity, security, compute and application components work together.
+Experience with infrastructure as code, ideally Terraform, and automated delivery pipelines.
+The ability to investigate production issues and balance planned improvements with customer priorities.
+Confidence working independently within a small team, with clear communication and a collaborative approach.
+A proactive approach to improving systems and following work through to completion.
+Experience supporting a SaaS product or growing software platform will be highly regarded, particularly where you have worked closely with developers and supported multiple production and non-production environments.
+
+
+
+
+Why consider this role?
+
+Influence the technical direction of a platform as it evolves.
+Work across AWS infrastructure, Kubernetes, automation and application operations.
+Join an established, profitable product business with a clear need to scale.
+Take meaningful ownership within a small cloud team, with room to contribute your ideas.
+See the direct impact of your work on developers, delivery teams and customers.
+
+
+
+
+Apply
+
+If you enjoy understanding how a platform fits together, improving how it runs and taking ownership of the engineering behind it, apply through White Bay for a confidential discussion.
+
+
+
+
+Never miss out on job alerts or interview tips and tricks by following the White Bay LinkedIn page: https://www.linkedin.com/company/whitebay.
+
+
+
+
+Summary:
+
+Shape an AWS platform supporting an established Australian SaaS business
+Own technical decisions across Kubernetes, automation and cloud infrastructure
+Join a small cloud team with real influence over the platform roadmap
+
+
+
+
+Keywords
+
+AWS, Kubernetes, EKS, Terraform, Cloud Engineer, DevOps, Platform Engineer, SaaS, CI/CD, Infrastructure as Code, Sydney
+
+
+
+
+Why consider this role?
+
+This is an opportunity to combine substantial cloud migration work with ongoing responsibility for a production SaaS platform. You’ll contribute to decisions that shape the future environment, work with a manager who understands transformation at scale and help strengthen the engineering practices supporting the business.
+
+The role offers hybrid working, with two to three days in the office and the remaining days working remotely.
+
+
+
+
+Apply now for a confidential discussion with White Bay.
+
+
+
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Staffing and Recruiting
+  
+
+Referrals increase your chances of interviewing at White Bay by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Jobs
+Mechanical Process Engineer jobs
+Senior Cloud Engineer
+Similar jobs
+Cloud and Infrastructure Service Engineer
+Cloud and Infrastructure Service Engineer
+icare NSW
+Sydney, New South Wales, Australia
+6 days ago
+Cloud Engineer
+Cloud Engineer
+Macquarie Group
+Sydney, New South Wales, Australia
+1 day ago
+Infrastructure Platform Engineer
+Infrastructure Platform Engineer
+KFC South Pacific (Yum! Brands Subsidiary)
+Frenchs Forest, New South Wales, Australia
+4 weeks ago
+Cloud Engineer
+Cloud Engineer
+King Living
+Turrella, New South Wales, Australia
+6 days ago
+Cloud Infrastructure Engineer
+Cloud Infrastructure Engineer
+Macquarie Group
+Sydney, New South Wales, Australia
+11 hours ago
+Cloud Engineer
+Cloud Engineer
+Capgemini
+Sydney, New South Wales, Australia
+1 day ago
+Show more jobs like this 
+People also viewed
+Senior Engineer- Cloud & DevOps (Managed Services)
+Senior Engineer- Cloud & DevOps (Managed Services)
+
+LAB3
+
+Sydney, New South Wales, Australia
+1 day ago
+Cloud Engineer
+Cloud Engineer
+
+Luxoft
+
+Greater Sydney Area
+3 weeks ago
+AWS Cloud Administrator
+AWS Cloud Administrator
+
+Cognizant
+
+Greater Sydney Area
+2 weeks ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+
+Australian Prudential Regulation Authority
+
+Sydney, New South Wales, Australia
+3 weeks ago
+Staff Infrastructure Platform Engineer
+Staff Infrastructure Platform Engineer
+
+GRIDSIGHT
+
+Sydney, New South Wales, Australia
+1 month ago
+Cloud Infrastructure Lead
+Cloud Infrastructure Lead
+
+CreditorWatch
+
+Sydney, New South Wales, Australia
+1 month ago
+Systems Engineer, Region Services
+Systems Engineer, Region Services
+
+Amazon Web Services (AWS)
+
+Sydney, New South Wales, Australia
+2 weeks ago
+Senior Software Engineer, Platforms & Cloud
+Senior Software Engineer, Platforms & Cloud
+
+dentsu
+
+Sydney, New South Wales, Australia
+1 week ago
+Senior Azure Cloud Engineer
+Senior Azure Cloud Engineer
+
+Sirius.
+
+Sydney, New South Wales, Australia
+A$160,000 - A$170,000
+2 weeks ago
+Cloud System Engineer
+Cloud System Engineer
+
+HammondCare
+
+St Leonards, New South Wales, Australia
+4 months ago
+Similar Searches
+Mechanical Process Engineer jobs
+715 open jobs
+Design Release Engineer jobs
+161 open jobs
+Enterprise Solutions Architect jobs
+878 open jobs
+Marketing Volunteer jobs
+47 open jobs
+Marketing Instructor jobs
+651 open jobs
+Marketing Team Lead jobs
+1,315 open jobs
+Release Engineer jobs
+607 open jobs
+Junior Artist jobs
+129 open jobs
+Power Engineer jobs
+929 open jobs
+Unity Developer jobs
+60 open jobs
+Call Center Manager jobs
+717 open jobs
+Video Director jobs
+125 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at White Bay
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

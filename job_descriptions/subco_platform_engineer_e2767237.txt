@@ -1,0 +1,314 @@
+Title: Platform Engineer
+Company: SUBCO
+Location: Melbourne, Victoria, Australia
+URL: https://au.linkedin.com/jobs/view/platform-engineer-at-subco-4492293492
+Posted: 2026-11-25
+Deadline: N/A
+Reason: The role aligns perfectly with the candidate's extensive background in CI/CD, infrastructure automation, and configuration management within regulated environments, and it is located in an eligible country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Platform Engineer
+SUBCO  Melbourne, Victoria, Australia
+1 week ago  67 applicants
+  
+
+See who SUBCO has hired for this role
+
+Apply
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+
+Why join SUBCO
+
+
+
+
+The internet’s backbone isn’t in the cloud. It’s on the ocean floor, and we put it there.
+
+
+
+
+When a video call connects Sydney to Singapore in under 100 milliseconds, or a cloud file reaches the other side of the world in the blink of an eye, that’s undersea cable infrastructure at work. SUBCO designs, builds and operates high-capacity submarine cable systems linking Australia to Asia, the United States and beyond.
+
+
+
+
+In September 2026, we announced the APX programme: three hypercable systems spanning over 40,000 kilometres. It’s the single largest subsea build ever undertaken by a carrier in the Indo-Pacific.
+
+
+
+
+With $3 billion in infrastructure projects underway, SUBCO is not a startup finding its feet. We’re not a slow-moving incumbent watching from the sidelines. We’re an Australian, founder-led company scaling fast, doing work that shapes how entire regions connect to the global digital economy. And right now, we’re building the team to make it happen!
+
+
+
+
+The Opportunity
+
+
+
+
+SUBCO is seeking an experienced Platform Engineer to join our Digital Services team. You’ll design, deploy, manage and support the critical infrastructure behind our operations, spanning compute, networking, storage and platform services across public cloud and bare metal environments.
+
+
+
+
+This is a chance to shape the platform foundations of a company that’s scaling fast. With cloud (AWS) at the core of our strategy, you’ll help modernise and migrate our infrastructure, build the developer platforms and pipelines our teams rely on, and create secure cloud platforms for AI and agentic workflows.
+
+
+
+
+You’ll work alongside network, NOC, security and software teams, and your work will directly support the reliability and resilience of infrastructure that connects entire regions.
+
+
+
+
+What You’ll Do
+
+
+
+
+Design, deploy and manage cloud and bare metal infrastructure using Infrastructure as Code and orchestration tools, ensuring scalability, resilience and compliance
+Automate provisioning, configuration and patching, and manage security hardening and lifecycle management across cloud, bare metal and virtualised workloads
+Help plan and deliver the migration of on-premises workloads to the cloud as we reduce our hardware footprint
+Build developer platforms, DevOps tooling and deployment pipelines that support the full development lifecycle
+Build secure cloud platforms for AI and agentic workflows
+Implement monitoring, alerting and observability to keep critical digital infrastructure highly available
+Troubleshoot and resolve incidents with the NOC and network engineering teams, including taking part in an on-call rotation
+Ensure backup and disaster recovery processes are in place and tested, and support audits and cyber-resilience initiatives
+Administer identity and access management across cloud and bare metal environments, working with security teams to stay aligned with security frameworks
+Lead or contribute to infrastructure projects, and maintain clear documentation of systems, configurations and procedures
+
+
+
+
+About You
+
+
+
+
+Deep experience designing, deploying and managing cloud infrastructure (AWS highly regarded; Azure or GCP also considered) using Infrastructure as Code tools such as Terraform, OpenTofu, Pulumi, CloudFormation or CDK
+Solid foundational knowledge of compute, plus exposure to on-premises infrastructure, virtualisation platforms (e.g. Nutanix, VMware) and bare metal environments
+Strong networking knowledge, including cloud and data centre interconnect (e.g. Direct Connect, ExpressRoute, Megaport)
+Experience migrating workloads from on-premises to cloud (highly regarded)
+Experience building internal developer platforms and DevOps tooling, such as self-service infrastructure, CI/CD (GitHub Actions, GitLab CI, Jenkins, Azure DevOps) and golden images
+Strong Linux and Windows command-line skills and configuration management experience (Ansible, Puppet, PowerShell)
+Programming experience in Python, Go, Rust or TypeScript, building production tooling or automation that follows SDLC practices
+Experience with container platforms and orchestration, monitoring and observability tools (Grafana, New Relic, Datadog or similar), and identity management (Entra ID, Active Directory)
+Exposure to ZTNA technologies (e.g. Cloudflare, Zscaler, Netskope, Palo Alto Prisma) and enterprise and cloud storage
+A strong understanding of IT security best practices and experience operating in secure or regulated environments
+A process-driven, systematic approach, with strong troubleshooting and root cause analysis skills
+A collaborative communicator who works well with technical and non-technical stakeholders and is comfortable with ambiguity in a fast-growing business
+Exposure to cloud AI services (e.g. Amazon Bedrock, Azure OpenAI, Vertex AI) and agentic workflows (desirable)
+Industry certifications (e.g. AWS, Azure, GCP, HashiCorp) highly regarded
+
+
+
+
+Why you’ll love working at SUBCO
+
+
+
+
+Work alongside industry thought leaders and contribute to infrastructure projects critical to Australia’s future
+Hybrid work model (3 days in the office, 2 from home)
+Birthday day off. Need we say more?
+Flex Leave: 5 additional days for life admin, health check-ups, family events, volunteering, study and/or personal development
+Paid parental leave benefits
+Company-paid coffee and snacks to fuel your best work
+Tenure rewards at key milestones, because we celebrate the long game!
+
+
+
+
+SUBCO uses artificial intelligence (AI) tools to assist in the assessment of applications. Our AI systems are operated on servers located within Australia and your personal information is not used for training AI models. All shortlisting decisions informed by AI are subject in all cases to human review. For full details, see our Candidate Privacy Notice found here: https://sub.co/candidate-privacy-notice By submitting your application, you acknowledge this notice.
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Telecommunications
+  
+
+Referrals increase your chances of interviewing at SUBCO by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Jobs
+Site Reliability Engineer jobs
+Platform Engineer
+Similar jobs
+Platform Engineer
+Platform Engineer
+Kaluza
+Melbourne, Victoria, Australia
+2 weeks ago
+Data Platform Engineer
+Data Platform Engineer
+Jetstar Airways
+Melbourne, Victoria, Australia
+1 day ago
+Platform Engineer
+Platform Engineer
+Leidos Australia
+Melbourne, Victoria, Australia
+4 days ago
+Platform Engineer
+Platform Engineer
+Leidos
+Melbourne, Victoria, Australia
+1 month ago
+Platform Engineer
+Platform Engineer
+Open Universities Australia
+Docklands, Victoria, Australia
+1 week ago
+Senior Platform Engineer
+Senior Platform Engineer
+Pepperstone
+Melbourne, Victoria, Australia
+4 days ago
+Show more jobs like this 
+People also viewed
+Senior Platform Engineer, Infrastructure Management
+Senior Platform Engineer, Infrastructure Management
+
+Leidos Australia
+
+Scoresby, Victoria, Australia
+2 weeks ago
+Cloud Engineer Cloud Ops
+Cloud Engineer Cloud Ops
+
+Teradata
+
+Melbourne, Victoria, Australia
+1 week ago
+Site Reliability Engineer
+Site Reliability Engineer
+
+Cisco
+
+Melbourne, Victoria, Australia
+2 weeks ago
+Systems Engineer - Hawthorn East
+Systems Engineer - Hawthorn East
+
+Coles Group
+
+Hawthorn East, Victoria, Australia
+1 week ago
+Application Engineer
+Application Engineer
+
+AustralianSuper
+
+Melbourne, Victoria, Australia
+18 hours ago
+Platform Engineer
+Platform Engineer
+
+Konnexus
+
+Melbourne, Victoria, Australia
+17 hours ago
+Cloud Infrastructure & Devops Specialist
+Cloud Infrastructure & Devops Specialist
+
+Orica
+
+Melbourne, Victoria, Australia
+1 week ago
+Senior Systems Engineer
+Senior Systems Engineer
+
+PFD Food Services Pty Ltd
+
+Mulgrave, Victoria, Australia
+1 week ago
+Cloud Engineer
+Cloud Engineer
+
+Capgemini
+
+Melbourne, Victoria, Australia
+1 day ago
+Systems Engineer, Amazon Route 53 (Relocation support available)
+Systems Engineer, Amazon Route 53 (Relocation support available)
+
+Amazon Web Services (AWS)
+
+Melbourne, Victoria, Australia
+2 weeks ago
+Similar Searches
+Site Reliability Engineer jobs
+3,532 open jobs
+Platform Architect jobs
+1,605 open jobs
+Build And Release Engineer jobs
+578 open jobs
+Infrastructure Engineer jobs
+2,368 open jobs
+Linux Engineer jobs
+790 open jobs
+Senior Infrastructure Engineer jobs
+925 open jobs
+Virtualization Engineer jobs
+595 open jobs
+Cloud Architect jobs
+1,606 open jobs
+Pipeline Engineer jobs
+1,171 open jobs
+Contract Database Administrator jobs
+31 open jobs
+Chief Software Engineer jobs
+736 open jobs
+Senior Reliability Engineer jobs
+122 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at SUBCO
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
