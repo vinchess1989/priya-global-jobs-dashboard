@@ -35120,5 +35120,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-11-26) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "MCS Data Manager",
+    "company": "Airbus",
+    "location": "Edinburgh, South Australia, Australia",
+    "url": "https://au.linkedin.com/jobs/view/mcs-data-manager-at-airbus-4496791114",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires an Australian Government Negative Vetting 1 (NV1) security clearance, which is a hard rejection criterion as it necessitates citizenship or long-term residency that the candidate does not possess.",
+    "id": "edad3eb3",
+    "source": "linkedin_au_configuration_manager",
+    "added_at": "2026-12-02T02:01:57+02:00",
+    "posted_date": "2026-12-02",
+    "deadline": "2026-11-11",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-11-11) passed by more than 2 days and unreviewed"
   }
 ]
