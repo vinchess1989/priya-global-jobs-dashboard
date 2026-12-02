@@ -1,9 +1,9 @@
 {
   "pid": 77072,
   "started_at": "2026-12-02T01:15:18+02:00",
-  "heartbeat_at": "2026-12-02T02:19:46+02:00",
+  "heartbeat_at": "2026-12-02T02:25:37+02:00",
   "phase": "reviewing",
-  "detail": "Technical Business Analyst",
-  "last_scrape_ok_at": "2026-12-02T02:18:22+02:00",
+  "detail": "Requirements Engineer - Railway Infrastructure Projects",
+  "last_scrape_ok_at": "2026-12-02T02:22:20+02:00",
   "last_error": null
 }
