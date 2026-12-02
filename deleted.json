@@ -35477,5 +35477,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-12-01) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Technical Enterprise Architect",
+    "company": "Paracon",
+    "location": "Randjespark, South Africa",
+    "url": "https://www.careerjunction.co.za/technical-enterprise-architect-job-2647716.aspx",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role is for a Technical Enterprise Architect, which is a high-level design and strategy position that falls outside the candidate's core expertise in release management, configuration management, and technical documentation.",
+    "id": "6971cb42",
+    "source": "careerjunction_devops_engineer",
+    "added_at": "2026-12-03T01:48:48+02:00",
+    "posted_date": "2026-12-02",
+    "deadline": "2026-01-05",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-01-05) passed by more than 2 days and unreviewed"
   }
 ]
