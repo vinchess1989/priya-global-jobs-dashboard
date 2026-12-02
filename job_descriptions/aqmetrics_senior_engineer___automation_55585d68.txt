@@ -1,0 +1,274 @@
+Title: Senior Engineer - Automation
+Company: AQMetrics
+Location: Maynooth, County Kildare, Ireland
+URL: https://ie.linkedin.com/jobs/view/senior-engineer-automation-at-aqmetrics-4488859218
+Posted: 2026-11-12
+Deadline: Open until filled
+Reason: The role aligns with the candidate's expertise in quality engineering, CI/CD pipeline integration, and regulated industry experience, and it is located in an eligible country (Ireland).
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Senior Engineer - Automation
+AQMetrics  Maynooth, County Kildare, Ireland
+3 weeks ago   Be among the first 25 applicants
+  
+
+See who AQMetrics has hired for this role
+
+Apply
+Save
+AQMetrics provided pay range
+
+This range is provided by AQMetrics. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more.
+
+Base pay range
+€60,000.00/yr - €70,000.00/yr
+Are you an experienced Automation Engineer? Are you looking for a new challenge to grow an exciting SaaS company? Then continue reading
+
+Who We Are:
+
+AQMetrics is a leading provider of regulatory risk software to global financial institutions. Our SaaS platform is award-winning, and our range of products make regulatory risk management simple, secure, and globally compliant.
+
+What We Value:
+
+People First
+
+Putting people first is at the core of everything we do. It compels us to make decisions based on what is best for our people employees, partners, and customers.
+
+Customer Delight
+
+We are customer focused. We strive to provide the best in class, to drive great customer experience through teamwork and high performance.
+
+Integrity
+
+We are committed to professional integrity. We conduct our business to the highest standards with skill, diligence and responsibility. Professional trust, honesty and compliance are at the core of our culture.
+
+Innovation
+
+We value ideas and encourage innovation every day.
+
+Why we need you:
+
+
+AQMetrics is recruiting a talented and experienced Senior Automation Engineer to join our Engineering team, reporting to the Engineering Manager.
+We are looking for a quality-driven technical leader to take ownership of automated test coverage across our regulatory technology platform, built on an Angular frontend, a Java backend and a SQL data layer.
+As a Senior Automation Engineer you will play a critical role in designing and evolving our automation framework, setting the technical direction for UI, API and data-layer testing using tools such as Playwright, REST Assured, Postman and JUnit/TestNG.
+You will mentor other engineers and work closely with engineering leads and product owners to embed quality throughout the software delivery lifecycle.
+
+
+What you will do:
+
+
+Own the design and architecture of our test automation framework across UI, API and data layers
+Define and evolve the automation strategy and roadmap with the Engineering Manager, using risk-based prioritisation
+Set standards and best practice for automated testing, and lead by example through hands-on contribution
+Mentor junior and mid-level Automation Engineers and review their automation code
+Own the integration of automated test suites into our CI/CD pipeline and drive down flaky-test rates
+Work with engineering leads, architects and product owners to build testability in from the design stage (shift-left testing)
+Design SQL-based data validation and API contract testing across the Angular frontend, Java services and database
+Report meaningful quality metrics such as coverage, defect leakage, regression cycle time and flaky-test rate
+Identify testing gaps and technical debt in the automation estate, and propose remediation plans
+Evaluate and introduce new tools and techniques, such as performance, security or contract testing, where they add clear value
+
+
+Requirements
+
+
+Approximately 6-8+ years' experience in software testing, including at least 4-5 years focused on test automation
+Demonstrable end-to-end ownership of an automation framework
+Proven experience architecting and scaling UI automation for a single-page application (Angular strongly preferred) using Playwright or similar, including page object models and parallel/cross-browser execution
+Strong experience automating API tests with REST Assured, Postman or similar, structured in JUnit, TestNG or equivalent
+Some SQL skills and experience designing data validation strategies across frontend, backend and database layers
+Experience integrating automated test suites into CI/CD pipelines (e.g. Jenkins, GitLab CI, Azure DevOps or similar)
+A track record of setting technical direction, coding standards and code review for the automation function
+Experience mentoring or technically leading other engineers
+Deep understanding of the software testing lifecycle and Agile/Scrum delivery
+A degree in Computer Science, Software Engineering or a related discipline, or equivalent professional experience at senior level
+Working knowledge of Java sufficient to extend and debug the automation framework an asset
+Experience testing systems in a regulated industry (e.g. financial services or RegTech) an asset
+Experience with performance testing (e.g. JMeter, k6), Docker, cloud platforms (AWS/Azure/GCP) or contract testing (e.g. Pact) an asset
+ISTQB Advanced Level certification or equivalent an asset
+You are a confident communicator, able to influence stakeholders and explain technical decisions clearly
+You are pragmatic and risk-aware, balancing thorough automation coverage against delivery timelines
+You love working in a collaborative environment and have a continuous-improvement mindset
+Ability to work from the office 3 days per week (Tuesday to Thursday)
+
+
+Benefits
+
+What we Offer:
+
+
+Opportunity to be part of something special, AQMetrics is growing fast, and we want you to be part of our journey
+People-centric culture
+Health Insurance fully paid
+Competitive salary of 60,000-70,000 EUR Annually
+Upskilling opportunities
+Employee Assistance Programme
+Flexible working
+Bike to work scheme
+Active Social Club with events throughout the year
+
+
+What our Interview Process is like:
+
+Step 1- After you apply, our HR Team may reach out to you for an introductory call
+
+Step 2- If your background is a match for the role, you may be required to complete a technical assessment (role depended) and/or phone interview with 1-2 people
+
+Step 3- If you continue through the process, you may be asked to come onsite to interview
+
+AQMetrics is an equal opportunity employer. We are committed to an inclusive and diverse AQMetrics.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+IT Services and IT Consulting
+  
+
+Referrals increase your chances of interviewing at AQMetrics by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+Automation Engineer
+Automation Engineer
+Jabil
+Blanchardstown, Fingal, Ireland
+1 month ago
+Sr. Automation Engineer (Remote)
+Sr. Automation Engineer (Remote)
+CrowdStrike
+Greater Dublin
+3 weeks ago
+Senior Automation Project Engineer
+Senior Automation Project Engineer
+Henkel
+Dublin, County Dublin, Ireland
+2 weeks ago
+Automation Engineer (m/f/d)
+Automation Engineer (m/f/d)
+Orise
+Dublin, County Dublin, Ireland
+2 weeks ago
+Automation Shift Technician
+Automation Shift Technician
+Pfizer
+Dublin, County Dublin, Ireland
+6 days ago
+Sr. Automation Engineer - Packaging
+Sr. Automation Engineer - Packaging
+Amgen
+County Dublin, Ireland
+1 month ago
+Show more jobs like this 
+People also viewed
+Senior Automation Engineer
+Senior Automation Engineer
+
+NES Fircroft
+
+Dublin, County Dublin, Ireland
+6 days ago
+Control Systems Engineer, EMEA Controls
+Control Systems Engineer, EMEA Controls
+
+Amazon Web Services (AWS)
+
+Dublin, County Dublin, Ireland
+2 weeks ago
+Automation Engineer
+Automation Engineer
+
+Jabil
+
+County Waterford, Ireland
+2 months ago
+Automation Engineer
+Automation Engineer
+
+NeoDyne
+
+Dublin, County Dublin, Ireland
+2 weeks ago
+Delta V Engineer – Dublin
+Delta V Engineer – Dublin
+
+Oleson
+
+Dublin, County Dublin, Ireland
+4 weeks ago
+Robotics / Automation Engineer
+Robotics / Automation Engineer
+
+TRICON AUTOMATION
+
+Arklow, County Wicklow, Ireland
+3 months ago
+Senior Automation / OT Consultant
+Senior Automation / OT Consultant
+
+NNIT
+
+Dublin, County Dublin, Ireland
+2 days ago
+Systems Engineer
+Systems Engineer
+
+Tate
+
+Dublin 10, County Dublin, Ireland
+1 week ago
+DELTAV AUTOMATION ENGINEER (482)
+DELTAV AUTOMATION ENGINEER (482)
+
+Réalta Technologies
+
+Dublin, County Dublin, Ireland
+2 months ago
+VPE Automation Engineer
+VPE Automation Engineer
+
+SimoTech
+
+Dublin, County Dublin, Ireland
+1 day ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at AQMetrics
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

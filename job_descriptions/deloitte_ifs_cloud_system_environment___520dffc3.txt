@@ -1,0 +1,318 @@
+Title: IFS Cloud System Environment & Deployment Administration-Senior Consultant, Technical Transformation
+Company: Deloitte
+Location: Hyderabad, Telangana, India
+URL: https://in.linkedin.com/jobs/view/ifs-cloud-system-environment-deployment-administration-senior-consultant-technical-transformation-at-deloitte-4496699639
+Posted: 2026-12-03
+Deadline: N/A
+Reason: The role is a strong match for her release management, configuration management, and documentation expertise in a professional, English-speaking environment in India, which is one of her target countries.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+IFS Cloud System Environment & Deployment Administration-Senior Consultant, Technical Transformation
+Deloitte  Hyderabad, Telangana, India
+11 hours ago   Be among the first 25 applicants
+  
+
+See who Deloitte has hired for this role
+
+Apply 
+Save
+Summary
+
+Position Summary
+
+Artificial Intelligence & Engineering
+
+AI & Engineering leverages cutting-edge engineering capabilities to help build, deploy, and operate integrated/verticalized sector solutions in software, data, AI, network, and hybrid cloud infrastructure. These insights are powered by engineering for business advantage, helping transform mission-critical operations.
+
+Join our AI & Engineering team to help transform technology platforms, drive innovation, and help make a significant impact on our clients' achievements. You’ll work alongside talented professionals, reimagining and re-engineering operations and processes that could be critical to business.
+
+Level: Senior Consultant , Technical Transformation
+
+As a Senior Consultant, Technical Transformation you will govern the IFS Cloud environment landscape and coordinate releases from development through production for Power & Utilities programs. You will help ensure that application changes, configurations, integrations and data are deployed securely, predictably and with appropriate approvals and evidence. Where the program includes IFS MWM, you will coordinate its environments and releases with the IFS Cloud landscape.
+
+You will work with functional and technical teams, client IT, security, infrastructure and IFS support or managed-cloud teams. The role requires clear ownership of deployment readiness, incident coordination, documentation and guidance to junior team members.
+
+Work you’ll do:
+
+As a Senior Consultant, Technical Transformation, you will be responsible for:
+
+Environment and deployment management
+
+
+Define environment purposes, ownership, access, capacity assumptions and usage rules across development, build, SIT, UAT, pre-production, production and training environments, as applicable.
+Maintain environment bookings, release calendars, change windows, freezes, refresh schedules and dependencies across delivery streams.
+Coordinate build and deployment packages, configuration promotion, customizations and application updates through controlled environments.
+Produce and execute deployment runbooks with entry criteria, approvals, validation steps, evidence capture, communications and backout or recovery procedures.
+
+
+IFS Cloud lifecycle and support coordination
+
+
+Administer the program’s use of the IFS Lifecycle Experience portal, subject to the client’s assigned entitlements: manage appropriate user access, track cases and requests, review available update and delivery information, and maintain an auditable record of decisions and follow-up actions.
+Coordinate release and service-update planning, including impact assessment, dependency review, testing scope, pre-update checks and post-update validation. Plan against the release and support arrangements applicable to the client rather than assuming a fixed update cadence.
+Work with IFS Managed Cloud or the client’s hosting team to distinguish tasks the project can perform from infrastructure or platform changes that must be requested from the service owner.
+
+
+Refresh, security and operational readiness
+
+
+Plan environment refreshes and data movement, including approvals, sensitive-data masking requirements, integration isolation, post-refresh configuration and reconciliation.
+Coordinate access and security administration, including roles and permissions, identity-provider or SSO dependencies, service accounts, certificates and secrets, in line with the client’s security controls.
+Maintain environment-specific integration settings and verify connectivity with middleware, GIS and other external systems after deployments and refreshes.
+Define health checks, monitoring and alert-response procedures; coordinate performance investigations, backup and restore requirements, and disaster-recovery testing with the responsible platform teams.
+Maintain environment inventories, deployment records, operational runbooks and handover documentation; identify safe opportunities to automate repeatable checks and deployment activities.
+
+
+MWM, where in program scope
+
+
+Coordinate MWM environment readiness and release alignment with IFS Cloud, including relevant web, database, office or mobile components for the MWM product actually deployed.
+Manage configuration promotion, mobile-client distribution and integration validation using the tooling and procedures supported by that MWM implementation.
+Check version compatibility, interfaces, mobile rollout dependencies and end-to-end field-work scenarios before release.
+
+
+Delivery leadership
+
+
+Lead environment and deployment status reviews, communicate risks and resolve scheduling conflicts across project streams.
+Review junior team members’ runbooks and deployment evidence, provide guidance, and support an orderly transition to the client’s support organization.
+
+
+The team:
+
+You will play a key role in developing vertically-solutions tailored to the unique needs of each client’s sector, transforming how organizations sell products, deliver services, drive growth, and sustain mission-critical operations. By leveraging your business expertise and advanced technology, you will help ensure every solution is seamlessly integrated with Industry Advantage and aligned with sector-specific requirements. With your focus on innovation and measurable value, you will empower clients to achieve strategic objectives, enhance operational efficiency, and stay competitive in a rapidly evolving marketplace by addressing core business challenges and opportunities across industries.
+
+Location: Bengaluru / Hyderabad / Chennai / Gurugram / Mumbai / Pune
+
+Qualifications
+
+Required
+
+
+8+ years in ERP administration, release management or environment delivery, with substantial hands-on IFS Cloud environment and deployment experience on implementation or major transformation programs.
+Demonstrated ownership of multi-environment governance, controlled promotion, release planning, production deployment and post-deployment validation.
+Practical experience with IFS Cloud updates and support processes, including use of the IFS Lifecycle Experience portal for the activities permitted by the client’s access.
+Experience coordinating environment refreshes, sensitive-data controls, post-refresh setup and integration revalidation.
+Working knowledge of IFS Cloud security administration and dependencies involving SSO, roles and permissions, certificates, service accounts and secrets.
+Ability to diagnose application or integration issues and work effectively with IFS support, managed-cloud, infrastructure, database and security specialists.
+Experience with change, incident and problem management, including clear audit evidence and stakeholder communications.
+Strong runbook writing, cutover coordination and mentoring skills.
+Bachelor of Engineering (BE), Bachelor of Technology (BTech), Master of Computer Applications (MCA), Master of Science in Computer Science, or equivalent degree
+
+
+Preferred:
+
+
+Experience with IFS Managed Cloud and the division of responsibilities between a delivery team, client IT and IFS.
+Power & Utilities experience, particularly field-work and mobile deployment dependencies.
+CI/CD, source control and automation experience using tools adopted by the program, such as Azure DevOps, Git or scripting.
+Familiarity with containerized platforms, Oracle database concepts and cloud infrastructure sufficient to troubleshoot and coordinate with the teams that operate them.
+Experience supporting performance tests, disaster-recovery exercises and cutover rehearsals.
+Relevant IFS Deployment/Platform certification.
+
+
+Our purpose
+
+Deloitte’s purpose is to make an impact that matters for our people, clients, and communities. At Deloitte, purpose is synonymous with how we work every day. It defines who we are. Our purpose comes through in our work with clients that enables impact and value in their organizations, as well as through our own investments, commitments, and actions across areas that help drive positive outcomes for our communities.
+
+Our people and culture
+
+Our inclusive culture empowers our people to be who they are, contribute their unique perspectives, and make a difference individually and collectively. It enables us to leverage different ways of thinking, ideas and perspectives, and bring more creativity and innovation to help solve our clients’ most complex challenges. This makes Deloitte one of the most rewarding places to work.
+
+Professional development
+
+At Deloitte, professionals have the opportunity to work with some of the best and discover what works best for them. Here, we prioritize professional growth, offering diverse learning and networking opportunities to help accelerate careers and enhance leadership skills. Our state-of-the-art DU: The Leadership Center in India, located in Hyderabad, represents a tangible symbol of our commitment to the holistic growth and development of our people. Explore DU: The Leadership Center in India .
+
+Benefits To Help You Thrive
+
+At Deloitte, we know that great people make a great organization. Our comprehensive rewards program helps us deliver a distinctly Deloitte experience that helps that empowers our professionals to thrive mentally, physically, and financially—and live their purpose. To support our professionals and their loved ones, we offer a broad range of benefits. Eligibility requirements may be based on role, tenure, type of employment and/ or other criteria. Learn more about what working at Deloitte can mean for you.
+
+Recruiting tips
+
+From developing a stand out resume to putting your best foot forward in the interview, we want you to feel prepared and confident as you explore opportunities at Deloitte. Check out recruiting tips from Deloitte recruiters.
+
+Requisition code: 377030
+Show more 
+Seniority level
+Not Applicable
+Employment type
+Full-time
+Industries
+Business Consulting and Services
+  
+
+Referrals increase your chances of interviewing at Deloitte by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Jobs
+Usability Expert jobs
+IFS Cloud System Environment & Deployment Administration-Senior Consultant, Technical Transformation
+Similar jobs
+Consultant
+Consultant
+Infor
+Hyderabad, Telangana, India
+1 day ago
+Module Lead - Industrial and Financial Systems (IFS) Job
+Module Lead - Industrial and Financial Systems (IFS) Job
+YASH Technologies
+Hyderabad, Telangana, India
+3 weeks ago
+Consultant(Infor LN/M3 technical Support/Admin)
+Consultant(Infor LN/M3 technical Support/Admin)
+Infor
+Hyderabad, Telangana, India
+1 week ago
+Technology Solution Engineer
+Technology Solution Engineer
+Sanofi
+Hyderabad, Telangana, India
+4 days ago
+Deputy Manager
+Deputy Manager
+Deloitte
+Hyderabad, Telangana, India
+1 week ago
+Technology Architect
+Technology Architect
+Accenture in India
+Hyderabad, Telangana, India
+1 month ago
+Show more jobs like this 
+People also viewed
+Technology Consultant, Senior Associate
+Technology Consultant, Senior Associate
+
+State Street
+
+Hyderabad, Telangana, India
+1 week ago
+Value Architect, Consultant(2-4Yrs)
+Value Architect, Consultant(2-4Yrs)
+
+Infor
+
+Hyderabad, Telangana, India
+2 weeks ago
+Technology Platform Engineer
+Technology Platform Engineer
+
+Accenture in India
+
+Hyderabad, Telangana, India
+2 months ago
+Tech Delivery Subject Matter Expert
+Tech Delivery Subject Matter Expert
+
+Accenture in India
+
+Hyderabad, Telangana, India
+1 month ago
+Manager
+Manager
+
+PwC India
+
+Greater Hyderabad Area
+1 week ago
+Integration Engineer
+Integration Engineer
+
+Accenture in India
+
+Hyderabad, Telangana, India
+1 month ago
+Technology Delivery Lead
+Technology Delivery Lead
+
+Accenture in India
+
+Hyderabad, Telangana, India
+1 month ago
+Manager
+Manager
+
+PwC India
+
+Greater Hyderabad Area
+1 week ago
+Manager
+Manager
+
+PwC India
+
+Hyderabad, Telangana, India
+1 week ago
+Tech Delivery Subject Matter Expert
+Tech Delivery Subject Matter Expert
+
+Accenture in India
+
+Hyderabad, Telangana, India
+2 months ago
+Similar Searches
+Usability Expert jobs
+535 open jobs
+International Tax Consultant jobs
+272 open jobs
+Audit Associate jobs
+2,172 open jobs
+Principal Teacher jobs
+15 open jobs
+Audit Intern jobs
+119 open jobs
+Analyst jobs
+55,566 open jobs
+Business Planning Consultant jobs
+136 open jobs
+Assistant Audit Manager jobs
+516 open jobs
+Senior Manager Information Security jobs
+166 open jobs
+Junior Auditor jobs
+2,117 open jobs
+Public Relations Writer jobs
+456 open jobs
+Senior Assurance Associate jobs
+464 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Deloitte
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

@@ -1,0 +1,280 @@
+Title: Platform / DevOps Engineer
+Company: Muzz
+Location: London Area, United Kingdom
+URL: https://uk.linkedin.com/jobs/view/platform-devops-engineer-at-muzz-4496659189
+Posted: 2026-12-02
+Deadline: Open until filled
+Reason: The role aligns with the candidate's extensive experience in DevOps, CI/CD pipeline ownership, and infrastructure automation, and it is located in the UK, which is a target country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Platform / DevOps Engineer
+Muzz  London Area, United Kingdom
+1 day ago  51 applicants
+  
+
+See who Muzz has hired for this role
+
+Apply 
+Save
+
+About the Team
+
+We are a lean, high-impact core infrastructure team responsible for the platform that powers 5 distinct product teams. We believe in high automation, GitOps, and providing a seamless developer experience. Because we are a small team supporting a growing engineering organization, the work you do here will have immediate, visible impact across the company.
+
+
+
+
+The Role
+
+We are looking for an ambitious Mid-Level DevOps / Platform Engineer to help us scale, secure, and optimize our cloud infrastructure. You won’t just be maintaining systems; you will be actively evolving our tech stack, improving deployment pipelines, and acting as a force multiplier for our product developers. If you love solving complex infrastructure challenges and want to accelerate your career by working with a modern, cloud-native stack, this is the place for you.
+
+
+
+
+Key Responsibilities
+
+Infrastructure as Code (IaC): Provision and manage AWS infrastructure using Terraform, with Atlantis driving our pull-request-based automation.
+Kubernetes & Compute: Manage and scale our container orchestration platform using Kubernetes, optimizing compute resources and auto-scaling with Karpenter, and managing traffic routing via Istio.
+CI/CD & GitOps: Build, maintain, and optimize robust build pipelines using GitHub Actions and Bazel, while managing continuous delivery into Kubernetes using ArgoCD and Kustomize.
+Observability & Monitoring: Maintain comprehensive visibility into our systems and participate in incident response. You will manage and improve our monitoring stack utilizing FluentBit (logging), Mimir (metrics), Tempo (tracing), and Grafana (dashboards), alongside AWS CloudWatch.
+Security & Networking: Manage edge configurations, DNS, and security via Cloudflare, and maintain secure team access via our internal VPN.
+Developer Enablement: Act as a strategic partner to our 5 product teams. You will help troubleshoot deployment issues, optimize their build times, and build self-service tooling that makes their lives easier.
+
+
+
+
+What We’re Looking For
+
+Experience: 3+ years of experience in a DevOps, SRE, or Platform Engineering role.
+Cloud Foundation: Strong practical knowledge of AWS (IAM, EKS, EC2, VPCs, S3, etc.).
+Containerization: Solid understanding of Docker and hands-on experience running and troubleshooting workloads in Kubernetes.
+Automation First: Proven experience with Terraform and writing CI/CD pipelines from scratch (we use GitHub Actions).
+Drive & Ambition: You take ownership of your work, are eager to learn the tools you don’t already know, and proactively look for architectural bottlenecks before they break.
+Communication: Excellent collaboration skills. You can explain complex infrastructure concepts to product developers and write clear internal documentation.
+
+
+
+
+Bonus Points (Nice to Have)
+
+We don’t expect you to know our entire stack on day one. If you have experience with any of the following, it’s a huge plus!
+
+Experience with GitOps principles and tools like ArgoCD and Kustomize.
+Familiarity with advanced Kubernetes tooling like Istio (Service Mesh) and Karpenter (Node Autoscaling).
+Experience with the Grafana observability ecosystem (Mimir, Tempo, FluentBit).
+Experience with Bazel for fast, reproducible builds.
+Familiarity with Atlantis for Terraform PR automation.
+Knowledge of Google Cloud Platform, particularly BigQuery and Vertex AI.
+
+
+
+
+Why join Muzz?
+
+We’re a profitable Consumer Tech startup, backed by Y Combinator (S17) and based in London. Join our fast growing team and work on an amazing product that’s changing the world.
+
+A great product - We’re the leading app in this space with over 15 million members worldwide and counting!
+Level up quickly - Work with talented, generous people on the kinds of challenges you’ll be proud to share.
+A diverse team - We have people from all walks of life all adding their unique perspective. Muslims and non-Muslims, cat lovers and dog lovers. Everyone is welcome!
+Meaningful equity - We’re all working together to succeed and everyone on the team gets a slice of the pie.
+A hackathon every quarter - We value curiosity and building something wacky (but useful!). Every quarter we organise into random teams and together we build, code, and prototype. Prizes and dinner complete the day!
+International travel - We fly the whole team to somewhere amazing twice a year to connect and have fun.
+Regular socials - Mini golf, hikes, super competitive Catan nights - we’ve done it all. Maybe you’ll be at the next social?
+Generous Holiday / PTO - All full-time members get at least 33 days of holiday, regardless of where they live.
+
+
+
+
+Interview Process
+
+Initial video call
+Technical assessment
+Final interview with the team
+Offer!
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Software Development
+  
+
+Referrals increase your chances of interviewing at Muzz by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Jobs
+Financial Sales Consultant jobs
+Platform / DevOps Engineer
+Similar jobs
+Devops Platform Engineer
+Devops Platform Engineer
+Sky
+London Area, United Kingdom
+3 weeks ago
+DevOps Engineer
+DevOps Engineer
+Prima
+London Area, United Kingdom
+1 week ago
+Platform Engineer
+Platform Engineer
+Goodlord
+London, England, United Kingdom
+2 weeks ago
+Platform Engineer
+Platform Engineer
+incident.io
+London, England, United Kingdom
+£110,000 - £200,000
+1 month ago
+Senior Platform Engineer
+Senior Platform Engineer
+Bank of England
+City Of London, England, United Kingdom
+£61,440 - £69,120
+1 week ago
+Platform Engineer
+Platform Engineer
+Oliver Bernard
+London Area, United Kingdom
+4 weeks ago
+Show more jobs like this 
+People also viewed
+Platform Engineer II
+Platform Engineer II
+
+Entain
+
+London, England, United Kingdom
+2 weeks ago
+Platform Engineer
+Platform Engineer
+
+Kaluza
+
+London, England, United Kingdom
+4 weeks ago
+DevOps Engineer
+DevOps Engineer
+
+BAE Systems
+
+London, England, United Kingdom
+1 week ago
+Platform Engineer
+Platform Engineer
+
+Sensor Tower
+
+London, England, United Kingdom
+3 months ago
+Platform Engineer
+Platform Engineer
+
+Our Future Health UK
+
+London, England, United Kingdom
+1 day ago
+Platform Engineer
+Platform Engineer
+
+Muzz
+
+London Area, United Kingdom
+£45,000 - £75,000
+2 weeks ago
+Platform Engineer
+Platform Engineer
+
+Pacific Life Re
+
+London, England, United Kingdom
+1 week ago
+Platform Engineer
+Platform Engineer
+
+LSEG
+
+London, England, United Kingdom
+2 weeks ago
+Platform Engineer
+Platform Engineer
+
+Relation
+
+London, England, United Kingdom
+10 months ago
+Platform Engineer
+Platform Engineer
+
+Immersum
+
+London Area, United Kingdom
+1 week ago
+Similar Searches
+Financial Sales Consultant jobs
+3,186 open jobs
+Family Worker jobs
+2,303 open jobs
+Magento Developer jobs
+927 open jobs
+Recruitment Account Manager jobs
+5,513 open jobs
+Paraplanner jobs
+5,520 open jobs
+Youth Worker jobs
+26,732 open jobs
+Marketing Lead jobs
+10,284 open jobs
+Chief Operating Officer jobs
+1,941 open jobs
+Assistant Product Manager jobs
+1,772 open jobs
+Financial Advisor jobs
+5,083 open jobs
+Lead Test Engineer jobs
+1,666 open jobs
+Financial Planning and Analysis Manager jobs
+4,031 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Muzz
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
