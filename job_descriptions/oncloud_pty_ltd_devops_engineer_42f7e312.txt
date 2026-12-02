@@ -1,0 +1,129 @@
+Title: DevOps Engineer
+Company: OnCloud Pty Ltd
+Location: Perth, WA, Australia
+URL: https://au.jora.com/job/DevOps-Engineer-72b7397f3eca24da189b30323bf7fcd5
+Posted: 11h ago
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's expertise in DevOps, configuration management, and release engineering within complex, regulated environments.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+Search
+Sign in
+What
+Where
+Search jobs
+DevOps Engineer
+OnCloud Pty Ltd
+–
+Perth WA
+Contract, Casual/Temporary
+11h ago, from seek.com.au
+Apply on company site
+
+About the role
+
+We are seeking an experienced Environment Engineer / DevOps Engineer to support the configuration, maintenance, stability and ongoing availability of technology environments across its application and infrastructure landscape. This hands on, delivery focused role will support environment builds, application deployments, release activities, technical troubleshooting and automation across on-premises and Microsoft Azure environments. The position works closely with application development, infrastructure, database, integration, testing, cybersecurity and operational support teams to ensure environments are fit for purpose and releases are delivered in a controlled and timely manner.
+
+Key responsibilities
+
+Perform environment configuration, maintenance, deployment and troubleshooting activities across development, test, UAT, pre-production and production environments.
+
+Support environment provisioning, refreshes, configuration changes, patching and application upgrades.
+
+Develop and maintain PowerShell scripts to automate environment configuration, application deployments, health checks and repetitive operational activities.
+
+Support Windows Server environments, including Windows services, IIS, Active Directory, certificates, service accounts and application configuration.
+
+Support the configuration, connectivity and troubleshooting of RabbitMQ messaging services, queues and application integrations.
+
+Work with database teams to support Oracle and other SQL databases, including database connectivity, environment refreshes, deployment activities, permissions and environment specific configuration.
+
+Execute application releases and deployments, including pre-deployment checks, post-deployment validation and rollback activities.
+
+Support CI/CD pipelines, deployment automation, release gates and environment-specific configuration using Azure DevOps and associated tooling.
+
+Investigate and resolve environment-related issues, configuration discrepancies, connectivity problems and deployment failures.
+
+Monitor environment health, availability and performance, proactively identifying and addressing technical issues.
+
+Work across technical and delivery teams to identify dependencies, align activities, agree actions and follow through to completion.
+
+Support release scheduling, environment readiness and coordination of activities across concurrent projects and workstreams.
+
+Raise and progress change requests, incidents and service requests in accordance with established ITSM processes.
+
+Maintain environment configuration records, CMDB information, technical documentation, deployment procedures and operational runbooks.
+
+Support security remediation, infrastructure hardening, vulnerability management, backup and disaster recovery activities.
+
+What we're looking for
+
+Demonstrated hands on experience in environment engineering, release engineering, infrastructure support or application deployment within complex enterprise environments.
+
+Strong Windows Server administration, configuration and troubleshooting skills.
+
+Practical PowerShell scripting and automation experience.
+
+Experience supporting RabbitMQ or comparable enterprise messaging and middleware technologies.
+
+Working knowledge of SQL databases, including Oracle and Microsoft SQL Server, with experience in database connectivity, configuration and troubleshooting.
+
+Experience with Azure DevOps, CI/CD pipelines, deployment automation and release processes.
+
+Experience supporting on-premises and Microsoft Azure environments.
+
+Good understanding of networking fundamentals, including TCP/IP, DNS, firewalls, load balancers and application connectivity.
+
+Working knowledge of Active Directory, Microsoft Entra ID, access controls, service accounts and certificate management.
+
+Familiarity with virtualisation technologies such as VMware or Hyper-V.
+
+Experience with monitoring, alerting, log analysis and technical fault diagnosis.
+
+Experience with ServiceNow or equivalent ITSM platforms, including incident, change, release and configuration management.
+
+Understanding of environment security, patching, backup, recovery and operational readiness requirements.
+
+A hands on, proactive and technically focused approach, with a strong delivery mindset.
+
+Ability to independently investigate issues and drive technical actions through to resolution.
+
+Strong analytical, problem-solving, communication, documentation and organisational skills.
+
+Ability to work collaboratively across multiple technical teams, projects and vendors.
+
+Comfort working within a complex, regulated and business-critical technology environment.
+
+Apply on company site
+Be careful - Don’t provide your bank or credit card details when applying for jobs. Don't transfer any money or complete suspicious online surveys. If you see something suspicious, report this job ad.
+Email to yourself or a friend
+Email job
+Discover Jora
+Browse jobs
+Browse salaries
+Find recruiter
+About
+FAQ
+Blog
+Reviews
+Browse Jobs in Australia
+Jobs in Sydney
+Jobs in Melbourne
+Jobs in Hobart
+Jobs in Brisbane
+Jobs in Perth
+Jobs in Darwin
+Jobs in Adelaide
+Connect with us
+LinkedIn
+TikTok
+Facebook
+YouTube
+Get the Jora app
+Contact us
+Privacy Statement
+Terms of Service
+©2026 Job Seeker Pty Ltd
