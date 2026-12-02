@@ -1,0 +1,270 @@
+Title: DevOps Manager
+Company: Socium
+Location: Manchester, England, United Kingdom
+URL: https://uk.linkedin.com/jobs/view/devops-manager-at-socium-4482054487
+Posted: 2026-11-26
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive experience in DevOps, CI/CD pipeline ownership, and release management, and it is located in the UK with no restrictive citizenship requirements mentioned.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+DevOps Manager
+Socium  Manchester, England, United Kingdom
+1 week ago  87 applicants
+  
+
+See who Socium has hired for this role
+
+Apply
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Socium provided pay range
+
+This range is provided by Socium. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more.
+
+Base pay range
+£80,000.00/yr - £90,000.00/yr
+
+Direct message the job poster from Socium
+
+Rob Heseltine
+Rob Heseltine
+
+DevOps & Monitoring Lead | FinTech | Up to £90,000
+
+Remote with weekly Manchester attendance | No call-out
+
+
+
+
+You’ll lead three engineers and own what happens from the point code is ready to ship through to how it runs in production.
+
+
+
+
+There’s plenty to get stuck into. The development teams need a consistent way to release, a clearer view of how their services behave and a better way to respond when something goes wrong. You’ll decide how that works and stay hands-on building it.
+
+
+
+
+What you’ll own
+
+Azure DevOps. Build reusable YAML pipelines that teams can pick up and use. Set the standards for testing, security, approvals and recovering from a failed release.
+Monitoring and observability. Get visibility across applications, APIs and Azure infrastructure. Work out what healthy looks like for critical services and give engineers enough information to investigate when it changes.
+AI-led incident management. Build the process from detection and triage through to recovery and review. Decide where AI can help, which recovery steps can be automated and when a person needs to take over.
+A team of three. Manage and develop two Platform Engineers and one DevOps Engineer. Work with development teams and first-line support so everyone knows who picks up an issue and what happens next.
+
+
+
+
+What we need from you
+
+Azure DevOps / YAML: You’ve built shared pipeline templates for multiple engineering teams and improved how they deploy and recover.
+Azure Monitor / Application Insights / Log Analytics, or equivalent: You’ve designed monitoring for live services, chosen what to measure and used telemetry to diagnose problems across applications and infrastructure.
+Production Azure: You understand how services and dependencies behave together. The estate includes .NET, Azure Functions, Azure SQL and Cosmos DB.
+Infrastructure as code and security: Terraform, Bicep or ARM, scripting, and experience with secure service connections, Entra ID, managed identities and Key Vault.
+Incident management and practical AI: You’ve improved how incidents are handled and have examples of using AI in DevOps, monitoring or response. Tell us what you tried, how you checked it and what it improved.
+Technical leadership: You’ve set standards, helped engineers adopt them and developed the people doing the work.
+
+
+
+
+Distributed tracing is useful experience. There’s also a planned move from Jira and Confluence to Azure Boards and Wiki for you to lead.
+
+
+
+
+
+
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Software Development and IT System Custom Software Development
+  
+
+Referrals increase your chances of interviewing at Socium by 2x
+
+See who you know
+
+Get notified about new DevOps Manager jobs in Manchester, England, United Kingdom.
+
+Sign in to create job alert
+Jobs
+Intellectual Property Engineer jobs
+DevOps Manager
+Similar jobs
+Lead DevOps Engineer
+Lead DevOps Engineer
+Manchester City Council
+Manchester, England, United Kingdom
+2 weeks ago
+DevOps Engineer
+DevOps Engineer
+Capgemini
+Manchester, England, United Kingdom
+1 week ago
+DevOps Engineer
+DevOps Engineer
+Manchester City Council
+Manchester, England, United Kingdom
+1 week ago
+Lead DevOps Engineer
+Lead DevOps Engineer
+Northrop Grumman UK
+Manchester, England, United Kingdom
+9 months ago
+DevOps Engineer
+DevOps Engineer
+Ripjar
+Manchester, England, United Kingdom
+1 month ago
+Senior Infrastructure Engineer
+Senior Infrastructure Engineer
+HM Revenue & Customs
+Manchester, England, United Kingdom
+6 hours ago
+Show more jobs like this 
+People also viewed
+Senior Infrastructure Engineer
+Senior Infrastructure Engineer
+
+Women in Tech
+
+Manchester, England, United Kingdom
+4 hours ago
+Senior Azure DevOps Engineer - Department for Work and Pensions - G7
+Senior Azure DevOps Engineer - Department for Work and Pensions - G7
+
+Manchester Digital
+
+Manchester, England, United Kingdom
+1 week ago
+DevOps and Platform Engineering Manager (Kubernetes / OpenShift / AI)
+DevOps and Platform Engineering Manager (Kubernetes / OpenShift / AI)
+
+Eutopia Solutions
+
+Manchester, England, United Kingdom
+£90,000 - £105,000
+1 week ago
+Devops - Consultant
+Devops - Consultant
+
+Opencast | B Corp™
+
+Manchester Area, United Kingdom
+1 day ago
+Private Cloud Service Manager
+Private Cloud Service Manager
+
+Lloyds Banking Group
+
+Manchester Area, United Kingdom
+2 weeks ago
+Lead DevOps Engineer
+Lead DevOps Engineer
+
+PA Consulting
+
+Manchester, England, United Kingdom
+4 weeks ago
+Devops - Senior Consultant
+Devops - Senior Consultant
+
+Opencast | B Corp™
+
+Manchester Area, United Kingdom
+1 day ago
+DevOps Engineer
+DevOps Engineer
+
+Gemba Advantage
+
+Manchester, England, United Kingdom
+4 days ago
+Manager of Infrastructure – Platform Engineering
+Manager of Infrastructure – Platform Engineering
+
+Latham & Watkins
+
+Manchester, England, United Kingdom
+1 week ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+
+PA Consulting
+
+Manchester, England, United Kingdom
+4 weeks ago
+Similar Searches
+Intellectual Property Engineer jobs
+13 open jobs
+System Engineer jobs
+6,154 open jobs
+Dotnet Developer jobs
+3,838 open jobs
+Customer Project Manager jobs
+10,324 open jobs
+Software Engineer jobs
+29,852 open jobs
+Full Stack Engineer jobs
+3,136 open jobs
+Developer jobs
+33,470 open jobs
+Lead Software Engineer jobs
+5,354 open jobs
+Diversity and Inclusion Manager jobs
+1,169 open jobs
+Software Architect jobs
+11,951 open jobs
+Senior Software Engineer jobs
+7,620 open jobs
+Software Engineering Manager jobs
+4,717 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Socium
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
