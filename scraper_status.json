@@ -1,9 +1,9 @@
 {
   "pid": 41868,
   "started_at": "2026-12-03T01:12:49+02:00",
-  "heartbeat_at": "2026-12-03T01:16:14+02:00",
+  "heartbeat_at": "2026-12-03T01:17:51+02:00",
   "phase": "reviewing",
-  "detail": "Senior DevOps / SRE / Cloud Infrastructure Engineer (Web2 to Web3)",
-  "last_scrape_ok_at": "2026-12-03T01:15:13+02:00",
+  "detail": "GCP Cloud Engineer",
+  "last_scrape_ok_at": "2026-12-03T01:16:56+02:00",
   "last_error": null
 }

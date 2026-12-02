@@ -1,0 +1,244 @@
+Title: Kubernetes-Appian
+Company: PAAR Systems
+Location: Greater Sydney Area
+URL: https://au.linkedin.com/jobs/view/kubernetes-appian-at-paar-systems-4493761190
+Posted: 2026-11-26
+Deadline: Open until filled
+Reason: The role aligns with the candidate's expertise in DevOps, CI/CD pipeline management, and infrastructure automation, and it is located in an eligible country (Australia) without explicit visa restrictions.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Kubernetes-Appian
+PAAR Systems  Greater Sydney Area
+1 week ago   Be among the first 25 applicants
+  
+
+See who PAAR Systems has hired for this role
+
+Apply
+Save
+
+Direct message the job poster from PAAR Systems
+
+Rakesh Patibandla
+Rakesh Patibandla
+
+Senior Azure DevOps & Appian Platform Engineer
+
+Experience: 6+ Years | Domain: Cloud Infrastructure, DevOps Automation & Appian Platform Engineering
+
+Role Title: Senior Azure DevOps & Appian Platform Engineer
+
+Experience Level: 6+ Years (Mid-Senior / Lead Individual Contributor)
+
+Core Stack: Microsoft Azure, AKS, Appian, Terraform, Jenkins, GitHub Copilot
+
+Employment Type: Full-Time
+
+Location: Sydney
+
+Role Summary
+
+We are seeking a hands-on Senior Azure DevOps & Appian Platform Engineer with 6+ years of experience to design, automate, and manage resilient cloud infrastructure and enterprise Appian environments. The ideal candidate brings deep expertise in Microsoft Azure (AKS, networking, security, and storage), CI/CD pipeline automation, Infrastructure as Code (Terraform), and Appian administration/deployment lifecycles. You will leverage AI-assisted development tools like GitHub Copilot to accelerate engineering delivery, take strong ownership of architectural decisions, and collaborate closely with cross-functional teams.
+
+Key Responsibilities
+
+Azure Cloud & Infrastructure Engineering
+
+Kubernetes Administration: Architect, deploy, scale, and troubleshoot containerized workloads on Azure Kubernetes Service (AKS).
+Networking & Security: Configure and manage Azure Virtual Networks (VNets), subnets, routing, Application Gateways (WAF), Network Security Groups (NSGs), and private endpoints.
+Storage & Secrets Management: Manage enterprise Azure File Systems (Azure Files, Blob Storage) and enforce centralized credential, certificate, and secret governance using Azure Key Vault.
+
+Appian Platform & Release Management
+
+Architecture & Administration: Understand and maintain Appian basic application architecture, server topologies, high-availability configurations, and system health.
+Image & Patch Management: Build, harden, and maintain custom golden images, and execute regular OS, middleware, and Appian platform patching cycles with minimal downtime.
+Deployment Lifecycle: Standardize and automate Appian application deployment processes across non-production and production environments.
+
+DevOps Automation & AI-Accelerated Engineering
+
+CI/CD & Artifact Governance: Design, maintain, and optimize automated build and release pipelines using Jenkins, Bitbucket, and JFrog Artifactory.
+Infrastructure as Code (IaC): Develop modular, reusable, and version-controlled Terraform configurations to provision and manage Azure cloud resources consistently.
+AI-Driven Productivity: Utilize GitHub and GitHub Copilot to write, refactor, review, and document infrastructure code, automation scripts, and pipeline definitions efficiently.
+
+Technical Leadership & Delivery
+
+Task Planning & Execution: Break down complex infrastructure and platform initiatives into actionable milestones, estimate effort accurately, and deliver hands-on solutions.
+Architectural Ownership: Evaluate technical trade-offs, articulate clear recommendations, and confidently advocate for sound design and security decisions.
+
+Required Qualifications & Technical Skills
+
+Experience: 6+ years of hands-on experience in Cloud Infrastructure, DevOps Engineering, and Enterprise Application Platform Support.
+Microsoft Azure: Proven production experience with Azure Kubernetes Service (AKS), Azure File Systems, Virtual Networking, Azure Application Gateway, Network Security Groups (NSG), and Azure Key Vault.
+Appian Platform: Solid working knowledge of Appian basic application architecture, base image creation, platform patching procedures, and automated deployment workflows.
+DevOps & IaC Toolchain: Strong proficiency in Jenkins, Bitbucket, Artifactory, CI/CD pipeline design, and Terraform.
+AI Coding Proficiency: Demonstrated ability to code, debug, and automate workflows effectively using GitHub and GitHub Copilot.
+
+Core Behavioral & Soft Skills
+
+Hands-On Execution: Willingness and ability to roll up sleeves, write code/scripts, and troubleshoot deep technical issues directly.
+Design Conviction: Ability to take a well-reasoned stand on architectural and design decisions backed by technical evidence and best practices.
+Structured Task Planning: Strong organizational skills to prioritize competing deliverables, manage dependencies, and track tasks to completion.
+Communication & Attention to Detail: Clear verbal and written communication across technical and non-technical stakeholders, paired with meticulous attention to security, configuration accuracy, and documentation.
+
+Preferred / Nice-to-Have Qualifications
+
+Certifications: Microsoft Certified: Azure Administrator Associate (AZ-104), Azure DevOps Engineer Expert (AZ-400), or HashiCorp Certified: Terraform Associate.
+Scripting & Monitoring: Proficiency in Bash, PowerShell, or Python alongside observability tools such as Azure Monitor, Prometheus, or Grafana.
+
+
+
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+IT Services and IT Consulting
+  
+
+Referrals increase your chances of interviewing at PAAR Systems by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+Appian Developer
+Appian Developer
+Infosys
+Sydney, New South Wales, Australia
+2 days ago
+Senior Application Support Engineer
+Senior Application Support Engineer
+Appian
+Sydney, New South Wales, Australia
+4 days ago
+Appian Developer
+Appian Developer
+Wotton Kearney
+Sydney, New South Wales, Australia
+2 weeks ago
+Senior Appian Developer
+Senior Appian Developer
+Wotton Kearney
+Sydney, New South Wales, Australia
+2 weeks ago
+Appian Architect
+Appian Architect
+Luxoft
+Greater Sydney Area
+1 month ago
+Appian Architect
+Appian Architect
+Luxoft
+Sydney, New South Wales, Australia
+2 weeks ago
+Show more jobs like this 
+People also viewed
+Product Lead -DevOps
+Product Lead -DevOps
+
+Woolworths Group
+
+Sydney, New South Wales, Australia
+1 week ago
+Tech Lead &#8211; Full Stack Development (Immediate Start &#8211; Good Rates)
+Tech Lead &#8211; Full Stack Development (Immediate Start &#8211; Good Rates)
+
+Advance Delivery Consulting
+
+Hornsby, New South Wales, Australia
+3 weeks ago
+Lead Technical Consultant
+Lead Technical Consultant
+
+WNS
+
+Sutherland, New South Wales, Australia
+6 days ago
+Senior Platform Engineer
+Senior Platform Engineer
+
+Nine
+
+North Sydney, New South Wales, Australia
+3 weeks ago
+Site Reliability Engineer - Infrastructure
+Site Reliability Engineer - Infrastructure
+
+TikTok
+
+Sydney, New South Wales, Australia
+1 week ago
+*AI Engineer*
+*AI Engineer*
+
+Accenture Australia
+
+Sydney, New South Wales, Australia
+2 weeks ago
+Lead Technical Consultant
+Lead Technical Consultant
+
+WNS
+
+North Sydney, New South Wales, Australia
+6 days ago
+Senior Application Support Engineer
+Senior Application Support Engineer
+
+IAG
+
+Sydney, New South Wales, Australia
+1 week ago
+Senior Site Reliability Engineer - Infrastructure
+Senior Site Reliability Engineer - Infrastructure
+
+TikTok
+
+Sydney, New South Wales, Australia
+4 weeks ago
+Senior Kubernetes Platform Engineer
+Senior Kubernetes Platform Engineer
+
+Firmus Technologies
+
+Sydney, New South Wales, Australia
+5 days ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
