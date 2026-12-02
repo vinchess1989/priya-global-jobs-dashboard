@@ -1,0 +1,348 @@
+Title: Technical Project Manager
+Company: Absa Group
+Location: Johannesburg, Gauteng, South Africa
+URL: https://za.linkedin.com/jobs/view/technical-project-manager-at-absa-group-4497637469
+Posted: 2026-12-03
+Deadline: N/A
+Reason: The role aligns perfectly with her background in release management, technical governance, and quality gatekeeping within a regulated environment, and it is located in a target country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Technical Project Manager
+Absa Group  Johannesburg, Gauteng, South Africa
+11 hours ago  53 applicants
+  
+
+See who Absa Group has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Empowering Africa’s tomorrow, together…one story at a time.
+
+With over 100 years of rich history and strongly positioned as a local bank with regional and international expertise, a career with our family offers the opportunity to be part of this exciting growth journey, to reset our future and shape our destiny as a proudly African group.
+
+Belonging at Absa
+
+Absa is committed to creating an inclusive workplace where everyone can thrive. We are an equal opportunity employer and welcome applications from suitably qualified individuals from diverse backgrounds. In support of our Diversity, Equity, Inclusion and Belonging (DEIB) commitments and Employment Equity objectives, preference may be given to candidates from underrepresented designated groups, including persons with disabilities. We encourage applicants who may require reasonable accommodation during the recruitment process to let us know so that appropriate support can be provided.
+
+Job Summary
+
+Lead the end-to-end delivery of complex CDAIO initiatives spanning enterprise data management, data quality, metadata, reference and master data, data platforms, data fabric, analytics and applied AI enablement. The role provides the technical delivery discipline needed to align business outcomes, architecture, engineering, governance, risk and operations while maintaining transparent executive reporting and accountable delivery.
+
+Job Description
+
+Key Outcomes
+
+
+Initiatives are mobilised with clear scope, outcomes, ownership, governance, funding, resources and delivery baselines.
+Technical designs and delivery plans are aligned to enterprise architecture, cyber security, data governance, privacy, resilience and change controls.
+Dependencies across business units, data owners, engineering teams, vendors and Group enablement functions are actively managed.
+Releases meet agreed quality gates, including requirements approval, design assurance, data controls, testing, operational readiness and post-implementation validation.
+Portfolio leadership receives accurate, concise and forward-looking reporting on progress, decisions, risks, financials, capacity and benefits.
+Capabilities are transferred into sustainable BAU ownership with documented processes, support arrangements, training and measurable adoption.
+
+
+Key Responsibilities
+
+Delivery leadership and planning
+
+
+Own delivery from initiation to closure, applying fit-for-purpose Agile, hybrid or predictive methods.
+Develop and maintain the integrated plan, milestones, critical path, release roadmap, resource plan and delivery cadence.
+Convert strategic objectives and technical concepts into sequenced work packages with clear acceptance criteria and accountabilities.
+Coordinate architecture, analysis, data, engineering, integration, testing, security, infrastructure, change and operational teams.
+
+
+Technical coordination and assurance
+
+
+Facilitate alignment on conceptual and solution architecture, interfaces, data flows, environments, non-functional requirements and deployment approach.
+Ensure traceability from business outcomes and requirements through design, build, test evidence, deployment and benefits.
+Challenge delivery assumptions, validate estimates and identify technical constraints before they become schedule or cost impacts.
+Coordinate technical governance gates and confirm that remediation actions are closed before release decisions.
+
+
+Governance, risk and control
+
+
+Establish project governance, decision rights, forums, reporting standards and escalation routes.
+Maintain RAID, dependency, decision, change-control and action logs with named owners and due dates.
+Ensure appropriate treatment of data quality, metadata, lineage, access, privacy, information security, model risk, records management and operational resilience.
+Prepare clear decision papers and escalate material issues early with options, impacts and a recommended course of action.
+
+
+Financial and commercial management
+
+
+Manage approved budgets, forecasts, actuals, commitments, accruals and vendor deliverables.
+Support business cases, funding submissions, capacity planning, statements of work, contract deliverables and invoice validation.
+Monitor delivery value and prevent uncontrolled scope growth through disciplined prioritisation and change control.
+
+
+Stakeholder and team leadership
+
+
+Build alignment across CDAIO, business units, technology, risk, compliance, procurement, finance and external partners.
+Lead multidisciplinary teams through influence, clear priorities, effective ceremonies and visible accountability.
+Create an inclusive delivery environment that encourages constructive challenge, rapid issue resolution and continuous improvement.
+Coach project coordinators and workstream leads on planning, reporting, risk management and delivery standards.
+
+
+Transition, adoption and benefits
+
+
+Plan business readiness, communications, training, adoption measures, support and service-transition activities.
+Confirm BAU ownership, operating procedures, service levels, controls, support models and knowledge transfer before closure.
+Track benefits and adoption indicators after implementation and initiate corrective actions where outcomes are not being realised.
+
+
+Typical CDAIO Delivery Scope
+
+
+Enterprise Data Management capabilities, including Critical Data Elements, data governance, metadata, lineage, data quality, reference data and master data.
+Data platform and data fabric evolution, ingestion and integration pipelines, legacy migration, cloud or on-premises infrastructure, and analytics enablement.
+Applied AI initiatives moving from proof of concept to production, including controls, guardrails, lifecycle governance, monitoring and value tracking.
+Cross-divisional implementations requiring federated business participation, central standards and coordinated BAU adoption.
+Regulatory, risk or records initiatives with material data and technology components.
+
+
+Experience & Qualifications
+
+Education
+
+
+Relevant bachelor’s degree or equivalent experience in information systems, computer science, engineering, data, business or project management.
+Postgraduate qualification in technology, data, management or business (advantageous).
+
+
+Project delivery
+
+
+7+ years in project or programme delivery, including at least 3 years leading complex technology, data or platform initiatives.
+Experience in a large bank, regulated financial-services organisation or complex multinational environment (advantageous).
+
+
+Methods
+
+
+Demonstrated use of Agile, hybrid and structured project governance methods.
+PMP, PRINCE2 Practitioner, PMI-ACP, SAFe, Scrum Master or equivalent certification (advantageous).
+
+
+Technical domain
+
+
+Working knowledge of data platforms, integration, SDLC, environments, release management, testing and non-functional requirements.
+Delivery exposure to Ataccama, Azure, Azure DevOps, Power BI, data fabric, MDM, metadata/catalogue tooling or AI/ML platforms (advantageous).
+
+
+Governance
+
+
+Experience managing financials, vendors, RAID, dependencies, governance forums, change control and executive reporting.
+Exposure to data privacy, cyber security, model risk, records management and operational resilience controls (advantageous).
+
+
+Knowledge & Technical Capability
+
+
+Project and programme management: scope, schedule, cost, quality, resources, procurement, communications, risk and benefits.
+Data management: governance, ownership and stewardship, CDEs, data quality rules and controls, metadata, lineage, reference data and master data.
+Technology delivery: architecture governance, APIs and integration, data pipelines, cloud concepts, environments, CI/CD, testing and production readiness.
+Applied AI delivery: use-case prioritisation, data readiness, responsible AI controls, model lifecycle, monitoring and operational adoption.
+Delivery tooling: Azure DevOps or Jira, Microsoft Project or equivalent planning tools, Power BI, Microsoft 365 and collaboration platforms.
+Executive communication: concise dashboards, decision papers, SteerCo packs, financial views and evidence-based recommendations.
+
+
+Education
+
+Bachelor`s Degrees and Advanced Diplomas: Business, Commerce and Management Studies (Required)
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Banking and Financial Services
+  
+
+Referrals increase your chances of interviewing at Absa Group by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Jobs
+Senior Technical Project Manager jobs
+Technical Project Manager
+Similar jobs
+Technical Project Manager
+Technical Project Manager
+Mindworx Consulting and Academy
+Gauteng, South Africa
+10 hours ago
+Technical Project Manager
+Technical Project Manager
+Verifone
+Johannesburg, Gauteng, South Africa
+1 day ago
+Project Manager (Hybrid)
+Project Manager (Hybrid)
+Sybrin
+Johannesburg, Gauteng, South Africa
+3 weeks ago
+Project Manager
+Project Manager
+Teraco – A Digital Realty Company
+Gauteng, South Africa
+5 months ago
+ITS Project Manager
+ITS Project Manager
+KPMG South Africa
+Johannesburg, Gauteng, South Africa
+1 week ago
+Project Manager
+Project Manager
+Vaimo
+Pretoria, Gauteng, South Africa
+6 months ago
+Show more jobs like this 
+People also viewed
+Project Manager
+Project Manager
+
+Smart4 Cloud
+
+Sandton, Gauteng, South Africa
+3 weeks ago
+Manager Projects Services Support
+Manager Projects Services Support
+
+Eskom Holdings SOC Ltd
+
+Johannesburg, Gauteng, South Africa
+10 hours ago
+Manager Project
+Manager Project
+
+Absa Group
+
+Johannesburg, Gauteng, South Africa
+1 week ago
+Business Analyst/ Project Manager
+Business Analyst/ Project Manager
+
+Pepkor Lifestyle
+
+Sandton, Gauteng, South Africa
+2 days ago
+Manager Project
+Manager Project
+
+Absa Group
+
+Johannesburg Metropolitan Area
+1 week ago
+Manager Infrastructure Projects
+Manager Infrastructure Projects
+
+Eskom Holdings SOC Ltd
+
+Johannesburg, Gauteng, South Africa
+1 day ago
+Engineering Manager
+Engineering Manager
+
+dsm-firmenich
+
+Midrand, Gauteng, South Africa
+2 weeks ago
+Senior Project Manager
+Senior Project Manager
+
+Synthesis Software Technologies
+
+City of Johannesburg, Gauteng, South Africa
+2 days ago
+Senior Project Manager
+Senior Project Manager
+
+Worley
+
+Johannesburg, Gauteng, South Africa
+1 week ago
+Senior Programme Manager
+Senior Programme Manager
+
+ADG
+
+Johannesburg, Gauteng, South Africa
+1 month ago
+Similar Searches
+Senior Technical Project Manager jobs
+129 open jobs
+Failure Analysis Engineer jobs
+154 open jobs
+Technical Program Manager jobs
+44 open jobs
+Escalation Engineer jobs
+132 open jobs
+Security Risk Manager jobs
+24 open jobs
+Information Technology Project Manager jobs
+119 open jobs
+Software Project Manager jobs
+263 open jobs
+Technical Product Manager jobs
+144 open jobs
+Application Development Manager jobs
+291 open jobs
+Special Counsel jobs
+31 open jobs
+Project Manager jobs
+1,811 open jobs
+Infrastructure Project Manager jobs
+163 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Absa Group
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
