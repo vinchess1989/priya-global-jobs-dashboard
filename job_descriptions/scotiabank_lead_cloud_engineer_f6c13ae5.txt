@@ -1,0 +1,300 @@
+Title: Lead Cloud Engineer
+Company: Scotiabank
+Location: Toronto, Ontario, Canada
+URL: https://ca.linkedin.com/jobs/view/lead-cloud-engineer-at-scotiabank-4495043197
+Posted: 2026-11-27
+Deadline: N/A
+Reason: The role is a strong match for her background in DevOps, CI/CD pipeline migration, and configuration management within a regulated financial environment, and it is located in Canada.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Lead Cloud Engineer
+Scotiabank  Toronto, Ontario, Canada
+6 days ago   Be among the first 25 applicants
+  
+
+See who Scotiabank has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Requisition ID: 280514
+
+Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture.
+
+The Role
+
+We are seeking a Cloud Engineering Lead to build and lead the migration squads responsible for moving the Bank’s Bitbucket repositories and associated delivery integrations to GitHub Enterprise Cloud. This is a hands-on leadership role combining team formation, technical discovery, migration planning, automation, execution and operational readiness. You will build and lead small pods of engineers, translate repository and pipeline dependencies into practical migration waves, and work closely with Microsoft/GitHub and our preferred delivery partners, alongside CIO application teams, platform engineering and security, to achieve secure, repeatable migrations with controlled disruption to developers and release activity.
+
+Is this role right for you? In this role you will:
+
+Squad leadership and team building
+
+
+Define the squad model for the workstream, including pod size, roles and skill mix (for example, migration engineers, pipeline/DevOps engineers, a scrum master and Microsoft/GitHub or preferred-partner engineering support), and how pods engage shared security, platform and identity specialists.
+Recruit, onboard and develop engineers; set objectives, provide coaching and feedback, and contribute to performance and development conversations for direct and matrixed team members.
+Allocate migration waves and work across pods based on complexity, skills and capacity, balancing throughput with quality and control requirements.
+Establish squad ways of working, including agile ceremonies, definitions of ready and done, standard runbooks and peer review of migration artefacts.
+Integrate delivery-partner resources into pods with clear roles, deliverables and knowledge-transfer expectations so that internal capability grows over the program.
+Manage team capacity, forecast resource needs and raise staffing or skills gaps early.
+
+
+Migration discovery, readiness and planning
+
+
+Validate repository inventories, ownership, survey responses and technical dependencies with CIO application teams; resolve incomplete or conflicting information before wave commitments.
+Assess build and deployment processes, pipeline tooling, service identities, secrets, security scanning and integration points with artefact repositories and deployment tools.
+Develop migration plans and readiness checklists; group repositories into waves based on complexity, dependencies, business criticality, release constraints and squad capacity.
+Identify prerequisites and remediation owners, maintain technical risks and dependencies, and coordinate sequencing with the CDP to Atlas migration where application teams pursue both.
+Work with project management and platform owners to establish realistic milestones, entry and exit criteria, and a regular technical delivery cadence.
+
+
+Bitbucket to GitHub migration
+
+
+Assess repositories and repository-adjacent dependencies, including CI/CD pipelines, webhooks, APIs, service identities, credentials, artefact integrations and deployment automation.
+Execute and validate repository migrations using approved program patterns, preserving Git history and required operational and audit traceability; document tooling limitations and remediation needs.
+Map repository permissions and automation access to the GitHub Enterprise Cloud operating model, applying least privilege and segregation of duties rather than assuming one-for-one replication of Bitbucket access.
+Adapt pipelines and integrations to supported target-state patterns, including GitHub Actions where applicable; validate build, test, security scanning, artefact publishing and deployment flows end to end.
+Lead pilot and subsequent migration waves through the squads, develop reusable scripts and validation checks, and troubleshoot repository, identity and integration issues.
+Prepare cutover, rollback and developer onboarding guidance; coordinate source-repository archival or retirement with accountable owners after acceptance and retention requirements are met.
+
+
+Technical leadership and delivery collaboration
+
+
+Build reusable migration tooling, templates, playbooks and automated checks; incorporate pilot lessons into subsequent waves to reduce manual effort and rework.
+Lead technical working sessions across application, platform, security, infrastructure and partner teams; troubleshoot cross-platform issues and drive blockers to resolution.
+Work with Microsoft/GitHub and preferred delivery partners as an extension of the squads; align on migration approach, tooling and best practices, escalate product issues through vendor support channels, and provide technical input into partner assessments, statements of work, effort estimates and deliverable acceptance.
+Provide clear progress, readiness and risk reporting, separating completed and validated migrations from work awaiting testing, approval or production cutover.
+Embed security, change-management, audit and operational controls into execution and maintain evidence of testing, approvals, exceptions and handover.
+Coach application teams on GitHub patterns and practices, conduct technical reviews and transfer knowledge to support sustainable internal capability.
+
+
+Skills
+
+Do you have the skills that will enable you to succeed in this role? We'd love to work with you if you have:
+
+
+Demonstrated experience leading engineering pods, squads or small technical teams, including hiring, coaching, work allocation and delivery accountability, in a complex enterprise environment.
+Hands-on background in DevOps, platform engineering or software engineering, including delivery of production migrations.
+Strong practical knowledge of Git and enterprise source-control workflows, with hands-on experience in GitHub Enterprise and Bitbucket.
+CI/CD pipeline engineering experience, including integration with artefact repositories, security scanning and deployment tooling.
+Scripting or software development using Python, Bash, PowerShell or a comparable language, including use of source-control platform APIs to automate migrations.
+Understanding of identity and access management, single sign-on, service accounts, secrets management and least-privilege access models.
+Experience with change controls, cutover planning, rollback validation and developer communications.
+Ability to coordinate across organizational boundaries, explain trade-offs and communicate risks to technical and non-technical stakeholders.
+Post-secondary education in computer science, engineering or a related discipline, or equivalent practical experience.
+Experience with GitHub Actions, GitHub Enterprise Importer, GitHub Advanced Security and GitHub enterprise/organization governance.
+Experience working with Microsoft/GitHub and preferred delivery partners, including leading blended teams of internal staff and partner resources.
+Familiarity with HashiCorp Vault, Terraform and infrastructure-as-code for pipeline and runner provisioning.
+Experience in financial services or another regulated environment, including security reviews, audit evidence and operational acceptance.
+Relevant GitHub or agile/scrum certifications.
+
+
+What's in it for you?
+
+
+Diversity, Equity, Inclusion & Allyship - We strive to create an inclusive culture where every employee is empowered to reach their fullest potential, respected for who they are, and are embraced through bias-free practices and inclusive values across Scotiabank. We embrace diversity and provide opportunities for all employee to learn, grow & participate through our various Employee Resource Groups (ERGs) that span across diverse gender identities, ethnicity, race, age, ability & veterans.
+Accessibility and Workplace Accommodations - We value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. Scotiabank continues to locate, remove and prevent barriers so that we can build a diverse and inclusive environment while meeting accessibility requirements.
+Upskilling through online courses, cross-functional development opportunities, and tuition assistance.
+Competitive Rewards program including bonus, flexible vacation, personal, sick days and benefits will start on day one.
+Dynamic Ecosystem - Free tea & coffee, universal washrooms, and lots of space for team collaboration.
+Community Engagement - No matter where you choose to work from; we offer opportunities for community engagement & belonging with our various programs.
+
+
+Location(s): Canada : Ontario : Toronto
+
+Scotiabank is a leading bank in the Americas. Guided by our purpose: "for every future", we help our customers, their families and their communities achieve success through a broad range of advice, products and services, including personal and commercial banking, wealth management and private banking, corporate and investment banking, and capital markets.
+
+At Scotiabank, we value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. If you require accommodation (including, but not limited to, an accessible interview site, alternate format documents, ASL Interpreter, or Assistive Technology) during the recruitment and selection process, please let our Recruitment team know. If you require technical assistance, please click here. Candidates must apply directly online to be considered for this role. We thank all applicants for their interest in a career at Scotiabank; however, only those candidates who are selected for an interview will be contacted.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Banking
+  
+
+Referrals increase your chances of interviewing at Scotiabank by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Jobs
+Database Operator jobs
+Lead Cloud Engineer
+Similar jobs
+Lead Cloud Engineering
+Lead Cloud Engineering
+McKesson
+Mississauga, Ontario, Canada
+11 hours ago
+Staff Cloud Engineer , Cloud Platform
+Staff Cloud Engineer , Cloud Platform
+Kinaxis
+Toronto, Ontario, Canada
+2 weeks ago
+Cloud Operations Engineer
+Cloud Operations Engineer
+Porter Airlines Inc.
+Toronto, Ontario, Canada
+7 months ago
+Cloud Engineer
+Cloud Engineer
+Tangerine
+Toronto, Ontario, Canada
+2 weeks ago
+Cloud Operations, Senior Specialist
+Cloud Operations, Senior Specialist
+Interac Corp.
+Toronto, Ontario, Canada
+2 weeks ago
+Cloud Platform Engineering
+Cloud Platform Engineering
+CGI
+Toronto, Ontario, Canada
+4 days ago
+Show more jobs like this 
+People also viewed
+Technical Lead
+Technical Lead
+
+RAVL
+
+Toronto, Ontario, Canada
+5 months ago
+Public Cloud Operations Lead
+Public Cloud Operations Lead
+
+Rogers Communications
+
+Brampton, Ontario, Canada
+2 weeks ago
+Sr. Engineer, Cloud - CTIO (Hybrid)
+Sr. Engineer, Cloud - CTIO (Hybrid)
+
+CrowdStrike
+
+Toronto, Ontario, Canada
+1 week ago
+System & Cloud Administrator
+System & Cloud Administrator
+
+University of Toronto
+
+Greater Toronto Area, Canada
+CA$95,344 - CA$121,932
+1 day ago
+Senior Cloud Infrastructure Engineer
+Senior Cloud Infrastructure Engineer
+
+Signal 1
+
+Toronto, Ontario, Canada
+2 months ago
+Sr Technical Consultant
+Sr Technical Consultant
+
+Co-operators
+
+Toronto, Ontario, Canada
+2 weeks ago
+Principal Engineer
+Principal Engineer
+
+Scotiabank
+
+Toronto, Ontario, Canada
+5 days ago
+Platform & Site Reliability Engineer
+Platform & Site Reliability Engineer
+
+adidas
+
+Woodbridge, Ontario, Canada
+1 week ago
+Senior Software Engineer - Cloud Infrastructure
+Senior Software Engineer - Cloud Infrastructure
+
+ClickHouse
+
+Toronto, Ontario, Canada
+$150,000 - $230,000
+2 days ago
+Lead Network & Cloud Specialist
+Lead Network & Cloud Specialist
+
+McKesson
+
+Mississauga, Ontario, Canada
+2 days ago
+Similar Searches
+Database Operator jobs
+14,917 open jobs
+Small Business Advisor jobs
+6,008 open jobs
+Banking Advisor jobs
+5,610 open jobs
+Statistics Manager jobs
+249 open jobs
+Private Banking Associate jobs
+1,532 open jobs
+Mutual Fund Representative jobs
+454 open jobs
+Bank Executive jobs
+216 open jobs
+Personal Banking Officer jobs
+357 open jobs
+District Vice President jobs
+127 open jobs
+Senior Financial Advisor jobs
+2,915 open jobs
+Associate Investment Advisor jobs
+1,833 open jobs
+Senior Database Specialist jobs
+79 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Scotiabank
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

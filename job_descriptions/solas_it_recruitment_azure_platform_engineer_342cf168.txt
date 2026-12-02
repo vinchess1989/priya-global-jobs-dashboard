@@ -1,0 +1,242 @@
+Title: Azure Platform Engineer
+Company: Solas IT Recruitment
+Location: Dublin, County Dublin, Ireland
+URL: https://ie.linkedin.com/jobs/view/azure-platform-engineer-at-solas-it-recruitment-4497662772
+Posted: 2026-12-03
+Deadline: N/A
+Reason: The role aligns perfectly with the candidate's expertise in CI/CD, release management, and infrastructure automation, and it is located in Ireland, which is a target country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Azure Platform Engineer
+Solas IT Recruitment  Dublin, County Dublin, Ireland
+7 hours ago   Be among the first 25 applicants
+  
+
+See who Solas IT Recruitment has hired for this role
+
+Apply
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+
+Direct message the job poster from Solas IT Recruitment
+
+Helen Gillbanks
+Helen Gillbanks
+
+Azure Platform Engineer
+
+Dublin 2 | Hybrid
+
+
+
+
+We’re recruiting an Azure Platform Engineer to take ownership of the Microsoft Azure environments that application development and data teams use to build, test and release their work.
+
+
+
+
+You’ll join the IT Operations and Infrastructure team and work closely with developers, data engineers and cyber security colleagues. A key part of the role is defining infrastructure as code and automating deployments so teams can get the environments they need quickly, test against production-like configurations and release reliably.
+
+
+
+
+What you’ll do
+
+Build, maintain and support Azure development, test, pre-production and production environments.
+Use Bicep and/or Terraform to make infrastructure deployments repeatable, keep environments consistent and resolve configuration drift.
+Build and improve CI/CD pipelines using Azure DevOps and GitHub Actions for application and infrastructure deployments.
+Manage production releases, including change approvals, documentation and rollback plans. Troubleshoot critical production incidents when required.
+Maintain platform security and governance controls, including Microsoft Entra ID, managed identities, role-based access control, Azure Policy and Key Vault.
+Configure monitoring, alerts and dashboards using Azure Monitor, Log Analytics and Application Insights.
+Support backup and disaster recovery, including regular testing of recovery procedures.
+Monitor Azure usage and identify opportunities to optimise cloud spend and resource utilisation.
+Maintain technical documentation, environment standards and operational runbooks.
+
+
+
+
+What you’ll bring
+
+4+ years of experience with Microsoft Azure infrastructure, ideally in platform engineering, DevOps or cloud engineering.
+Strong infrastructure-as-code experience with Bicep, ARM templates or Terraform.
+Experience building CI/CD pipelines in Azure DevOps or GitHub Actions.
+Good knowledge of Azure networking, including virtual networks, private endpoints, network security groups, DNS and VPN or ExpressRoute.
+Hands-on experience with Microsoft Entra ID, role-based access control, managed identities and Azure Key Vault.
+Scripting skills using PowerShell, Azure CLI or Python.
+A structured approach to troubleshooting, the ability to manage competing priorities and confidence communicating technical decisions and risks to technical and business stakeholders.
+
+
+
+
+Desirable experience
+
+Microsoft Azure certifications such as AZ-104, AZ-400 or AZ-305.
+Experience with Docker, Azure Kubernetes Service (AKS) or Azure Container Apps.
+Experience with Azure Landing Zones or managing Azure Policy at scale.
+Familiarity with test data masking or synthetic data tools.
+Experience working in a regulated sector such as financial services or insurance
+
+
+
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Staffing and Recruiting
+  
+
+Referrals increase your chances of interviewing at Solas IT Recruitment by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+Platform Engineer
+Platform Engineer
+Pepper Advantage
+Dublin, County Dublin, Ireland
+5 days ago
+Platform Engineer (Azure SaaS)
+Platform Engineer (Azure SaaS)
+DOCOsoft
+Dublin, County Dublin, Ireland
+1 week ago
+Senior Cloud Engineer
+Senior Cloud Engineer
+Optum
+Dublin, County Dublin, Ireland
+1 month ago
+Senior Cloud Engineer,
+Senior Cloud Engineer,
+Optum
+Dublin, County Dublin, Ireland
+1 day ago
+Azure Cloud Engineer
+Azure Cloud Engineer
+BearingPoint
+Dublin, County Dublin, Ireland
+2 weeks ago
+Senior Platform Engineer
+Senior Platform Engineer
+Pepper Advantage
+Dublin, County Dublin, Ireland
+5 days ago
+Show more jobs like this 
+People also viewed
+Site Reliability Engineer - Security
+Site Reliability Engineer - Security
+
+Docusign
+
+Dublin, County Dublin, Ireland
+2 weeks ago
+Systems Development Engineer , Enterprise Collaboration Platforms
+Systems Development Engineer , Enterprise Collaboration Platforms
+
+Amazon
+
+Dublin, County Dublin, Ireland
+2 weeks ago
+Cloud Solutions Architect
+Cloud Solutions Architect
+
+Information Services Corporation ISC
+
+Dublin, County Dublin, Ireland
+7 months ago
+Customer Engineer, Platform, Google Cloud, Ireland
+Customer Engineer, Platform, Google Cloud, Ireland
+
+Google
+
+Dublin, County Dublin, Ireland
+1 week ago
+Senior Azure Cloud Engineer Contract Dublin 6-18 Months
+Senior Azure Cloud Engineer Contract Dublin 6-18 Months
+
+Adecco
+
+Dublin, County Dublin, Ireland
+€550 - €650
+1 day ago
+Senior Infrastructure Engineer
+Senior Infrastructure Engineer
+
+The Recruitment Company
+
+Dublin, County Dublin, Ireland
+1 week ago
+Lead Cloud Engineer
+Lead Cloud Engineer
+
+Realtime Recruitment
+
+Dublin, County Dublin, Ireland
+3 weeks ago
+Senior Support Engineer - Dublin
+Senior Support Engineer - Dublin
+
+OpenAI
+
+Dublin, County Dublin, Ireland
+1 day ago
+Platform Engineer
+Platform Engineer
+
+Trust In SODA
+
+Dublin, County Dublin, Ireland
+€100,000 - €140,000
+4 weeks ago
+Platform Engineer
+Platform Engineer
+
+Cisco
+
+Dublin, County Dublin, Ireland
+1 week ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Solas IT Recruitment
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

@@ -1,0 +1,280 @@
+Title: Senior DevOps Engineer - Hybrid - Ref: 02122615-SDE
+Company: Information Providers Ltd     /IP
+Location: Longford, County Longford, Ireland
+URL: https://ie.linkedin.com/jobs/view/senior-devops-engineer-hybrid-ref-02122615-sde-at-information-providers-ltd-ip-4497673440
+Posted: 2026-12-03
+Deadline: N/A
+Reason: The role is a strong match for her DevOps and CI/CD expertise, is located in Ireland, and does not trigger any hard rejections.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Senior DevOps Engineer - Hybrid - Ref: 02122615-SDE
+Information Providers Ltd /IP  Longford, County Longford, Ireland
+7 hours ago   Be among the first 25 applicants
+  
+
+See who Information Providers Ltd /IP has hired for this role
+
+Apply
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+
+Direct message the job poster from Information Providers Ltd /IP
+
+Kevin Hourican
+Kevin Hourican
+
+About IP
+
+IP (Information Providers Ltd), is an Information Technology Managed Services Outsourcing and IT Contract Staff Resource Augmentation consultancy. The company was established in 1998 and has corporate clients based primarily in the Greater Dublin and Midlands areas. Our IT Managed Services Outsourcing business is designed to allow us to design, control, operate, and fully handle and manage specific IT functions or clients' entire Information Systems (IS). This includes Software Development, DevOps, IT Operations, IT Maintenance, and Support. This provides our clients the opportunity to focus on their own core business competencies, reduce their IT costs, and improve IT efficiencies.
+
+
+
+
+Separately, IP's IT Staff Augmentation business provides long-term contract staff on fixed-term contracts for large multinational companies. Clients find it challenging to recruit specialised IT staff. Costs of recruiting, retaining, and benefits for staff is very significant. Training alone cost an average of €2000 per year, per employee. Integrating new employees to the point of being productive takes over six months. We provide talented staff on demand. We encompass a huge range of the latest leading-edge IT skills; Cybersecurity, Compliance, Cloud Computing, Data Analytics & Science, Networking, AI, Machine Learning, project management, Software Engineers, DevOps, Systems Engineers, etc.
+
+
+
+
+This Role
+
+We currently have an excellent opportunity for Senior DevOps Engineers. It is a really interesting role in a leading-edge high-tech fast-paced environment, with training and development of staff a key benefit.
+
+
+
+
+We invest in your life and career. If you are interested in advancing your career, IP offers a complete and competitive package of benefits that demonstrates how much we care for employees and their families through every stage of life.
+
+
+
+
+Tomorrow’s strongest companies are those that have both the skill sets and agility to navigate the constant state of rapid change in business and technology. We believe the best way to ensure these qualities is by hiring very competent skill sets with a desire to advance careers and technical solutions.
+
+
+
+
+Job Duties:
+
+Design and implement robust, scalable, and secure cloud infrastructure solutions primarily on AWS, leveraging advanced services.
+Develop and maintain automated CI/CD pipelines to ensure efficient and reliable software delivery across environments.
+Manage and optimize container orchestration platforms using Kubernetes, ensuring high availability and performance of applications.
+Utilize Terraform for infrastructure as code (IaC) to provision, manage, and update cloud resources consistently.
+Implement and manage Docker containers for application packaging and deployment, ensuring immutability and portability.
+Develop and maintain scripting solutions using Bash and PowerShell to automate operational tasks and system configurations.
+Ensure the security, reliability, and performance of cloud environments through proactive monitoring and incident response.
+Collaborate with development teams to integrate DevOps practices early in the software development lifecycle.
+Contribute to the architectural design and evolution of cloud infrastructure and deployment strategies.
+Mentor junior engineers on best practices for cloud operations, automation, and infrastructure management.
+Evaluate and recommend new tools and technologies to enhance the DevOps ecosystem and improve operational efficiency.
+Troubleshoot complex infrastructure and application issues, providing timely resolution and root cause analysis.
+Establish and enforce best practices for version control using Git, including branching strategies and code reviews.
+
+
+
+
+Fundamental Requirements:
+
+Possessing 5-8 years of progressive experience in DevOps engineering, demonstrating a strong track record of designing, implementing, and managing scalable cloud infrastructure and automated deployment pipelines.
+This position offers a fully remote work model, providing the flexibility to collaborate effectively with global teams from any location within the specified regions.
+Demonstrated advanced expertise in Amazon Web Services (AWS), including comprehensive knowledge of core services and best practices for cloud architecture and operations.
+Proven advanced proficiency in Kubernetes for container orchestration, including deployment, management, and scaling of containerized applications.
+Solid intermediate experience with Terraform for infrastructure as code, capable of provisioning, managing, and versioning cloud resources effectively.
+Advanced hands-on experience with Docker for containerization, encompassing image creation, container lifecycle management, and deployment strategies.
+Extensive advanced experience with various CI/CD tools, designing and implementing robust automated pipelines for continuous integration and continuous delivery.
+Advanced proficiency in Git for version control, including complex branching strategies, repository management, and collaborative development workflows.
+Intermediate capability in PowerShell scripting, enabling automation of tasks and management of Windows-based systems within a DevOps environment.
+Intermediate proficiency in Bash scripting, utilized for automating operational tasks, system administration, and pipeline execution in Linux environments.
+
+
+
+
+Preferred Requirements:
+
+Familiarity with Ansible at an intermediate level, applying automation for configuration management and application deployment across diverse environments.
+Experience with Jenkins at an intermediate level, contributing to the setup and maintenance of CI/CD pipelines and job configurations.
+Exposure to Google Cloud Platform (GCP) at an intermediate level, understanding its core services and potential for multi-cloud strategies.
+Advanced understanding and practical experience with Microsoft Azure services, contributing to hybrid cloud solutions and deployments.
+
+
+
+
+Other Employment Benefits:
+
+We reward performance and hard work with best-in-class compensation:
+
+Health plan options
+Training & Development
+Flexible working
+Generous time off
+English language training
+Employee wellbeing
+Free Gym
+Free parking
+Pension
+Bike-to-Work scheme
+and much more …
+
+
+
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Computer and Network Security and Information Services
+  
+
+Referrals increase your chances of interviewing at Information Providers Ltd /IP by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+DevOps Engineer
+DevOps Engineer
+Zinkworks
+Athlone, Ireland
+1 week ago
+Senior Cloud Engineer
+Senior Cloud Engineer
+Ericsson
+Athlone, Ireland
+1 day ago
+Senior Software Developer
+Senior Software Developer
+Zinkworks
+Athlone, Ireland
+5 days ago
+Senior Infrastructure Engineer (Servers & Virtualisation)
+Senior Infrastructure Engineer (Servers & Virtualisation)
+Berkley Group
+Sligo, County Sligo, Ireland
+2 days ago
+Development Engineer
+Development Engineer
+Wtech Fire Group
+Mullingar, County Westmeath, Ireland
+1 week ago
+OT Infrastructure Engineer
+OT Infrastructure Engineer
+CG Controls Ltd.
+Athlone, Ireland
+6 days ago
+Show more jobs like this 
+People also viewed
+AI Engineer
+AI Engineer
+
+Ardonagh Analytics Lab
+
+Mullingar, County Westmeath, Ireland
+1 week ago
+Senior AI Architect
+Senior AI Architect
+
+Ericsson
+
+Athlone, Ireland
+2 weeks ago
+Senior Engineer, Built Environment
+Senior Engineer, Built Environment
+
+Waterways Ireland
+
+Tullamore, County Offaly, Ireland
+3 weeks ago
+Automation Engineer
+Automation Engineer
+
+Life Science Recruitment
+
+Athlone, Ireland
+2 weeks ago
+Join the Petstock Group World...VIC West & Tasmania Expressions of Interest
+Join the Petstock Group World...VIC West & Tasmania Expressions of Interest
+
+Petstock Group
+
+County Offaly, Ireland
+1 year ago
+Lead Associate
+Lead Associate
+
+Morgan McKinley
+
+County Meath, Ireland
+€45,000 - €55,000
+3 weeks ago
+Process Engineer
+Process Engineer
+
+Avery Dennison
+
+Longford, County Longford, Ireland
+€36,981 - €59,169
+3 weeks ago
+Senior IT/OT Automation Engineer
+Senior IT/OT Automation Engineer
+
+eir business talent
+
+Athlone, Ireland
+3 weeks ago
+Head of Operations
+Head of Operations
+
+Sapien Engineering
+
+County Sligo, Ireland
+€90,000 - €110,000
+3 weeks ago
+Senior Site Engineer
+Senior Site Engineer
+
+Coffey
+
+County Westmeath, Ireland
+15 hours ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Information Providers Ltd /IP
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

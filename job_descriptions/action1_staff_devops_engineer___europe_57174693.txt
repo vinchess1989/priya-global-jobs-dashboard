@@ -1,0 +1,256 @@
+Title: Staff DevOps Engineer - Europe
+Company: Action1
+Location: Ireland
+URL: https://ie.linkedin.com/jobs/view/staff-devops-engineer-europe-at-action1-4489570943
+Posted: 2026-11-19
+Deadline: Open until filled
+Reason: The role is a strong match for her DevOps and CI/CD expertise, is located in Ireland (a target country), and does not contain any hard rejections.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Staff DevOps Engineer - Europe
+Action1  Ireland
+2 weeks ago   Be among the first 25 applicants
+  
+
+See who Action1 has hired for this role
+
+Apply
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Staff DevOps Engineer
+
+Who We Are
+
+Action1 is a cloud-native autonomous endpoint management platform that helps organizations automate operating system and third-party patching, assess vulnerabilities, and secure endpoints at scale. Trusted by thousands of organizations managing millions of endpoints globally, we are building the infrastructure that supports our continued growth.
+
+The Role
+
+Working hours
+
+
+Working hours close to the CET time zone are preferred to support regular collaboration with your manager and coordination of the team's workload
+Flexibility to adjust working hours for team coordination, planned production changes, and critical incidents. This includes working US time-zone hours for a couple of days when needed to attend team meetings, participate in cross-training, or support handovers
+
+
+Job Scope
+
+
+We are looking for a Senior / Staff DevOps Engineer to build and operate Action1's AWS infrastructure, improve deployment automation, and strengthen production reliability and security
+This is a hands-on individual contributor role. You will identify problems, make technical decisions, and carry improvements through implementation and validation, with support and input from your manager and peers
+You will join a small, collaborative DevOps team where your ideas help shape how we work. There is room to try new approaches, learn from experienced colleagues, and see your work make a difference in production. You will work closely with R&D and QA on releases and production needs
+
+
+What you'll do
+
+
+Build and evolve our AWS infrastructure. Design and operate secure, resilient infrastructure across multiple accounts and regions. Evaluate architecture decisions against production requirements, operational complexity, performance, and cost
+Build infrastructure as code. Develop reusable components, reduce configuration drift, and make environments reproducible. Maintain infrastructure and automation in Git with peer review, testing, documentation, and clear ownership
+Improve deployment pipelines. Build and maintain CI/CD pipelines, automated checks, deployment controls, and rollback mechanisms to make releases safer and more predictable
+Develop reliable automation. Use programming, scripting, and APIs to simplify operations, eliminate repetitive work, and build tooling the team can maintain and support
+Apply AI in daily DevOps work. Use approved tools such as Codex or Claude for infrastructure code, scripting, testing, troubleshooting, operational analysis, and documentation. Build reusable workflows, independently review and test outputs, protect sensitive information, and follow established review and change controls
+Strengthen observability. Improve metrics, logs, traces, dashboards, and actionable alerts. Investigate performance and capacity constraints, connect telemetry to application behavior, and reduce unnecessary alert noise
+Own production reliability. Participate in the on-call rotation and lead incident response when needed. Coordinate recovery, communicate clearly, investigate underlying causes, and verify that corrective changes address the problem
+Validate resilience and recovery. Develop and test backup, recovery, failover, and maintenance procedures. Use controlled failure exercises where appropriate to identify weaknesses before they affect customers
+Continuously assess AWS platform security. Review access, network exposure, logging, vulnerabilities, and misconfigurations across accounts and environments. Investigate security findings and suspicious activity, prioritize work by risk, and drive remediation through implementation and verification, coordinating with Security and the owners of affected systems
+Improve AWS security controls. Evaluate and introduce practical improvements to threat detection, automated security checks, and response workflows. Strengthen least-privilege access, network controls, secrets management, encryption, hardening, and auditability. Integrate technical controls into infrastructure and delivery pipelines to meet security and compliance requirements
+Improve cloud efficiency. Understand cost drivers, identify waste, and evaluate capacity and architecture improvements using measured workload behavior. Verify savings alongside performance and reliability
+Share operational knowledge. Review infrastructure designs and automation code, document decisions, and maintain useful runbooks and technical documentation
+
+
+What we're looking for
+
+
+Substantial hands-on experience in DevOps, SRE, or cloud infrastructure engineering for production SaaS environments
+A record of independently identifying and solving problems, prioritizing work, and coordinating dependencies while keeping others informed
+Deep AWS knowledge and experience designing, operating, and troubleshooting distributed systems across multiple environments
+Strong AWS security operations experience, including assessments, incident investigations, and vulnerability and misconfiguration remediation
+Hands-on observability experience using metrics, logs, and traces to investigate production issues and build actionable dashboards and alerts
+Strong programming or scripting skills in Python, Node.js, or a comparable language for maintainable automation and API integrations
+Strong hands-on experience with both Terraform and AWS CloudFormation, supported by Git, code review, testing, and CI/CD practices
+Sound understanding of operating systems, networking, DNS, TLS, identity, storage, and database behavior, with the ability to troubleshoot across system boundaries
+Experience with production incident response, root-cause analysis, and recovery planning
+Practical experience using AI tools in DevOps, including examples of their benefits, limitations, and how you validated and corrected their output
+Analytical thinking and sound judgment: test assumptions, distinguish symptoms from causes, weigh trade-offs, verify results, and recognize when broader review is needed
+Flexibility to collaborate across time zones and adjust working hours for team coordination, planned production changes, and critical incidents
+
+
+Nice to have
+
+
+Hands-on Datadog experience for production troubleshooting and reliability improvement
+Experience with Terramate for managing Terraform infrastructure across environments
+Experience building operational tools or self-service workflows for provisioning, deployments, and environment management
+Practical SRE experience, including service-level objectives, capacity planning, and reliability reviews
+Experience supporting SOC 2, ISO 27001, or comparable requirements through technical controls and operational evidence
+Experience developing AI agents with appropriate access boundaries, evaluation, and human oversight
+Experience mentoring DevOps engineers and leading infrastructure or operational improvements
+
+
+What we offer
+
+
+Fully remote work, with flexibility around team collaboration and production responsibilities
+Ownership of infrastructure supporting a growing global platform
+Challenging DevOps work and opportunities to deepen your technical expertise
+Direct collaboration with experienced, supportive peers
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+IT Services and IT Consulting
+  
+
+Referrals increase your chances of interviewing at Action1 by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+Staff Forward Deployed Engineer, EMEA
+Staff Forward Deployed Engineer, EMEA
+GitLab
+Ireland
+2 weeks ago
+Staff Engineer
+Staff Engineer
+Solance
+Dublin, County Dublin, Ireland
+1 month ago
+Site Reliability Engineer
+Site Reliability Engineer
+Apple
+Cork, County Cork, Ireland
+1 month ago
+Staff Platform Engineer - EU
+Staff Platform Engineer - EU
+Ashby
+Greater Dublin
+€154,000 - €250,000
+1 week ago
+Site Reliability Engineer
+Site Reliability Engineer
+Apple
+Dublin, County Dublin, Ireland
+4 months ago
+Staff Site Relability Engineer
+Staff Site Relability Engineer
+Overstory
+Ireland
+6 days ago
+Show more jobs like this 
+People also viewed
+Staff Software Engineer - Databases SRE | Ireland | Remote
+Staff Software Engineer - Databases SRE | Ireland | Remote
+
+Grafana Labs
+
+Dublin, County Dublin, Ireland
+2 days ago
+Senior Infrastructure Engineer
+Senior Infrastructure Engineer
+
+SearchApi
+
+Ireland
+5 months ago
+Engineering Manager - Infrastructure
+Engineering Manager - Infrastructure
+
+Camunda
+
+County Galway, Ireland
+3 days ago
+Sr. Cloud Engineer
+Sr. Cloud Engineer
+
+McKesson
+
+Cork, County Cork, Ireland
+5 days ago
+Principal Software Engineer
+Principal Software Engineer
+
+Toast
+
+Dublin, County Dublin, Ireland
+4 days ago
+Site Reliability Engineer - Platform Reliability
+Site Reliability Engineer - Platform Reliability
+
+Elastic
+
+Ireland
+€72,800 - €115,100
+1 week ago
+Senior Platform Software Engineer
+Senior Platform Software Engineer
+
+Oracle
+
+Ireland
+2 weeks ago
+Developer Productivity Engineer (100% Remote)
+Developer Productivity Engineer (100% Remote)
+
+Tether.io
+
+Ireland
+1 month ago
+Principal Platform Engineer - ML Ops
+Principal Platform Engineer - ML Ops
+
+Medtronic
+
+Galway, County Galway, Ireland
+2 months ago
+Senior Platform Engineer
+Senior Platform Engineer
+
+FIS
+
+Ireland
+2 weeks ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Action1
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

@@ -1,0 +1,233 @@
+Title: Senior DevOps Engineer
+Company: The Citco Group Limited
+Location: Cork, County Cork, Ireland
+URL: https://ie.linkedin.com/jobs/view/senior-devops-engineer-at-the-citco-group-limited-4469932679
+Posted: 2026-11-26
+Deadline: Open until filled
+Reason: The role aligns with the candidate's extensive experience in DevOps, CI/CD, and infrastructure automation, and it is located in an eligible country (Ireland) with no explicit exclusion of visa sponsorship.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Senior DevOps Engineer
+The Citco Group Limited  Cork, County Cork, Ireland
+1 week ago  90 applicants
+  
+
+See who The Citco Group Limited has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Job Description
+
+Senior DevOps Engineer
+
+About Citco
+
+Since the 1940s Citco has provided specialist financial services to alternative investment funds, investors, multinationals and private clients worldwide. With close to 12,000 employees in 45 countries we pioneer innovative solutions that meet our clients’ evolving needs, and deliver exceptional service. Our continuous investment in learning means our people are among the best in the industry. And our corporate social responsibility programs provide meaningful and fulfilling work in the community. A career at Citco isn’t just a job – it’s an opportunity to excel in an environment that genuinely supports your personal and professional development.
+
+About The Role
+
+In this role, the Senior DevOps Engineer will support and administer Kubernetes environments to meet the containerization strategies of the IT Operations team. This role will also focus on automation of deployment and configuration of the clusters (Infrastructure as Code). The role will work closely with Development Teams, Technology Managers, and IT Operations teams to develop and deliver solutions.
+
+Responsibilities
+
+Job Duties in Brief:
+
+
+Manage Kubernetes Platform
+Continuous improvement of all environments
+Work tightly with our customers, understand and capture their requirements
+Automate the provisioning of environments through Terraform
+Troubleshoot problems and drive resolution of issues with minimal impact to our customers
+Ensure the platform complies with internal security requirements/policies
+Participate in shift-based schedules and 24/7 on-call rotation as required to support critical applications
+
+
+Qualifications
+
+About You:
+
+The successful candidate is an active open source and cloud-native community advocate. You must be passionate about coding and managing Kubernetes through Rancher. You have experience managing services in AWS, GCP, Azure, or on-premises. You are amenable to shifting schedules and on-call rotations to support a global, always-on platform. Experience and Technical Skills
+
+
+7+ years of professional hands-on experience working on distributed systems
+Experience managing Kubernetes infrastructure using Rancher Management Server or similar multi-cluster orchestration platform, with exposure to cloud vendor Kubernetes services such as EKS, GKE, AKS or open-source Kubernetes services like RKE2
+Extensive experience automating tasks and infrastructure using orchestration tools such as Terraform and CloudFormation
+Experience using centralized logging systems (ElasticSearch, Fluentd, Kibana, Loki) and monitoring/tracing toolsets (Prometheus, Grafana, Jaeger, OTel)
+Excellent network topology & container networking background
+Strong background in Linux / Unix Administration
+Container storage management
+Good understanding of CI/CD pipelines (Jenkins, BitBucket SaaS)
+Prior experience in a 24/7 on-call rotation supporting critical applications, and willingness to work shifting schedules as needed
+Strong organizational and time-management abilities
+Critical thinker with problem-solving aptitude Education
+Bachelor's degree in Information Technology or equivalent experience
+Degree in a relevant technical field; additional certification such as CKA (Certified Kubernetes Administrator) will be a plus
+
+
+What We Offer
+
+
+A challenging and rewarding role in an award-winning global business.
+Opportunities for personal and professional career development.
+Great working environment, competitive salary and benefits, and opportunities for educational support.
+Be part of an industry leading global team, renowned for excellence.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Financial Services
+  
+
+Referrals increase your chances of interviewing at The Citco Group Limited by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+Site Reliability Engineer
+Site Reliability Engineer
+Apple
+Cork, County Cork, Ireland
+1 month ago
+DevOps Engineer, Radar Engineering
+DevOps Engineer, Radar Engineering
+Apple
+Cork, County Cork, Ireland
+1 month ago
+DevSecOps Engineer
+DevSecOps Engineer
+McKesson
+Cork, County Cork, Ireland
+2 weeks ago
+DevOps Engineer
+DevOps Engineer
+The Citco Group Limited
+Cork, County Cork, Ireland
+1 day ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+The Citco Group Limited
+Cork, County Cork, Ireland
+1 day ago
+Dev Ops Senior Engineer
+Dev Ops Senior Engineer
+Acuity
+Cork, County Cork, Ireland
+11 hours ago
+Show more jobs like this 
+People also viewed
+Staff AI Platform Engineer
+Staff AI Platform Engineer
+
+NETGEAR
+
+Cork, County Cork, Ireland
+1 month ago
+DevOps Technical Specialist
+DevOps Technical Specialist
+
+The Citco Group Limited
+
+Cork, County Cork, Ireland
+1 week ago
+Site Reliability Engineering, Radar Engineering
+Site Reliability Engineering, Radar Engineering
+
+Apple
+
+Cork, County Cork, Ireland
+1 month ago
+Sr. SRE Engineer
+Sr. SRE Engineer
+
+McKesson
+
+Cork, County Cork, Ireland
+2 weeks ago
+Sr. Cloud Applications Engineer (SRE) | Cork
+Sr. Cloud Applications Engineer (SRE) | Cork
+
+OpenText
+
+Cork, County Cork, Ireland
+3 weeks ago
+Sr. Site Reliability Engineer
+Sr. Site Reliability Engineer
+
+OpenText
+
+Cork, County Cork, Ireland
+4 days ago
+Site Reliability Engineer
+Site Reliability Engineer
+
+Acuity
+
+Cork, County Cork, Ireland
+3 weeks ago
+Senior Site Reliability Engineer
+Senior Site Reliability Engineer
+
+Acuity
+
+Cork, County Cork, Ireland
+5 days ago
+Lead Site Reliability Engineer
+Lead Site Reliability Engineer
+
+OpenText
+
+Cork, County Cork, Ireland
+2 weeks ago
+Sr. Site Reliability Administrator
+Sr. Site Reliability Administrator
+
+OpenText
+
+Cork, County Cork, Ireland
+1 week ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at The Citco Group Limited
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

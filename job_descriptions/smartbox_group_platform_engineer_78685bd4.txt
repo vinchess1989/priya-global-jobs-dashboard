@@ -1,0 +1,293 @@
+Title: Platform Engineer
+Company: Smartbox Group
+Location: Dublin, County Dublin, Ireland
+URL: https://ie.linkedin.com/jobs/view/platform-engineer-at-smartbox-group-4497670401
+Posted: 2026-12-03
+Deadline: Open until filled
+Reason: The role aligns with her extensive experience in CI/CD, configuration management, and infrastructure automation, and it is located in an eligible country (Ireland).
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Platform Engineer
+Smartbox Group  Dublin, County Dublin, Ireland
+7 hours ago  28 applicants
+  
+
+See who Smartbox Group has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+
+We exist to be the go-to companion, empowering everyone to transform their free time into experiences. At Smartbox Group, we believe that real-life experiences help us thrive, connect, and become the best versions of ourselves.
+
+
+
+
+With nearly 15,000 different products across leisure themes — Stays, Wellness, Adventure, Gastronomy — we allow people to enrich their lives with moments of sharing, emotions, and unforgettable memories.
+
+Present in 11 countries, Smartbox Group employs over 700 people across Europe and works with more than 40,000 trusted partners, including hotels, restaurants, wellness centres, and outdoor activity providers.
+
+Living more than owning, sharing more than having — this is more than ever a fundamental trend in our society, and it’s exactly what Smartbox offers.
+
+
+
+
+Platform Engineers in Smartbox are responsible for keeping all user-facing and other production systems running smoothly 24/7/365, constantly looking to improve the workflow and processes to deliver best in class experience to our customers and internal stakeholders.
+
+
+
+
+Platform Engineers role would have you participate in our OnCall rotation, working with development teams on improving their processes and services, and maintaining and moving forward our technology stack.
+
+
+
+
+Key Responsibilities
+
+· Design, implement, and maintain cloud infrastructure in AWS using Terraform including development of reusable modules
+
+· Operate and enhance production Kubernetes clusters using Helm, Karpenter, ArgoCD and AWS EKS
+
+· Implement and maintain GitOps-driven CI/CD pipelines for infrastructure and application deployments
+
+· Improve platform reliability through proactive monitoring, alerting, and observability (Prometheus, Grafana, CheckMK, and internal tools)
+
+· Automate operational processes using Bash, Python, Go and Rust
+
+· Troubleshoot production incidents across infrastructure, networking, containers, and application layers
+
+· Support and optimize large-scale, database-driven systems (MySQL experience required, PostgreSQL helpful)
+
+· Contribute to capacity planning, scaling strategies, and performance optimization initiatives
+
+· Drive operational excellence improvements and incident reduction initiatives
+
+· Manage and optimize centralized logging using Elasticsearch, Filebeats, rsyslogandKibana
+
+· Maintain documentation and participate in a 24x7 on-call rotation
+
+
+
+
+Working directly with the development teams, key responsibilities of the Platform Engineer include:
+
+· Operational excellence improvements
+
+· Tools Development
+
+· Service improvements in all environments
+
+· Service support and troubleshooting
+
+· Incident reduction
+
+· Capacity planning and scaling
+
+· Change management activities
+
+· Monitoring and metrics
+
+· Participate in 24x7 on-call rotation
+
+
+
+
+Essential competencies / skills:
+
+· 3+ years overall development/technical support/systems administration experience
+
+· Proficiency in LAMP/LNMP environments
+
+· Hands-on experience working with Kubernetes/Docker
+
+· Experience with modern CI/CD tooling (GitLab CI/CD, Jenkins, or equivalent)
+
+· Experience with configuration management systems (working knowledge of Chef/Cinc is a plus)
+
+· Strong Linux systems knowledge and troubleshooting capability
+
+· understanding of networking fundamentals (DNS, TCP/IP, HTTP, load balancing)
+
+· Strong understanding of web technologies (HTTP, DNS, TLS, caching)
+
+· Experience in cloud automation AWS, Terraform
+
+· Experience with Elasticsearch and log management
+
+· Scripting skills (Python, Bash, or similar)
+
+· Experience working with and administering MySQL databases
+
+· Excellent troubleshooting and analytical skills
+
+· Experience leveraging and working with AI tools to improve code quality and establishing AI related workflow
+
+
+
+
+What we offer
+
+Competitive salary and bonus scheme
+Growth and development in line with our mission to unbox potential
+A culture built on curiosity, ambition, optimism and connection
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Travel Arrangements
+  
+
+Referrals increase your chances of interviewing at Smartbox Group by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+Site Reliability Engineer
+Site Reliability Engineer
+Apple
+Dublin, County Dublin, Ireland
+4 months ago
+Staff Platform Engineer - EU
+Staff Platform Engineer - EU
+Ashby
+Greater Dublin
+€154,000 - €250,000
+1 week ago
+Platform Engineer
+Platform Engineer
+Trust In SODA
+Dublin, County Dublin, Ireland
+€100,000 - €140,000
+4 weeks ago
+Senior Platform Engineer - Dublin
+Senior Platform Engineer - Dublin
+RapidRatings
+Dublin, County Dublin, Ireland
+2 weeks ago
+Platform Engineer
+Platform Engineer
+Pepper Advantage
+Dublin, County Dublin, Ireland
+5 days ago
+Platform Engineer - Infra & Cloud Delivery (d/f/m)
+Platform Engineer - Infra & Cloud Delivery (d/f/m)
+Personio
+Dublin, County Dublin, Ireland
+3 weeks ago
+Show more jobs like this 
+People also viewed
+Software Engineer - Cloud SRE
+Software Engineer - Cloud SRE
+
+eBay
+
+Dublin, County Dublin, Ireland
+1 week ago
+Lead Software Engineer - Infrastructure Platforms
+Lead Software Engineer - Infrastructure Platforms
+
+JPMorganChase
+
+Dublin, County Dublin, Ireland
+2 weeks ago
+Cloud Engineer II
+Cloud Engineer II
+
+Sprinklr
+
+Dublin, County Dublin, Ireland
+1 day ago
+Senior Cloud Engineer,
+Senior Cloud Engineer,
+
+Optum
+
+Dublin, County Dublin, Ireland
+1 day ago
+Senior Cloud Engineer
+Senior Cloud Engineer
+
+Optum
+
+Dublin, County Dublin, Ireland
+1 month ago
+Staff Software Engineer, Infrastructure
+Staff Software Engineer, Infrastructure
+
+Toast
+
+Dublin, County Dublin, Ireland
+2 weeks ago
+Site Reliability Engineer III
+Site Reliability Engineer III
+
+RELX
+
+Dublin, County Dublin, Ireland
+2 months ago
+Senior Support Engineer - Dublin
+Senior Support Engineer - Dublin
+
+OpenAI
+
+Dublin, County Dublin, Ireland
+1 day ago
+Systems Engineer (Full Remote)
+Systems Engineer (Full Remote)
+
+EXADS
+
+Dublin, County Dublin, Ireland
+1 month ago
+Global Production Support Engineer
+Global Production Support Engineer
+
+Susquehanna International Group
+
+Dublin, County Dublin, Ireland
+1 week ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Smartbox Group
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
