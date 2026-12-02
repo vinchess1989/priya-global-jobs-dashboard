@@ -1,0 +1,254 @@
+Title: Test Environment Manager
+Company: Expleo Group
+Location: Dublin 1, County Dublin, Ireland
+URL: https://ie.linkedin.com/jobs/view/test-environment-manager-at-expleo-group-4495187095
+Posted: 13 tuntia sitten
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive background in release management, configuration management, and technical coordination within complex enterprise environments.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn kunnioittaa yksityisyyttäsi
+
+LinkedIn ja kolmannet osapuolet käyttävät välttämättömiä ja ei-välttämättömiä evästeitä palvelujemme tarjoamiseen, suojaamiseen, analysointiin ja parantamiseen sekä osuvien mainosten näyttämiseen sinulle (mukaan lukien ammattilais- ja työpaikkailmoitukset) LinkedInissä ja niiden ulkopuolella. Lisätietoja on evästekäytännössämme.
+
+Hyväksy ei-välttämättömien evästeiden käyttö valitsemalla Hyväksy tai estä niiden käyttö valitsemalla Hylkää. Voit päivittää valintasi milloin tahansa asetuksista.
+
+Hyväksy Hylkää
+Hyppää pääsisältöön
+LinkedIn
+Työt
+Poista teksti
+Poista teksti
+Kirjaudu sisään
+Liity nyt
+Test Environment Manager
+Expleo Group  Dublin 1, County Dublin, Ireland
+13 tuntia sitten   Ole ensimmäisten 25 hakijan joukossa
+  
+
+Katso, kuka Expleo Group on palkattu tähän rooliin
+
+Hae 
+Tallenna
+Overview
+
+JOB DESCRIPTION
+
+You will act as the Test Environment Manager for our client's non-production estate, delivered on behalf of Expleo Ireland. You will own the planning, readiness, availability and governance of the test environments that support concurrent project delivery across a large-scale enterprise application landscape. You will be the first point of contact for Test Managers and project teams on environment matters, coordinate infrastructure teams and third-party vendors, and drive the adoption of environment management tool solutions where appropriate.
+
+Responsibilities
+
+
+Coordinate all test environment delivery activities across test environments, including provisioning, configuration, application deployment and validation
+Act as first point of contact for Test Managers and project teams on environment issues, access queries and planning
+Plan and schedule environment usage across multiple concurrent projects and test phases, setting realistic timelines with stakeholders and managing late or unplanned requests
+Engage early with new projects to forecast environment demand and confirm environment availability and readiness ahead of test phases
+Lead the implementation and rollout of the test environment management tooling across the organisation
+Maintain accurate application and infrastructure status and version tracking
+Contribute to the environment strategy and implement and continuously improve the environment management process
+Coordinate environment smoke tests and shakedowns, run post-deployment smoke testing, and support the automation team with environment-related checks
+Monitor environment health and stability, proactively identify issues, and coordinate root cause analysis so lessons learned feed back into the process
+Coordinate the resolution of complex, multi-vendor environment incidents, keeping stakeholders informed and minimising disruption to testing
+Identify and implement automation to improve environment processes, reduce manual effort and remove access-related delays.
+Create and maintain environment documentation, including environment and interface details, access guides and application information
+Coordinate test data and environment refresh activities, including those delivered through data focussed tool solutions
+Produce weekly environment status reports and hold regular updates with client management, keeping all relevant stakeholders informed of availability, risks and progress
+Provide technical guidance to testers, developers and vendors, and promote engineering best practices across the teams delivering into the environmen ts
+
+
+Qualifications
+
+
+Bachelor’s Degree in Computer Science, Information Systems, or other related field, or equivalent work experience
+
+
+Experience
+
+
+3+ years of previous Environment management or relevant experience
+Good applications/technology knowledge with practical experience of the engineering tools and platforms required to deliver working environments in a large enterprise landscape
+Knowledge of the software development lifecycle and test phases, including SIT and UAT
+Demonstrated ability to coordinate cross-functional and multi-vendor teams toward task completion
+Demonstrated effective leadership and analytical skills
+Technical expertise in one of the scripting languages (Shell, Python, etc.) and experience building API integrations
+Knowledge of SQL databases and handling queries
+Desirable:
+Hands-on experience with environment management solutions such as ServiceNow, Enov8, Planview
+Knowledge of other relevant tools: Azure, AWS, Atlassian products, Jenkins, Ansible, Talent, Collibra, Delphix, Grafana, New Relic
+Cloud concepts, virtualisation, AI concepts and Infrastructure as Code (e.g. Terraform) knowledge
+Essential Skills
+
+
+Ability to communicate and work closely with Test Managers, project managers, development, infrastructure and vendor teams on environment planning
+Identifies environment priorities by assessing project objectives, dependencies, time and costs
+Good understanding of infrastructure, network, applications and middleware
+Good understanding of the application deployment and release process across multiple environment tiers
+Experience of introducing new concepts, tooling or strategies that significantly improve the way environments are delivered
+Ability to set realistic timelines and consistently deliver to deadlines, including when handling late or unplanned requests
+Excellent verbal and written communication skills, including status reporting and technical documentation
+Ability to lead and influence technical teams and third-party vendors without direct line authority
+Strong business analysis and organisational skills
+Relies on experience and judgement to plan and accomplish goals
+
+
+Desired Skills
+
+
+ISTQB Foundation Certification
+ITIL 4 Foundation (IT Service Management) certification
+DevOps certification (e.g. DASA DevOps Fundamentals)
+
+
+Benefits
+
+At Expleo, we are committed to providing a competitive salary and substantial benefits offering with unique wellbeing, financial and employee recognition programmes.
+
+We pride ourselves on our diverse and inclusive culture and offer a variety of family friendly policies and enhanced leave to help you achieve a healthy work life balance.
+
+By providing significant learning and development opportunities, we encourage individual growth and success throughout your career with us.
+
+
+Collaborative working environment – we stand shoulder to shoulder with our clients and our peers through good times and challenges
+We empower all passionate technology loving professionals by allowing them to expand their skills and take part in inspiring projects
+Expleo Academy - enables you to acquire and develop the right skills by delivering a suite of accredited training courses
+Competitive company benefits such as medical and dental insurance, pension, life assurance, employee wellbeing programme, sports and social events, birthday hampers and much more!
+Always working as one team, our people are not afraid to think big and question the status quo.
+
+
+“We are an equal opportunities employer and welcome applications from all suitably qualified persons regardless of their race, sex, disability, religion/belief, sexual orientation or age”.
+
+At Expleo, we understand that many people experience impostor syndrome throughout their lifetime, please do not let this discourage you from applying for this role. Our Talent Acquisition Team welcomes all CV’s and will consider your application in line with the values, requirements and role competencies.
+Show more 
+Seniority level
+Keskijohto
+Työn tyyppi
+Kokopäiväinen
+Industries
+IT-palvelut ja -konsultointi
+  
+
+Lähetteet lisäävät mahdollisuuksiasi haastatteluun Expleo Group 2x
+
+Katso, kenet tunnet
+Saat ilmoituksen, kun uusi työpaikka julkaistaan.
+Aseta hälytys
+Samankaltaiset työpaikat
+Critical Environment Operations Manager
+Critical Environment Operations Manager
+Microsoft
+Dublin, County Dublin, Ireland
+6 päivää sitten
+QA Test Manager
+QA Test Manager
+Cpl
+Dublin, County Dublin, Ireland
+1 viikko sitten
+Technical Manager
+Technical Manager
+Tate
+Dublin 10, County Dublin, Ireland
+6 tuntia sitten
+Technology & Assurance Manager
+Technology & Assurance Manager
+EirGrid Group
+Dublin, County Dublin, Ireland
+1 viikko sitten
+Test Engineer II
+Test Engineer II
+Jabil
+Blanchardstown, Fingal, Ireland
+2 kuukautta sitten
+IT Quality Senior Manager
+IT Quality Senior Manager
+Citi
+Dublin, County Dublin, Ireland
+1 päivä sitten
+Show more jobs like this 
+Muita katsottuja
+Join AECOM's Infrastructure Health, Safety & Environment Network
+Join AECOM's Infrastructure Health, Safety & Environment Network
+
+AECOM
+
+Dublin, County Dublin, Ireland
+4 kuukautta sitten
+Regional Engineer - Ireland
+Regional Engineer - Ireland
+
+RNLI
+
+Swords, County Dublin, Ireland
+48 526,00 € - 57 089,00 €
+1 viikko sitten
+Staff Engineer QA, PC Apps
+Staff Engineer QA, PC Apps
+
+Dolby Laboratories
+
+Dublin, County Dublin, Ireland
+1 viikko sitten
+Quality Assurance Test Lead
+Quality Assurance Test Lead
+
+Realtime Recruitment
+
+Dublin, County Dublin, Ireland
+70 000,00 € - 80 000,00 €
+2 päivää sitten
+Senior QA - T24
+Senior QA - T24
+
+Sigmar Recruitment
+
+Dublin, County Dublin, Ireland
+11 tuntia sitten
+Control Centre Applications Manager
+Control Centre Applications Manager
+
+EirGrid Group
+
+Dublin, County Dublin, Ireland
+1 viikko sitten
+Future Opportunities
+Future Opportunities
+
+BMD & Co Ltd
+
+Greater Dublin
+7 kuukautta sitten
+Production Systems Engineer
+Production Systems Engineer
+
+Meta
+
+Dublin, County Dublin, Ireland
+4 päivää sitten
+Express Your Interest
+Express Your Interest
+
+Flynn
+
+Dublin, County Dublin, Ireland
+1 vuosi sitten
+Site Reliability Engineer
+Site Reliability Engineer
+
+Apple
+
+Dublin, County Dublin, Ireland
+4 kuukautta sitten
+LinkedIn
+© 2026
+Tietoja
+Saavutettavuus
+Käyttäjäsopimus
+Tietosuojakäytäntö
+Evästekäytännöt
+Tekijänoikeuskäytännöt
+Brändikäytäntö
+Vieraiden hallinta
+Yhteisön ohjeet
+Kieli

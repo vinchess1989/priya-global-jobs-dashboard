@@ -1,0 +1,236 @@
+Title: DevOps Build/CI Engineer
+Company: Altenar
+Location: San Ġiljan, Saint Julian's, Malta
+URL: https://mt.linkedin.com/jobs/view/devops-build-ci-engineer-at-altenar-4387938551
+Posted: 8 kuukautta sitten
+Deadline: N/A
+Reason: The role aligns perfectly with the candidate's extensive experience in CI/CD, release management, and configuration management, and Malta is one of the target countries.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn kunnioittaa yksityisyyttäsi
+
+LinkedIn ja kolmannet osapuolet käyttävät välttämättömiä ja ei-välttämättömiä evästeitä palvelujemme tarjoamiseen, suojaamiseen, analysointiin ja parantamiseen sekä osuvien mainosten näyttämiseen sinulle (mukaan lukien ammattilais- ja työpaikkailmoitukset) LinkedInissä ja niiden ulkopuolella. Lisätietoja on evästekäytännössämme.
+
+Hyväksy ei-välttämättömien evästeiden käyttö valitsemalla Hyväksy tai estä niiden käyttö valitsemalla Hylkää. Voit päivittää valintasi milloin tahansa asetuksista.
+
+Hyväksy Hylkää
+Hyppää pääsisältöön
+LinkedIn
+Työt
+Poista teksti
+Poista teksti
+Kirjaudu sisään
+Liity nyt
+DevOps Build/CI Engineer
+Altenar  San Ġiljan, Saint Julian's, Malta
+8 kuukautta sitten  34 Hakijoiden
+  
+
+Katso, kuka Altenar on palkattu tähän rooliin
+
+Hae 
+Tallenna
+Altenar is an international IT company founded in 2011, with offices in Malta, Greece, Georgia, the Isle of Man, and Uruguay. We specialise in high-load software development and provide one of the best technology solutions for the iGaming industry worldwide.
+
+The DevOps Toolchain Engineer is the subject-matter expert within Altenar of the processes and tools that enable development teams to support multiple work streams and achieve quality in the delivered features. The role leads the short-term improvement and support and the long-term evolution of the tools supporting code creation, review and quality assurance and the systems building, storing and publishing software artifacts. The role needs strong social skills as it involves a lot of interaction with Software Development teams and Automation/Infrastructure teams.
+
+The role shall possess all the skills necessary to a) understand the SDLC and code branching model / repository organization required for each Altenar product b) support the Software Development teams by providing code repo management c) create and manage the infrastructure and scripting required to build code , package it into artifacts, and provide it for deployment via automated pipelines d) enter into proof-of-concept/research on new tools that may be required with new projects, and manage onboarding effectively. The role is part of a team and is a very important part of our DevOps practices at Altenar. We are looking to grow our team and welcome candidates who have experience in this area in large software projects.
+
+Must have
+
+
+Degree in a related major (Engineering / CS)
+Proven system administration experience in heterogeneous environments (Windows / Linux with RPM package management predominantly)
+Scripting skills (bash, powershell, python or other)
+Strong understanding of a variety of topics such as code versioning, semantic versioning, merge conflict, code tagging, feature branching, audit trails, authentication, automated deployment
+Proven experience in at least one major build and packaging system
+Experience in the setup of CI/CD in at least one organization
+Excellent knowledge of git and advanced manipulation of branches/patching/rollback
+Strong research and validation skills
+Strong coaching and presentation skills
+Deep understanding of development team practices
+Excellent documentation skills. Fanatical at capturing unstructured feedback, concerns
+Logical, critical-thinker, able to change perspective
+Self-driven, and able to work with local and remote stakeholders
+
+
+Nice to have
+
+
+Experience with container-based deployment workflows
+Experience with different build and packaging systems, and strong grasp of dependency management
+Experience with the Azure DevOps stack
+Experience with Jfrog Artifactory, SonarQube, Sentry
+Strong systems engineering background
+
+
+What you’d be responsible for
+
+
+Streamlined functioning of the software development toolchain
+Planning and implementing incremental improvements to the toolchain along a roadmap
+Major contributor to the development toolchain roadmap
+Point-of-contact for the development departments at Altenar.
+Coaching people in the use of different processes and tools
+Embracing innovation and experimentation in a structured way
+Communicating effectively with peer leaders and subject-matter experts in a matrix organization with overlapping areas of ownership
+Being guided by the principles of security by design and guaranteeing auditability throughout the toolchain
+Owning control of the structure used to implement best practice segregation within the toolchain
+Working in a highly technical, multicultural environment
+
+
+What we are responsible for
+
+
+Providing a fantastic environment to work in
+Supporting your personal and technical development with training opportunities
+Providing career growth in a very interesting company with global customer base
+Providing you with support to ensure you have a good working environment
+Providing guidance and technical direction
+Building a strong Technology Operations team around you to ensure we maintain agility whilst keeping compatible segregation of duties.
+
+
+What we offer
+
+
+Stable and flexible working environment
+Career growth opportunity
+Training and professional development events
+Health insurance for employees and close family members
+Teamwork and accountability
+Sense of community and defined company culture
+International work environment
+Diverse workplace
+Gym reimbursement after successfully passing the probationary period.
+Show more 
+Seniority level
+Keskijohto
+Työn tyyppi
+Kokopäiväinen
+Industries
+Ohjelmistokehitys
+  
+
+Lähetteet lisäävät mahdollisuuksiasi haastatteluun Altenar 2x
+
+Katso, kenet tunnet
+Saat ilmoituksen, kun uusi työpaikka julkaistaan.
+Aseta hälytys
+Samankaltaiset työpaikat
+DEVOPS
+DEVOPS
+RELIGA.
+San Ġiljan, Saint Julian's, Malta
+3 kuukautta sitten
+DevOps Engineer
+DevOps Engineer
+eCabs Technologies
+Saint Julian's, Malta
+4 viikkoa sitten
+DevOps Engineer
+DevOps Engineer
+RS2
+Mosta, Malta
+1 viikko sitten
+DevOps Engineer
+DevOps Engineer
+Nium
+Malta
+6 päivää sitten
+Platform Engineer
+Platform Engineer
+Platin Gaming Ltd.
+Malta
+1 kuukausi sitten
+Junior DevOps Engineer
+Junior DevOps Engineer
+Platin Gaming Ltd.
+Malta
+1 kuukausi sitten
+Show more jobs like this 
+Muita katsottuja
+Senior Software Engineer | Kubernetes Automation
+Senior Software Engineer | Kubernetes Automation
+
+Cast AI
+
+Malta
+1 kuukausi sitten
+Senior Cloud Platform Engineer (Azure)
+Senior Cloud Platform Engineer (Azure)
+
+Acuity Analytics
+
+Birkirkara, Malta
+1 viikko sitten
+AI Infrastructure Engineer (GPU) - Remote EMEA
+AI Infrastructure Engineer (GPU) - Remote EMEA
+
+Pragmatike
+
+Malta
+7 kuukautta sitten
+Lead Infrastructure Engineer
+Lead Infrastructure Engineer
+
+Gaming Innovation Group
+
+San Ġiljan, Saint Julian's, Malta
+4 viikkoa sitten
+QA Engineer
+QA Engineer
+
+Xprizo™
+
+Malta
+4 kuukautta sitten
+Product Engineer
+Product Engineer
+
+The Flex
+
+Malta
+2 kuukautta sitten
+IT Operations & Security Engineer
+IT Operations & Security Engineer
+
+easyJet Engineering Malta
+
+Luqa, Luqa, Malta
+5 tuntia sitten
+Site Reliability Engineer | Global Infrastructure
+Site Reliability Engineer | Global Infrastructure
+
+Archer - The IT Recruitment Consultancy (Malta)
+
+Sliema, Malta
+14 tuntia sitten
+AI Engineer
+AI Engineer
+
+Rhino Entertainment Group
+
+San Ġiljan, Saint Julian's, Malta
+1 viikko sitten
+Process Engineer
+Process Engineer
+
+De La Rue
+
+Malta
+2 kuukautta sitten
+LinkedIn
+© 2026
+Tietoja
+Saavutettavuus
+Käyttäjäsopimus
+Tietosuojakäytäntö
+Evästekäytännöt
+Tekijänoikeuskäytännöt
+Brändikäytäntö
+Vieraiden hallinta
+Yhteisön ohjeet
+Kieli
