@@ -1,9 +1,9 @@
 {
   "pid": 77072,
   "started_at": "2026-12-02T01:15:18+02:00",
-  "heartbeat_at": "2026-12-02T02:05:23+02:00",
+  "heartbeat_at": "2026-12-02T02:09:49+02:00",
   "phase": "reviewing",
-  "detail": "IT Business Partner and Process Owner Specialist",
-  "last_scrape_ok_at": "2026-12-02T02:02:40+02:00",
+  "detail": "QA/RA Specialist",
+  "last_scrape_ok_at": "2026-12-02T02:06:53+02:00",
   "last_error": null
 }
