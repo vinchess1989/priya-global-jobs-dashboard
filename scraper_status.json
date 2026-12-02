@@ -1,9 +1,9 @@
 {
   "pid": 41868,
   "started_at": "2026-12-03T01:12:49+02:00",
-  "heartbeat_at": "2026-12-03T01:54:15+02:00",
+  "heartbeat_at": "2026-12-03T01:58:54+02:00",
   "phase": "reviewing",
-  "detail": "Quality Engineer 3",
-  "last_scrape_ok_at": "2026-12-03T01:52:24+02:00",
+  "detail": "Senior Engineer, Global Product Safety",
+  "last_scrape_ok_at": "2026-12-03T01:57:05+02:00",
   "last_error": null
 }
