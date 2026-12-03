@@ -1,0 +1,248 @@
+Title: Senior Infrastructure Engineer
+Company: Wētā FX
+Location: Wellington, Wellington, New Zealand
+URL: https://nz.linkedin.com/jobs/view/senior-infrastructure-engineer-at-w%C4%93t%C4%81-fx-4497105426
+Posted: 2026-12-04
+Deadline: Open until filled
+Reason: The role aligns with the candidate's extensive experience in DevOps, CI/CD, and infrastructure automation, and it is located in a target country (New Zealand) with no explicit visa restrictions mentioned.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Join now
+Sign in
+Senior Infrastructure Engineer
+Wētā FX  Wellington, Wellington, New Zealand
+19 hours ago   Be among the first 25 applicants
+  
+
+See who Wētā FX has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+
+We're a close knit team of engineers looking after a lot of infrastructure. We monitor, improve, install and manage the systems that support over 1,500 crew and the delivery of world leading visual effects.
+
+
+
+
+We support thousands of servers, petabytes of network storage, a diverse network environment and complex security requirements. Behind our crew and the films we work on is the architecture built and maintained by the Infrastructure team. We're always on call to keep our systems running smoothly, ensuring we deliver on time and that our crew have the best experience possible.
+
+
+
+
+We're looking for an experienced Senior Infrastructure Engineer with strong hands on experience working in a DevOps environment, alongside advanced scripting and automation skills. You'll take ownership of complex systems, contribute to both day to day operational support and project work, and help drive improvements across our large, primarily cross platform infrastructure. A significant focus of the role will be supporting and evolving our Kubernetes platforms, GitOps workflows and infrastructure automation.
+
+
+
+
+As a Senior Engineer on the team, you'll ideally provide technical guidance, mentor other engineers, help the resolution of complex technical challenges, and take a senior role on infrastructure projects where required. We're looking for someone who is self motivated, comfortable working in an enterprise environment, and enjoys taking ownership from planning and scoping through to delivery.
+
+
+
+
+Our environment offers the best of both worlds, combining a large scale on premises infrastructure and data centre footprint with modern automation, cloud technologies and container platforms.
+
+
+
+
+What You'll Bring
+
+Strong scripting skills using Bash, Python or similar
+Configuration management using Puppet or similar
+Infrastructure as code using Terraform or similar
+Using Git to deploy code and collaborate with colleagues
+CI/CD tools such as GitLab CI, ArgoCD, Jenkins or similar
+Linux administration
+Experience working with Kubernetes platforms and containerised environments
+Experience with GitOps workflows and infrastructure automation
+
+
+
+
+Nice to have
+
+Experience with OpenShift, Rancher or similar Kubernetes platforms
+Experience administering Elasticsearch, PostgreSQL or MySQL environments
+Experience with Ubuntu or Debian based operating systems
+Experience with AWS, Azure, VMware or other virtualised infrastructure environments
+Experience with additional scripting or programming languages such as Go, Ruby, PowerShell or Perl
+Experience with enterprise hardware, AI infrastructure or large scale data centre environments
+Networking knowledge including routing and switching
+General systems administration technologies including DNS, DHCP, firewalls, monitoring and metrics
+
+
+
+
+At Wētā FX we celebrate our diversity and believe in creating an environment where all our crew feel welcomed, respected, supported and appreciated. We define ourselves by the quality of our work and we're striving to build a workplace experience that's second to none.
+
+We value open minds and encourage our crew to be themselves.
+
+
+
+
+We aim to provide a discrimination free experience from the moment you apply. If there is anything we can do to make the recruitment process easier, please let us know at recruitment@wetafx.co.nz.
+
+
+
+
+Location: Hybrid - Wellington
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Entertainment Providers
+  
+
+Referrals increase your chances of interviewing at Wētā FX by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+Intermediate Infrastructure Engineer
+Intermediate Infrastructure Engineer
+Centrapay
+Wellington, Wellington, New Zealand
+NZ$90,000 - NZ$125,000
+2 months ago
+Systems Engineer | Kaipūhanga Pūnaha
+Systems Engineer | Kaipūhanga Pūnaha
+Stats NZ
+Wellington, Wellington, New Zealand
+1 week ago
+Senior Network Engineer
+Senior Network Engineer
+Tiaki Wai
+Wellington, Wellington, New Zealand
+3 days ago
+Principal Engineer Drinking Water Network
+Principal Engineer Drinking Water Network
+Tiaki Wai
+Wellington, Wellington, New Zealand
+1 week ago
+Staff Engineer
+Staff Engineer
+Tribe Group
+Wellington, Wellington, New Zealand
+1 week ago
+Infrastructure Architect – Identity & Cloud Platform
+Infrastructure Architect – Identity & Cloud Platform
+Tribe Group
+Wellington, Wellington, New Zealand
+1 week ago
+Show more jobs like this 
+People also viewed
+DevOps Lead
+DevOps Lead
+
+Randstad New Zealand
+
+Wellington, Wellington, New Zealand
+1 week ago
+Senior Water & Wastewater Process Engineer
+Senior Water & Wastewater Process Engineer
+
+AECOM
+
+Wellington, Wellington, New Zealand
+1 month ago
+Senior Civil Engineer
+Senior Civil Engineer
+
+Holmes Aus & NZ
+
+Wellington, New Zealand
+2 weeks ago
+Support Technician
+Support Technician
+
+First Focus
+
+Wellington, Wellington, New Zealand
+4 weeks ago
+Test Engineer - Network & Infrastructure - Wellington
+Test Engineer - Network & Infrastructure - Wellington
+
+Planit
+
+Wellington, Wellington, New Zealand
+2 weeks ago
+Workplace Supervisor
+Workplace Supervisor
+
+EY
+
+Wellington, Wellington, New Zealand
+3 days ago
+Senior or Principal Renewable Engineer
+Senior or Principal Renewable Engineer
+
+Worley
+
+Wellington, Wellington, New Zealand
+1 week ago
+Senior Cloud Full Stack Engineer
+Senior Cloud Full Stack Engineer
+
+Slalom
+
+Wellington, Wellington, New Zealand
+4 weeks ago
+Service Delivery Manager
+Service Delivery Manager
+
+Fulton Hogan
+
+Wellington, New Zealand
+NZ$170,000 - NZ$200,000
+1 week ago
+Wellington Talent Pool - Expression of Interest
+Wellington Talent Pool - Expression of Interest
+
+TTC Global
+
+Wellington, Wellington, New Zealand
+2 weeks ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
