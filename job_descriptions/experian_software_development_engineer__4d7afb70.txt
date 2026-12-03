@@ -1,0 +1,258 @@
+Title: Software Development Engineer for Test
+Company: Experian
+Location: Hyderabad, Telangana, India
+URL: https://in.linkedin.com/jobs/view/software-development-engineer-for-test-at-experian-4495171764
+Posted: 2026-12-03
+Deadline: Open until filled
+Reason: The role aligns with the candidate's background in quality engineering, CI/CD pipeline integration, and test automation, and it is located in India, which is a target country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Software Development Engineer for Test
+Experian  Hyderabad, Telangana, India
+1 day ago  151 applicants
+  
+
+See who Experian has hired for this role
+
+Apply 
+Save
+Company Description
+
+Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new advanced technologies to unlock the power of data. We have an amazing team of 25,200 people in 32 countries.
+
+Job Description
+
+Experian is building a new Growth domain to help consumers meet a broader range of financial needs throughout their financial journey. As a Software QA Engineer, you will play a key role in ensuring the quality, reliability, and performance of our products and services. Working within a cross-functional Agile team, you will contribute to delivering scalable, cloud-native solutions while championing quality engineering and test automation practices.
+
+You'll collaborate closely with Software Engineers, Product Owners, Architects, and fellow QA professionals to understand business requirements, define testing strategies, and ensure high-quality releases that create value for our customers.
+
+What You'll Do
+
+
+Design, develop, and maintain automated test frameworks and test suites for applications, APIs, and microservices.
+Create and execute API tests using tools such as Postman to validate backend services and integrations.
+Convert manual test cases into automated tests to improve efficiency, coverage, and release confidence.
+Collaborate with engineering and product teams to understand requirements and ensure comprehensive test coverage.
+Identify, analyse, and troubleshoot defects, working with development teams to drive timely resolution.
+Contribute to CI/CD pipelines and implement automated quality checks throughout the development lifecycle.
+Continuously improve QA processes, frameworks, and testing practices to support scalable product delivery.
+Proactively identify risks and quality concerns, providing recommendations to improve product reliability and customer experience.
+Support acceptance, integration, regression, and end-to-end testing across distributed systems and cloud-based applications.
+
+
+Qualifications
+
+What You'll Bring
+
+
+4+ years of experience in Software Quality Assurance with a strong focus on test automation.
+Hands-on experience in API testing and automation using tools and frameworks such as Postman, Selenium, Rest Assured, Playwright, or similar.
+Experience working with Behaviour-Driven Development (BDD) frameworks such as Cucumber or SpecFlow.
+Strong understanding of software testing methodologies, test design techniques, and quality engineering best practices.
+Knowledge of CI/CD concepts and experience integrating automated testing into delivery pipelines.
+Experience working within Agile development environments and across the Software Development Lifecycle (SDLC).
+Understanding of microservices architecture and modern web application development.
+Exposure to technology stacks including .NET Core, Node.js, and React.
+Familiarity with AWS services such as Lambda, S3, EC2, Fargate, SNS, SQS, DynamoDB, and CloudFront.
+Strong analytical, problem-solving, and critical-thinking skills with excellent attention to detail.
+Effective communication and collaboration skills with the ability to work successfully in a fast-paced environment.
+A continuous learning mindset and passion for driving quality, innovation, and engineering excellence.
+
+
+Additional Information
+
+Our uniqueness is that we celebrate yours. Experian's people first, inclusive and purpose driven culture is multi award-winning; World's Best Workplaces™ 2025 (Fortune Global Top 25), Great Place To Work™ in 26 countries to name a few. Check out Experian Life on social or explore our Careers Site to understand why. Experian is also proud to be an Equal Opportunity and Affirmative Action employer. If you have a disability or special need that requires accommodation, please let us know at the earliest opportunity.
+
+Recruitment Fraud Awareness - Experian's recruitment process is conducted only through authorised channels. Recruitment communications will only be sent from an @experian.com email address.
+
+Experian will never ask candidates to make any payment as part of an application, interview, assessment, onboarding, or recruitment process. To apply for roles or verify opportunities, please visit experian.com/careers.
+
+Experian Careers - Creating a better tomorrow together
+
+Find out what its like to work for Experian by clicking here
+Show more 
+Seniority level
+Not Applicable
+Employment type
+Full-time
+Industries
+Financial Services
+  
+
+Referrals increase your chances of interviewing at Experian by 2x
+
+See who you know
+
+Get notified about new Software Engineer in Test jobs in Hyderabad, Telangana, India.
+
+Sign in to create job alert
+Jobs
+Development Technologist jobs
+Software Development Engineer for Test
+Similar jobs
+Software Development Engineer in Test - IS&T
+Software Development Engineer in Test - IS&T
+Apple
+Hyderabad, Telangana, India
+2 months ago
+Software Development Engineer in Test, Retail Engineering
+Software Development Engineer in Test, Retail Engineering
+Apple
+Hyderabad, Telangana, India
+1 month ago
+SDET - Software Development Engineer in Test
+SDET - Software Development Engineer in Test
+Qualcomm
+Greater Hyderabad Area
+1 week ago
+Software Development Engineer in Test
+Software Development Engineer in Test
+Franklin Templeton
+Greater Hyderabad Area
+2 months ago
+Software Engineer – SDET
+Software Engineer – SDET
+LPL Financial Global Capability Center
+Greater Hyderabad Area
+1 week ago
+Senior Software Development Engineer in Test
+Senior Software Development Engineer in Test
+Experian
+Hyderabad, Telangana, India
+14 hours ago
+Show more jobs like this 
+People also viewed
+Test Automation Engineer
+Test Automation Engineer
+
+Capgemini Engineering
+
+Hyderabad, Telangana, India
+6 hours ago
+Senior SDET Engineer
+Senior SDET Engineer
+
+Apple
+
+Hyderabad, Telangana, India
+3 months ago
+Early Career - Software Development Engineer in Test( Web + Server) — Find My
+Early Career - Software Development Engineer in Test( Web + Server) — Find My
+
+Apple
+
+Hyderabad, Telangana, India
+1 week ago
+Senior Software Development Engineer in Test (Web + Server) — Find My
+Senior Software Development Engineer in Test (Web + Server) — Find My
+
+Apple
+
+Hyderabad, Telangana, India
+1 week ago
+Custom Software Engineer
+Custom Software Engineer
+
+Accenture in India
+
+Hyderabad, Telangana, India
+1 week ago
+Custom Software Engineer
+Custom Software Engineer
+
+Accenture in India
+
+Hyderabad, Telangana, India
+2 weeks ago
+Custom Software Engineer
+Custom Software Engineer
+
+Accenture in India
+
+Hyderabad, Telangana, India
+2 weeks ago
+Software Development Engineer in Test - Manager
+Software Development Engineer in Test - Manager
+
+Apple
+
+Hyderabad, Telangana, India
+1 week ago
+Custom Software Engineer
+Custom Software Engineer
+
+Accenture in India
+
+Hyderabad, Telangana, India
+1 month ago
+Custom Software Engineer
+Custom Software Engineer
+
+Accenture in India
+
+Hyderabad, Telangana, India
+2 months ago
+Similar Searches
+Development Technologist jobs
+139 open jobs
+Manufacturing Test Engineer jobs
+1,251 open jobs
+Computer Software Engineer jobs
+45,799 open jobs
+Assistant Software Engineer jobs
+55 open jobs
+Test Development Engineer jobs
+50,602 open jobs
+Test Team Lead jobs
+4,551 open jobs
+Quality Assurance Test Engineer jobs
+2,449 open jobs
+Automation Test Lead jobs
+1,415 open jobs
+Quality Assurance Automation Engineer jobs
+2,321 open jobs
+Test Architect jobs
+3,607 open jobs
+Programming Analyst jobs
+54,279 open jobs
+Software Quality Assurance Manager jobs
+187 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
