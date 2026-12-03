@@ -1,9 +1,9 @@
 {
   "pid": 41868,
   "started_at": "2026-12-03T01:12:49+02:00",
-  "heartbeat_at": "2026-12-03T02:20:33+02:00",
+  "heartbeat_at": "2026-12-03T02:24:15+02:00",
   "phase": "reviewing",
-  "detail": "System Engineer",
-  "last_scrape_ok_at": "2026-12-03T02:17:56+02:00",
+  "detail": "Senior Software Engineer",
+  "last_scrape_ok_at": "2026-12-03T02:23:14+02:00",
   "last_error": null
 }

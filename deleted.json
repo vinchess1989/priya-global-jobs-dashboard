@@ -35528,5 +35528,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Requires US citizenship / no visa sponsorship"
+  },
+  {
+    "title": "Module Coordinator",
+    "company": "STADIO Higher Education",
+    "location": "Durbanville, Western Cape, South Africa",
+    "url": "https://za.linkedin.com/jobs/view/module-coordinator-at-stadio-higher-education-4497264424",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires a specific Honours degree in Architecture and professional SACAP registration, which does not align with the candidate's background in electronics, telecommunications, and software engineering.",
+    "id": "2590f81d",
+    "source": "linkedin_za_technical_writer",
+    "added_at": "2026-12-03T02:22:19+02:00",
+    "posted_date": "25 nov",
+    "deadline": "2026-01-08",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-01-08) passed by more than 2 days and unreviewed"
   }
 ]
