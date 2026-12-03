@@ -1,9 +1,9 @@
 {
   "pid": 41868,
   "started_at": "2026-12-03T01:12:49+02:00",
-  "heartbeat_at": "2026-12-03T02:25:23+02:00",
-  "phase": "reviewing",
-  "detail": "Senior Quality Control Analyst",
-  "last_scrape_ok_at": "2026-12-03T02:24:53+02:00",
+  "heartbeat_at": "2026-12-03T02:25:40+02:00",
+  "phase": "scraped",
+  "detail": "0 new jobs",
+  "last_scrape_ok_at": "2026-12-03T02:25:40+02:00",
   "last_error": null
 }
