@@ -35494,5 +35494,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-01-05) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Guidewire Functional Lead",
+    "company": "Transport Accident Commission (TAC)",
+    "location": "Melbourne, Victoria, Australia",
+    "url": "https://au.linkedin.com/jobs/view/guidewire-functional-lead-at-transport-accident-commission-tac-4495153609",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires specific Guidewire ClaimCenter expertise and certifications which the candidate does not possess, and it is a functional lead role focused on insurance claims transformation rather than her core background in release management, DevOps, or technical documentation.",
+    "id": "6e0dc9be",
+    "source": "linkedin_au_requirements_manager",
+    "added_at": "2026-12-03T02:08:53+02:00",
+    "posted_date": "2026-12-03",
+    "deadline": "2025-12-13",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2025-12-13) passed by more than 2 days and unreviewed"
   }
 ]
