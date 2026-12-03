@@ -1,9 +1,9 @@
 {
   "pid": 41868,
   "started_at": "2026-12-03T01:12:49+02:00",
-  "heartbeat_at": "2026-12-03T02:10:24+02:00",
+  "heartbeat_at": "2026-12-03T02:12:53+02:00",
   "phase": "reviewing",
-  "detail": "Technical Project Manager (Healthcare)",
-  "last_scrape_ok_at": "2026-12-03T02:09:15+02:00",
+  "detail": "Quality Assurance Advisor",
+  "last_scrape_ok_at": "2026-12-03T02:12:01+02:00",
   "last_error": null
 }

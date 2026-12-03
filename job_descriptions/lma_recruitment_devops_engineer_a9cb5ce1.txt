@@ -1,0 +1,222 @@
+Title: Devops Engineer
+Company: LMA Recruitment
+Location: London, UK
+URL: https://www.reed.co.uk/jobs/devops-engineer/57641777
+Posted: 2026-12-02
+Deadline: Open until filled
+Reason: The role aligns with the candidate's extensive experience in DevOps, CI/CD, and release management within a regulated financial services environment, and it is located in the UK.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+Jobs
+Courses
+Career advice
+Recruiting? Post a job
+Sign up
+Saved jobs
+Sign in
+What
+Where
+Search jobs
+Browse jobs
+Search results
+Home
+Information Technology
+Engineer
+Dev Ops Engineer
+Job details
+FeaturedNewEasy Apply
+Devops Engineer
+Yesterday by LMA Recruitment
+£550 - £600 per day
+London
+Contract, full-time
+Skills: 
+Kubernetes, DevOps Engineering
+ + 8 more
+Apply now
+Save
+Full job description
+
+
+
+
+ConSol Partners is supporting a major UK banking transformation programme and is seeking an experienced Senior DevOps Engineer to join a strategic Loans modernisation initiative. You will provide hands-on technical leadership across cloud infrastructure, CI/CD automation, and platform resilience, enabling engineering teams to deliver secure, scalable software across a vital financial services estate.
+
+Engagement: Contract (Inside IR35 - competitive Senior market rate)
+
+Working Model: Hybrid (UK - London / Edinburgh)
+
+Commencement: Immediate
+
+Key Responsibilities
+
+* Cloud & Platform Architecture: Design, build, and maintain production workloads across GCP, GKE, and Istio, covering Kubernetes orchestration, containerisation, cloud networking, and secrets management.
+
+* CI/CD & Automation: Architect and govern automated deployment pipelines using GitHub, GitHub Actions, and Harness, integrating automated testing, security scanning, validation, and rollback controls.* Infrastructure as Code (IaC): Establish reusable, modular infrastructure patterns and environment provisioning workflows using Terraform.* Site Reliability & Resilience: Lead resilience testing, disaster recovery planning, incident triage, root-cause analysis (RCA), and continuous availability improvements.
+
+* DevSecOps & Governance: Embed security-by-design, secrets and certificate lifecycle management, vulnerability remediation, and privileged-access controls across the delivery lifecycle.* Engineering Efficiency: Identify operational bottlenecks and manual toil, engineering automated platform capabilities to accelerate developer velocity.
+
+* Cross-Team Alignment: Collaborate closely with Software Engineering, SRE, Architecture, Cloud Platform, and Release teams to align technical execution with programme milestones.
+
+Essential Experience & Technical Skills
+
+* Extensive commercial experience architecting and operating production workloads on Google Cloud Platform (GCP) and Kubernetes (GKE) within enterprise environments.
+
+* Experienced in designing and maintaining enterprise CI/CD pipelines using GitHub, GitHub Actions, and Harness.* Advanced proficiency in Infrastructure as Code (IaC) with Terraform.* Strong containerisation and service mesh expertise using Docker, Kubernetes, and Istio.
+
+* Proficiency in automation and scripting using Python and Bash / Shell.
+
+* Practical experience implementing observability and log management with Dynatrace and Splunk.
+
+* Solid understanding of Git, RESTful APIs, microservices, and event-driven systems (Kafka), alongside familiarity with HashiCorp Vault and Backstage.
+
+Desirable Qualifications
+
+* Experience with API management platforms (Apigee) and managed relational databases (Cloud SQL).
+
+* Understanding of enterprise secrets management, PKI/certificates, and privileged-access governance.
+
+* Prior background within tier-one banking, financial services, lending, or regulated digital platforms.
+
+How to Apply
+
+The client is conducting interviews immediately for an urgent start. To be considered, please submit your current CV via the Apply button.
+
+Skills
+Amazon Web Services (AWS)Automation & Control SystemsCloud Services & InfrastructureContinuous IntegrationDevOps EngineeringDocker ContainerizationInfrastructure ManagementKubernetesPython ProgrammingTerraform (Infrastructure as Code)
+Share
+Hide
+Add skills to your profile and be found by recruiters.
+Create profile
+Similar Jobs
+Easy Apply
+Senior DevOps Engineer
+19 November by Opus Recruitment Solutions Ltd
+£500 per day
+United Kingdom
+Permanent, full-time
+Easy Apply
+Senior DevOps Engineer
+25 November by Opus Recruitment Solutions Ltd
+£450 - £500 per day
+United Kingdom
+Contract, full-time
+Easy Apply
+Cloud Infrastructure Devops Engineer
+9 November by VIQU IT Recruitment
+£500 - £650 per day
+London
+Contract, full-time
+DevOps Engineer (SC Cleared)
+1 week ago by Hays Specialist Recruitment Limited
+£550 per day
+London
+Contract, full-time
+Easy Apply
+DevOps Automation Engineer
+18 November by VIQU IT Recruitment
+£550 - £600 per day
+London
+Contract, full-time
+Easy Apply
+SC Cleared AWS DevOps Engineer
+9 November by Opus Recruitment Solutions Ltd
+£400 - £450 per day
+London
+Contract, full-time
+See more jobs like this
+Recommended courses
+DevOps Engineer – Classroom
+Classroom
+£2,000
+HashiCorp Certified: Terraform Associate Masterclass
+Online, Self-paced
+£15
+Complete DevOps Gitlab & Kubernetes: Best Practices Bootcamp
+Online, Self-paced
+£15
+View Development courses
+Not what you are looking for?Data Engineer jobsCloud Engineer jobsDevops jobsKubernetes Engineer jobs
+Reference: 57641777
+Please note that Reed.co.uk will only ask for passport or driving licence details where necessary and through official, secure channels.
+Report this job 
+Create alerts for similar jobs
+Devops Engineer
+London
+Edit
+Email address
+Create alert
+By creating an alert, you agree to the Terms and conditions applicable to our service and acknowledge that your personal data will be used in accordance with our Privacy policy and you will receive emails and communications about jobs and career related topics.
+Posted by LMA Recruitment
+View all jobs and profile
+JOBS
+Contact us
+Job search
+Recruiter directory
+Remote jobs
+Browse jobs
+Browse locations
+Popular searches
+Career advice
+Tax calculator
+Average salary checker
+Help
+Contact a REED office
+Sitemap
+RECRUITER
+Recruiter site
+Post a job
+CV Search
+Recruitment agencies
+Recruiter Advice
+COURSES
+Help
+Contact us
+Find a course
+View all subjects
+Discount courses
+Free courses
+Awarding body directory
+Career guides
+Advertise a course
+Courses sitemap
+MORE FROM Reed.co.uk
+About us
+Careers at Reed.co.uk
+Press office
+Corporate governance
+Modern slavery statement
+REED
+Tempzone: timesheets & holiday
+Authorise timesheets
+Reed Group Services
+Reed Specialist Recruitment
+Reed Learning
+Reed in Partnership
+Careers with REED
+James Reed - Official Site
+Podcast - James Reed: all about business
+ESG & sustainability
+Learn how Reed is leading the way in philanthropy
+Introducing our new podcast
+New
+
+James Reed: all about business
+
+Listen here
+Manage Preferences,Security, Privacy, Terms & Conditions
+
+COPYRIGHT © Reed.co.uk 2026
+
+We Value Your Privacy
+We and our 1039 partners use cookies and process your data to personalise content and ads, measure performance and improve our services. You can update or withdraw your consent at any time via Manage Preferences. See our Privacy Policy.
+We and our partners process data to provide:
+
+Use precise geolocation data. Actively scan device characteristics for identification. Store and/or access information on a device. Personalised advertising and content, advertising and content measurement, audience research and services development.
+Partner List
+
+Show Purposes
+Reject All I Accept
