@@ -1,0 +1,255 @@
+Title: DevSecOps Engineer, Senior Associate, Technology Consulting
+Company: EY
+Location: Singapore, Singapore
+URL: https://sg.linkedin.com/jobs/view/devsecops-engineer-senior-associate-technology-consulting-at-ey-4434536907
+Posted: 2026-11-20
+Deadline: N/A
+Reason: The role aligns with the candidate's extensive experience in CI/CD, DevOps, and infrastructure automation, and it is located in a target country (Singapore) with no explicit visa restrictions mentioned.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+DevSecOps Engineer, Senior Associate, Technology Consulting
+EY  Singapore, Singapore
+2 weeks ago  174 applicants
+  
+
+See who EY has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+At EY, we develop you with future-focused skills and equip you with world-class experiences. We empower you in a flexible environment, and fuel you and your extraordinary talents in a diverse and inclusive culture of globally connected teams.
+
+We work together across our full spectrum of services and skills powered by technology and AI, so that businesses, people and the planet can thrive together.
+
+We’re all in, are you?
+
+Join EY and shape your future with confidence.
+
+About The Opportunity
+
+We are looking for a DevSecOps Engineer to design, build, and maintain secure, scalable cloud infrastructure and CI/CD pipelines. The ideal candidate will have hands-on experience in AWS, containerization technologies, Kubernetes, GitOps, and DevSecOps best practices to enable secure and efficient software delivery.
+
+Your Key Responsibilities
+
+
+Design, implement, and maintain secure CI/CD pipelines using GitLab CI/CD.
+Build and manage cloud infrastructure on AWS.
+Deploy and manage containerized applications using Docker.
+Administer and support container orchestration platforms such as Kubernetes (K8s), Amazon EKS, or OpenShift.
+Implement GitOps practices using tools such as ArgoCD or Flux.
+Collaborate with software engineering teams to integrate security throughout the Software Development Lifecycle (SDLC).
+Automate infrastructure provisioning and configuration management.
+Troubleshoot infrastructure, deployment, and application issues while driving continuous improvements in platform reliability and security.
+
+
+To qualify for the role, you must have
+
+
+Bachelor’s degree in Computer Science, Information Technology, Engineering, or a related field.
+Experience level:
+Senior Associate: Minimum 3–5 years of relevant experience in DevSecOps, Platform Engineering, Cloud Engineering, or Site Reliability Engineering (SRE).
+Hands-on experience with AWS cloud services.
+Experience with GitLab CI/CD pipelines.
+Strong knowledge of Docker and containerization technologies.
+Experience with container orchestration platforms such as Kubernetes (K8s), Amazon EKS, or OpenShift.
+Familiarity with GitOps tools such as ArgoCD or FluxCD.
+Strong understanding of DevSecOps principles and security best practices.
+Experience across the Software Development Lifecycle (SDLC) and Agile development practices.
+Background in Software Engineering or Platform Engineering.
+Experience with software development frameworks such as FastAPI or Spring Boot.
+Proficiency in at least one programming or scripting language (Python, JavaScript, or Java).
+Hands-on experience with Infrastructure as Code (IaC) tools such as Terraform or AWS CloudFormation.
+Experience building cloud-native platforms and microservices.
+Knowledge of security scanning, vulnerability management, and compliance automation.
+AWS or Kubernetes certifications would be advantageous.We are looking for a DevSecOps Engineer to design, build, and maintain secure, scalable cloud infrastructure and CI/CD pipelines.
+The ideal candidate will have hands-on experience in AWS, containerization technologies, Kubernetes, GitOps, and DevSecOps best practices to enable secure and efficient software delivery.
+
+
+What We Look For
+
+
+Highly motivated individuals with excellent problem-solving skills and the ability to prioritize shifting workloads in a rapidly changing industry.
+An effective communicator, you’ll be a confident leader equipped with strong people management skills and a genuine passion to make things happen in a dynamic organization.
+
+
+What Working At EY Offers
+
+EY offers a competitive remuneration package where you’ll be rewarded for your individual and team performance. We are committed to being an inclusive employer and are happy to consider flexible working arrangements. Plus, we offer:
+
+Continuous learning: You’ll develop the mindset and skills to navigate whatever comes next.
+
+Success as defined by you: We’ll provide the tools and flexibility, so you can make a meaningful impact, your way.
+
+Transformative leadership: We’ll give you the insights, coaching and confidence to be the leader the world needs.
+
+Diverse and inclusive culture: You’ll be embraced for who you are and empowered to use your voice to help others find theirs.
+
+Company Description
+
+EY is building a better working world by creating new value for clients, people, society and the planet, while building trust in capital markets.
+
+Enabled by data, AI and advanced technology, EY teams help clients shape the future with confidence and develop answers for the most pressing issues of today and tomorrow.
+
+EY teams work across a full spectrum of services in assurance, consulting, tax, strategy and transactions. Fueled by sector insights, a globally connected, multi-disciplinary network and diverse ecosystem partners, EY teams can provide services in more than 150 countries and territories.
+
+All in to shape the future with confidence.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Professional Services
+  
+
+Referrals increase your chances of interviewing at EY by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+Associate / Senior Associate - Cloud & Platform Engineer, Technology Strategy & Transformation
+Associate / Senior Associate - Cloud & Platform Engineer, Technology Strategy & Transformation
+EY
+Singapore, Singapore
+1 day ago
+Information Technology - DevOps Engineer
+Information Technology - DevOps Engineer
+Singapore Airlines
+Singapore, Singapore
+1 week ago
+Cloud Engineer
+Cloud Engineer
+Tesla Consulting Group
+Singapore
+4 months ago
+DevSecOps Engineer
+DevSecOps Engineer
+Capgemini Engineering
+Singapore
+2 months ago
+Cloud Engineer, Associate/Senior Associate, Technology Consulting
+Cloud Engineer, Associate/Senior Associate, Technology Consulting
+EY
+Singapore, Singapore
+1 day ago
+Site Reliability Engineer, Security
+Site Reliability Engineer, Security
+Apple
+Singapore, Singapore
+2 weeks ago
+Show more jobs like this 
+People also viewed
+DevOps Engineer
+DevOps Engineer
+
+Sedha Consulting
+
+Singapore, Singapore
+2 weeks ago
+Senior DevSecOps Engineer
+Senior DevSecOps Engineer
+
+Eames Consulting
+
+Singapore, Singapore
+1 day ago
+Cloud Engineer
+Cloud Engineer
+
+Synechron
+
+Singapore, Singapore
+2 weeks ago
+DevSecOPs Engineer
+DevSecOPs Engineer
+
+Manpower Singapore
+
+Singapore River, Central Singapore Community Development Council, Singapore
+SGD 6,000 - SGD 8,000
+6 days ago
+Forward Deployed Engineer - Infrastructure
+Forward Deployed Engineer - Infrastructure
+
+Thought Machine
+
+Singapore, Singapore
+2 weeks ago
+Automation and DevSecOps Engineer 1
+Automation and DevSecOps Engineer 1
+
+NETS
+
+Singapore, Singapore
+3 weeks ago
+AWS & DevSecOps Engineer
+AWS & DevSecOps Engineer
+
+Randstad Singapore
+
+Singapore River, Central Singapore Community Development Council, Singapore
+17 hours ago
+Senior Platform Engineer
+Senior Platform Engineer
+
+Razer
+
+Singapore
+1 week ago
+Senior Platform Engineer (Cloud & DevOps)
+Senior Platform Engineer (Cloud & DevOps)
+
+Kerry Consulting
+
+Singapore, Singapore
+3 days ago
+Foundation Engineering, SDLC & Runtime, Gitlab Software Engineer, Associate, Singapore
+Foundation Engineering, SDLC & Runtime, Gitlab Software Engineer, Associate, Singapore
+
+Goldman Sachs
+
+Singapore, Singapore
+6 days ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at EY
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.

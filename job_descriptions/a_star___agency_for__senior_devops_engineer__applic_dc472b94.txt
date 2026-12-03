@@ -1,0 +1,212 @@
+Title: Senior DevOps Engineer (Application Modernization & Operations), BII
+Company: A*STAR - Agency for Science, Technology and Research
+Location: Singapore, Singapore
+URL: https://sg.linkedin.com/jobs/view/senior-devops-engineer-application-modernization-operations-bii-at-a-star-agency-for-science-technology-and-research-4400952155
+Posted: 2026-12-04
+Deadline: N/A
+Reason: The role aligns perfectly with the candidate's extensive experience in DevOps, CI/CD, and configuration management, and it is located in a target country (Singapore) with no restrictive language or US-based requirements.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Senior DevOps Engineer (Application Modernization & Operations), BII
+A*STAR - Agency for Science, Technology and Research  Singapore, Singapore
+16 hours ago  60 applicants
+  
+
+See who A*STAR - Agency for Science, Technology and Research has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Job Summary
+
+The Senior DevOps Engineer will support the modernization and long-term operation of BII's scientific and public-facing web applications.
+
+You will work closely with researchers and application developers to containerize, deploy, automate, secure, monitor, and operate scientific applications in modern on-premises and cloud environments. Researchers may continue to develop the scientific application code, while you provide the DevOps expertise needed to make applications production-ready, reliable, secure, and maintainable.
+
+The underlying infrastructure and container platforms are managed by central platform teams, allowing this role to focus primarily on the application and workload layer.
+
+Key Responsibilities
+
+
+Research Application Enablement: Partner with researchers to productionise scientific applications, providing guidance on containerization, dependencies, configuration, security, monitoring, and operational readiness.
+Containerization & Deployment: Build and maintain Docker/OCI images and application-level Kubernetes/OpenShift configurations, including Services, Routes/Ingress, ConfigMaps, Secrets, and persistent storage.
+CI/CD Automation: Develop and maintain Git-based CI/CD pipelines for automated build, testing, security scanning, and deployment.
+Application Operations: Support production applications through deployment, monitoring, troubleshooting, patching, upgrades, and service recovery.
+Security & Monitoring: Manage application-level vulnerabilities, dependencies, logging, health checks, metrics, and alerting using tools such as Prometheus and Grafana.
+Incident Support: Troubleshoot application issues and coordinate with researchers and central platform, infrastructure, network, and cybersecurity teams when required.
+Documentation: Maintain deployment procedures, operational runbooks, configuration records, and technical documentation for supported applications.
+
+
+Job Requirements
+
+
+Strong hands-on experience with Docker/OCI containers and containerized application deployment.
+Experience deploying and operating workloads on Kubernetes, OpenShift, or OKD. Deep cluster administration is not required.
+Strong proficiency in Python and Bash, with the ability to understand and troubleshoot applications written in languages such as Perl, Java, R, or C/C++.
+Experience with Git and CI/CD tools such as GitLab CI or GitHub Actions.
+Experience supporting production web applications, including deployment, monitoring, troubleshooting, patching, and incident recovery.
+Familiarity with application monitoring and observability tools such as Prometheus, Grafana, and centralized logging.
+Good understanding of application security, dependency management, vulnerability remediation, and secrets management.
+Strong communication and problem-solving skills, with the ability to work effectively with researchers and technical teams.
+Bachelor's degree in Computer Science, Information Technology, Software Engineering, or a related field, or equivalent relevant experience.
+Advantageous: Familiarity with bioinformatics, scientific computing, research data workflows, or scientific web applications.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Research Services
+  
+
+Referrals increase your chances of interviewing at A*STAR - Agency for Science, Technology and Research by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+Senior Site Reliability Engineer
+Senior Site Reliability Engineer
+Apple
+Singapore, Singapore
+4 months ago
+Information Technology - DevOps Engineer
+Information Technology - DevOps Engineer
+Singapore Airlines
+Singapore, Singapore
+1 week ago
+Site Reliability Engineer
+Site Reliability Engineer
+Apple
+Singapore, Singapore
+6 months ago
+Platform Engineer
+Platform Engineer
+Julius Baer
+Singapore, Singapore
+3 days ago
+Senior Platform Engineer
+Senior Platform Engineer
+Julius Baer
+Singapore, Singapore
+1 week ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+StarHub
+Singapore, Singapore
+1 week ago
+Show more jobs like this 
+People also viewed
+DevOps Engineer
+DevOps Engineer
+
+BIOTRONIK
+
+Singapore, Singapore
+4 months ago
+Senior Platform Engineer (Multi-Cloud, DevSecOps)
+Senior Platform Engineer (Multi-Cloud, DevSecOps)
+
+Thoughtworks
+
+Singapore, Singapore
+3 days ago
+Senior Platform Infrastructure Engineer, NEA
+Senior Platform Infrastructure Engineer, NEA
+
+GovTech Singapore
+
+Singapore, Singapore
+2 weeks ago
+Senior Site Reliability (DevOps) Engineer
+Senior Site Reliability (DevOps) Engineer
+
+Rakuten Asia Pte Ltd
+
+Singapore
+10 hours ago
+IT Operations Engineer- Data
+IT Operations Engineer- Data
+
+Shell
+
+Singapore, Singapore
+12 hours ago
+Platform Engineer | SRE, DevOps, AWS, CI/CD
+Platform Engineer | SRE, DevOps, AWS, CI/CD
+
+Reolink
+
+Singapore
+18 hours ago
+DevOps Engineer
+DevOps Engineer
+
+stakefish
+
+Singapore
+$130,000 - $180,000
+2 months ago
+Cloud Site Reliability Engineer (SRE)
+Cloud Site Reliability Engineer (SRE)
+
+Singapore Pools
+
+Singapore, Singapore
+3 weeks ago
+[LTA-ITCD] LEAD / PRINCIPAL / SENIOR CLOUD / DEVOPS ENGINEER
+[LTA-ITCD] LEAD / PRINCIPAL / SENIOR CLOUD / DEVOPS ENGINEER
+
+Land Transport Authority (LTA) Singapore
+
+Singapore, Singapore
+2 weeks ago
+VP, DevOps Technical Engineer (Server & Platform)
+VP, DevOps Technical Engineer (Server & Platform)
+
+UOB
+
+Singapore, Singapore
+2 weeks ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at A*STAR - Agency for Science, Technology and Research
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
