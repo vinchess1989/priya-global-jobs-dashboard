@@ -1,9 +1,9 @@
 {
   "pid": 41868,
   "started_at": "2026-12-03T01:12:49+02:00",
-  "heartbeat_at": "2026-12-03T02:02:17+02:00",
+  "heartbeat_at": "2026-12-03T02:06:38+02:00",
   "phase": "reviewing",
-  "detail": "ITSM Governance Specialist",
-  "last_scrape_ok_at": "2026-12-03T02:01:17+02:00",
+  "detail": "Finance UAT Test Lead",
+  "last_scrape_ok_at": "2026-12-03T02:04:56+02:00",
   "last_error": null
 }
