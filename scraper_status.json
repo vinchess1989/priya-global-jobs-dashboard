@@ -1,10 +1,10 @@
 {
   "pid": 74852,
   "started_at": "2026-12-04T01:13:25+02:00",
-  "heartbeat_at": "2026-12-04T01:25:53+02:00",
+  "heartbeat_at": "2026-12-04T01:28:09+02:00",
   "phase": "reviewing",
-  "detail": "DevOps Engineer",
-  "last_scrape_ok_at": "2026-12-04T01:24:59+02:00",
+  "detail": "Manager, Regional CoE (Core Banking System Rollout)",
+  "last_scrape_ok_at": "2026-12-04T01:27:16+02:00",
   "last_error": {
     "at": "2026-12-04T01:15:26+02:00",
     "message": "jobbank_ca_devops_engineer: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=DevOps+Engineer&sort=D\", waiting until \"load\"\n"
