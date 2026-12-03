@@ -1,0 +1,215 @@
+Title: SAS AML DevOps Engineer
+Company: Reverside
+Location: Midrand, South Africa
+URL: https://www.pnet.co.za/jobs--SAS-AML-DevOps-Engineer-Midrand-Reverside--4316332-inline.html
+Posted: 2026-12-03
+Deadline: N/A
+Reason: The role aligns perfectly with the candidate's extensive experience in DevOps, CI/CD, configuration management, and regulated environments, and is located in South Africa, which is one of the target countries.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+Find a job
+Recruiters
+Sign in
+Never miss an opportunity. We’ll find jobs that fit
+Get Started
+Find Jobs
+SAS AML DevOps Engineer
+Reverside
+Midrand
+Published: 1 day ago
+I'm interested
+Save
+SAS AML DevOps Engineer
+Reverside
+I'm interested
+Overview
+
+
+Job Description
+
+Reverside is an established it services provider focusing on delivering high-quality software development, it resourcing, digital transformation, and systems support solutions. We are always looking for skilled professionals to join our growing team and contribute to innovative technology projects across various industries.
+
+
+ 
+
+
+We are seeking a highly skilled DevOps Engineer with a strong focus on the SAS Anti-Money Laundering (AML) solution.
+
+
+ 
+
+
+The role is responsible for enabling platform reliability, automating deployments, and supporting application layers to ensure seamless financial crime detection operations. You will work closely with engineering, security, and vendor teams to maintain a secure, scalable, and highly available AML platform.
+
+
+ 
+
+
+Key Responsibilities:
+
+
+Design, implement, and manage CI/CD pipelines for SAS AML and supporting applications
+
+Support configuration, optimisation, and enablement of the SAS AML platform
+
+Collaborate with internal teams and external vendors (e.g., SAS, Binary) to integrate and stabilise systems
+
+Automate infrastructure provisioning and environment setup using Infrastructure as Code (IaC) tools
+
+Manage hybrid cloud and on-premise environments hosting AML workloads
+
+Monitor system performance, availability, and health using enterprise monitoring tools
+
+Ensure compliance with regulatory, security, and financial governance standards
+
+Troubleshoot production incidents, perform root cause analysis, and implement preventative solutions
+
+Manage releases, patches, and upgrades for the SAS AML platform
+
+Implement DevSecOps practices including vulnerability scanning and secure configurations
+
+Maintain operational documentation, runbooks, and SOPs 
+
+
+Required Skills & Qualifications:
+
+
+Bachelor’s degree in Computer Science, Engineering, or equivalent experience
+
+3–7+ years’ experience in DevOps, SRE, or Platform Engineering roles
+
+Experience in financial services, mobile money, or regulated environments
+
+Strong CI/CD experience (Jenkins, GitLab, Azure DevOps)
+
+Linux/Unix system administration experience
+
+Experience with SAS platforms (SAS AML or SAS Viya preferred)
+
+Containerisation: Docker and Kubernetes
+
+Scripting: Bash, Python, or PowerShell
+
+Infrastructure as Code: Terraform, Ansible, ARM templates
+
+Monitoring tools: Splunk, Grafana, Prometheus, or similar
+
+Strong understanding of networking, APIs, and enterprise integration patterns Preferred
+
+
+Skills:
+
+
+Experience with mobile financial services platforms
+
+Knowledge of AML, fraud detection, or financial crime systems
+
+Experience supporting SAS solutions in production environments
+
+Exposure to microservices and event-driven architectures
+
+Cloud certifications (Azure, AWS, GCP)
+
+Experience with Oracle, PostgreSQL, or SAS data environment Key Competencies
+
+Strong problem-solving and analytical thinking
+
+Ability to work under pressure in mission-critical environments
+
+Strong stakeholder management and collaboration skills
+
+High attention to detail and commitment to reliability and security
+
+Continuous improvement and automation-first mindset
+
+
+
+
+Requirements
+SAS AML, CI/CD, Docker,Kubernetes, Python, Azure DevOps
+Posted By
+I'm interested
+Reverside
+6 Jobs
+Company Profile
+These jobs were popular with other job seekers
+Technical Pre-Sales Engineer – Software Development & Biometric Solutions
+Carlysle Talent Search - Centurion
+Midrand
+just now
+Software Engineer
+Gijima Holdings
+Midrand
+just now
+Software Engineer
+Falcorp Resourcing
+Midrand
+just now
+Advanced Operations Engineer (AWS & DevOps) (Contract) - Gauteng/Hybrid - ISB7502822
+iSanqa
+Midrand
+just now
+Pre-Sales Engineer - Enterprise Software
+Humankind Group
+Midrand
+just now
+Cybersecurity Engineer
+Network Contracting Solutions
+Midrand
+just now
+System Engineer - Fortinet
+Asie Personnel
+Midrand
+just now
+Cyber Security Engineer
+Network IT
+Midrand
+just now
+IT Data Architect
+Goldenrule
+just now
+Intermediate DevOps Engineer
+Network IT
+Johannesburg North
+just now
+
+Get hired.
+Find success.
+
+Get started
+Pnet
+About us
+Privacy policy
+Disclaimer
+Terms and conditions
+PAIA
+Jobseekers
+Career advice
+Blog
+Recruiters
+Post job ads
+Contact us – recruiters
+Products and Services
+Download
+App Store
+Google Play
+Pnet © 2026
+We use cookies
+
+We transmit personal data to third-party providers who help us to improve our web services. In this context, we also create and enrich usage profiles (e.g., on the basis of cookie IDs), which may also be transferred outside the Republic of South Africa and outside the EU and EEA.
+
+For this and to be able to use certain services for the purposes listed below, we require your consent. By clicking "Accept all", you agree to these (revocable at any time). This also includes your consent to the transmission of certain personal data to third countries, including the USA*, in accordance with Section 72 (1) (b) POPIA. You can change your settings or refuse data processing under "Settings or reject". You can change your selection at any time under "Privacy Statement" at the bottom of the page.
+
+Storing and/or retrieving information on a device
+Cookies, device identifiers or other information may be stored on or retrieved from your device for the processing purposes shown to you.
+Personalised ads and content, ad and content measurement, audience insights and product development
+Ads and content can be personalised based on a profile. More data can be added to better personalise ads and content. The performance of ads and content can be measured. Insights about audiences who have viewed the ads and content can be extracted. Data can be used to build or improve user experience, systems and software.
+Display third-party content (social networks, videos)
+Content from social networks and embedded content from third-party providers can be displayed.
+Settings or reject
+Accept All
+You can also exercise your right to object to data processing based on legitimate interests under “Privacy Statement”.
+Privacy Statement

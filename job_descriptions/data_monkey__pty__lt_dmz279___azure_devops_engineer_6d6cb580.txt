@@ -1,0 +1,146 @@
+Title: DMZ279 - Azure DevOps Engineer
+Company: Data Monkey (PTY) LTD
+Location: Cape Town, South Africa
+URL: https://www.pnet.co.za/jobs--DMZ279-Azure-DevOps-Engineer-Cape-Town-Data-Monkey-PTY-LTD--4316262-inline.html
+Posted: 2026-12-03
+Deadline: N/A
+Reason: The role aligns perfectly with the candidate's expertise in CI/CD, release automation, and configuration management, and is located in South Africa, which is one of the target countries.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+Find a job
+Recruiters
+Sign in
+Never miss an opportunity. We’ll find jobs that fit
+Get Started
+Find Jobs
+DMZ279 - Azure DevOps Engineer
+Data Monkey (PTY) LTD
+Cape Town
+Fixed Term
+Full Time
+Published: 1 day ago
+EE/AA, Non EE/AA
+I'm interested
+Save
+DMZ279 - Azure DevOps Engineer
+Data Monkey (PTY) LTD
+I'm interested
+Job Summary
+
+Our client is seeking an Azure DevOps Engineer to design, build and maintain CI/CD pipelines and support deployments for C# .NET applications running on Kubernetes. The role will use Azure DevOps, GitHub, Helm and Docker to improve release automation and platform operations. The environment is primarily on premises. Exposure to Azure and/or AWS is required
+
+Responsibilities
+Design, build and maintain CI/CD pipelines using Azure DevOps and GitHub.
+Deploy, manage and troubleshoot applications running on Kubernetes using Helm charts.
+Support and optimise Docker container workloads.
+Configure and manage Kubernetes networking, Ingress Controllers and traffic routing.
+Implement monitoring, alerting and observability solutions using OpenTelemetry, ClickStack and Grafana.
+Integrate security and code-quality controls, including SonarQube and Rapid7, into CI/CD pipelines.
+Collaborate with development teams to improve deployment, release and operational processes.
+
+Troubleshoot and resolve production, deployment and platform-related issues.
+
+Competencies
+Strong analytical thinking and problem-solving skills.
+Clear communication and effective collaboration with development and operations teams.
+A practical, hands-on approach to troubleshooting platform and production issues.
+Ownership of delivery quality, release processes and operational improvements.
+Attention to security and code-quality controls throughout the delivery lifecycle.
+Technical Skills
+Between 5 and 10 years of relevant experience in DevOps, platform engineering or a related discipline, including hands-on work with CI/CD pipelines and production deployments.
+Strong hands-on experience with Kubernetes, Helm charts, Docker, Azure DevOps and GitHub.
+Practical experience designing, building and maintaining CI/CD pipelines, applying release automation and established delivery practices.
+Experience deploying, managing and troubleshooting containerised C#/.NET applications on Kubernetes using Helm.
+Good understanding of Kubernetes networking, Ingress Controllers and traffic management.
+Experience implementing monitoring, alerting and observability solutions using OpenTelemetry, ClickStack and Grafana.
+Experience integrating security and code-quality controls, including SonarQube and Rapid7, into CI/CD pipelines.
+Working knowledge of SQL Server and PostgreSQL.
+Exposure to Azure and/or AWS cloud environments, with familiarity with primarily on-premises infrastructure.
+Strong troubleshooting and problem-solving skills, including the ability to resolve production and platform-related issues.
+General Information
+I'm interested
+Data Monkey (PTY) LTD
+HR Services, Recruitment & Selection • 11-50 Employees
+Company Profile
+These jobs were popular with other job seekers
+Senior Data/ Analytics Engineer (iOCO0209)
+iOCO
+Cape Town
+just now
+Data Science & AI Enablement Executive
+CyberPro Consulting
+Cape Town
+just now
+Azure DevOps Engineer - Cape Town
+Watershed Consulting
+Cape Town
+just now
+SENIOR FULL STACK ENGINEER - CAPE TOWN - UP TO R1.6M PER ANNUM
+E-Merge IT Recruitment
+Cape Town
+just now
+Software Engineer (TypeScript, React, Node.js & SQL) (Contract) (CPT Onsite)
+Datafin IT Recruitment
+Cape Town
+just now
+Full Stack AI Engineer (TypeScript, Node.js, React, AWS, AI) (Contract) (Remote)
+Datafin IT Recruitment
+Cape Town
+just now
+Senior Data Engineer| Contract
+IQbusiness
+Cape Town
+just now
+Product Engineer (Full Stack) (Python/Node & React) (CPT Hybrid)
+Datafin IT Recruitment
+Cape Town
+just now
+Software Developer (SQL / TypeScript / Claude Code)
+Parvana
+Cape Town
+just now
+Senior Data Engineer
+Parvana
+Cape Town
+just now
+
+Get hired.
+Find success.
+
+Get started
+Pnet
+About us
+Privacy policy
+Disclaimer
+Terms and conditions
+PAIA
+Jobseekers
+Career advice
+Blog
+Recruiters
+Post job ads
+Contact us – recruiters
+Products and Services
+Download
+App Store
+Google Play
+Pnet © 2026
+We use cookies
+
+We transmit personal data to third-party providers who help us to improve our web services. In this context, we also create and enrich usage profiles (e.g., on the basis of cookie IDs), which may also be transferred outside the Republic of South Africa and outside the EU and EEA.
+
+For this and to be able to use certain services for the purposes listed below, we require your consent. By clicking "Accept all", you agree to these (revocable at any time). This also includes your consent to the transmission of certain personal data to third countries, including the USA*, in accordance with Section 72 (1) (b) POPIA. You can change your settings or refuse data processing under "Settings or reject". You can change your selection at any time under "Privacy Statement" at the bottom of the page.
+
+Storing and/or retrieving information on a device
+Cookies, device identifiers or other information may be stored on or retrieved from your device for the processing purposes shown to you.
+Personalised ads and content, ad and content measurement, audience insights and product development
+Ads and content can be personalised based on a profile. More data can be added to better personalise ads and content. The performance of ads and content can be measured. Insights about audiences who have viewed the ads and content can be extracted. Data can be used to build or improve user experience, systems and software.
+Display third-party content (social networks, videos)
+Content from social networks and embedded content from third-party providers can be displayed.
+Settings or reject
+Accept All
+You can also exercise your right to object to data processing based on legitimate interests under “Privacy Statement”.
+Privacy Statement
