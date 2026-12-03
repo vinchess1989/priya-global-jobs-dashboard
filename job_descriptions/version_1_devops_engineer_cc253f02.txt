@@ -1,0 +1,322 @@
+Title: DevOps Engineer
+Company: Version 1
+Location: Dublin, County Dublin, Ireland
+URL: https://ie.linkedin.com/jobs/view/devops-engineer-at-version-1-4495728942
+Posted: 2026-12-04
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive experience in CI/CD pipeline development, Azure DevOps, and release management, and it is located in an eligible country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+DevOps Engineer
+Version 1  Dublin, County Dublin, Ireland
+23 minutes ago   Be among the first 25 applicants
+  
+
+See who Version 1 has hired for this role
+
+Apply
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Company Description
+
+Version 1 has celebrated 30 years in business and continues to be trusted by global brands to deliver technology and transformation solutions that drive customer success. Our deep expertise enables our customers to navigate the rapidly evolving technology landscape. We foster strong partnerships with global technology leaders including Anthropic, Microsoft, AWS, Oracle, Red Hat, OutSystems, and Snowflake, ensuring that our customers are provided with the highest quality solutions and services.
+
+We're an award-winning employer, reflecting how our employees are at the very heart of what we do:
+
+
+Leading AWS, Microsoft and Oracle partner, and Anthropic Preferred Services Partner
+4,000+ strong, €450/£400m revenue business
+15+ years as a Great Place to Work in Ireland & the UK
+Best Workplace for Women in the UK, Ireland and India by Great Place to Work
+Best Workplace for Wellbeing in the UK by Great Place to Work
+Best Workplaces Building a Culture of Innovation by All in India by Great Place to Work
+
+
+We're a core values-driven company. We hire people who share our values, and we reward those who display and foster them. It's deeply embedded within our DNA. Invest in us, and we'll invest in you.
+
+Job Description
+
+We are seeking a DevOps Engineer to support the development, configuration and maintenance of enterprise Continuous Integration (CI) pipelines using Azure DevOps.
+
+The role will focus on implementing and supporting reusable YAML pipeline templates, integrating security scanning and artefact management tools, and assisting application development teams with onboarding to an established CI Pipeline Framework.
+
+You will work with software developers, DevOps engineers and security teams to support consistent build, testing, security scanning, packaging and deployment preparation processes.
+
+This opportunity involves hands-on engineering, troubleshooting and developer support within an enterprise technology environment.
+
+Key Responsibilities
+
+Azure DevOps & CI Pipeline Development
+
+
+Develop, configure and maintain Azure DevOps YAML pipelines.
+Create and maintain reusable YAML pipeline templates.
+Support the implementation of standardised CI pipeline capabilities.
+Configure pipelines to support:
+Application builds
+Automated testing
+Security scanning
+Software packaging
+Artefact publishing
+Support application onboarding to the established CI Pipeline Framework.
+Maintain pipeline configurations in accordance with engineering and security standards.
+
+DevSecOps & Software Supply Chain
+
+
+Configure and support Snyk for application security scanning.
+Work with JFrog Artifactory for software package and artefact management.
+Support JFrog Xray for security and dependency scanning.
+Apply DevSecOps principles within CI pipeline configurations.
+Support Software Composition Analysis (SCA) activities.
+Assist with secrets management and secure pipeline configuration.
+Investigate and resolve routine security scanning and dependency issues.
+
+
+Pipeline Troubleshooting & Support
+
+
+Investigate and resolve CI pipeline failures.
+Troubleshoot build, dependency and configuration issues.
+Support resolution of security scanning and artefact publishing problems.
+Assist development teams with pipeline configuration and onboarding challenges.
+Work with engineering teams to maintain reliable CI processes.
+Document recurring issues and their resolutions.
+
+
+Developer Enablement & Collaboration
+
+
+Support application development teams adopting the CI Pipeline Framework.
+Deliver technical demonstrations explaining pipeline functionality and onboarding processes.
+Develop practical onboarding documentation and technical guidance.
+Assist developers with reusable YAML templates and pipeline configuration.
+Collaborate with software engineering, security and DevOps teams.
+Contribute to improvements in CI pipeline documentation and developer support processes.
+
+
+Qualifications
+
+Essential Skills & Experience
+
+Azure DevOps & CI/CD
+
+
+Hands-on experience working with Azure DevOps Server.
+Experience developing and configuring YAML-based CI pipelines.
+Experience creating or maintaining reusable YAML pipeline templates.
+Understanding of CI pipeline frameworks and application onboarding processes.
+Experience configuring build, testing, scanning, packaging and artefact publishing stages.
+Experience troubleshooting CI pipeline and build issues.
+
+
+DevSecOps & Security Tooling
+
+
+Understanding of DevSecOps principles.
+Experience or practical knowledge of security scanning tools, particularly Snyk.
+Understanding of Software Composition Analysis (SCA).
+Knowledge of secrets management within CI pipelines.
+Experience or practical knowledge of software package and artefact management.
+Familiarity with JFrog Artifactory and JFrog Xray.
+
+
+Developer Support & Engineering Practices
+
+
+Experience supporting application development teams.
+Experience assisting developers with CI pipeline onboarding and configuration.
+Ability to investigate and resolve pipeline, dependency and build issues.
+Experience producing technical documentation or onboarding guidance.
+Ability to communicate technical concepts to developers and other technical stakeholders.
+Understanding of established engineering, security and governance processes.
+Fluency in English.
+
+
+Additional Information
+
+Why Version 1? 
+
+ At Version 1, we believe in providing our employees with a comprehensive benefits package that prioritises their wellbeing, professional growth, and financial stability. 
+
+
+Share in our success with our Quarterly Performance-Related Profit Share Scheme, where employees collectively benefit from a share of our company's profits 
+Strong Career Progression & mentorship coaching through our Strength in Balance & Leadership schemes with a dedicated quarterly Pathways Career Development programme 
+Flexible/remote working, Version 1 is tremendously understanding of life events and people’s individual circumstances and offer flexibility to help achieve a healthy work life balance 
+Financial Wellbeing initiatives including; Pension, Private Healthcare Cover, Life Assurance, Financial advice and an Employee Discount scheme 
+Employee Wellbeing schemes including Gym Discounts, Bike to Work, Fitness classes, Mindfulness Workshops, Employee Assistance Programme and much more. Generous holiday allowance, enhanced maternity/paternity leave, marriage/civil partnership leave and special leave policies 
+Educational assistance, incentivised certifications, and accreditations, including AWS, Microsoft, Oracle, and Red Hat 
+Reward schemes including Version 1’s Annual Excellence Awards & ‘Call-Out’ platform. 
+Environment, Social and Community First initiatives allow you to get involved in local fundraising and development opportunities as part of fostering our diversity, inclusion and belonging schemes. 
+
+
+And many more exciting benefits… drop us a note to find out more.    
+
+Version 1 is an equal opportunities employer. 
+
+We are committed to building a diverse, inclusive and respectful workplace where everyone feels valued and able to thrive. We welcome applications from people of all backgrounds, identities and lived experiences, and we value the different perspectives people bring including those shaped by disability and neurodiversity. 
+
+We want every candidate to have a positive and accessible recruitment experience. If you need reasonable adjustments at any stage of the process, please contact your recruiter Kunal.gouri@version1.com at Version 1. We will consider all requests carefully, respectfully and confidentially.
+
+Video links: https://www.youtube.com/watch?v=F_d3ELTH5zo
+
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+IT Services and IT Consulting
+  
+
+Referrals increase your chances of interviewing at Version 1 by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+DevOps Engineer
+DevOps Engineer
+Susquehanna International Group
+Dublin, County Dublin, Ireland
+2 weeks ago
+DevOps Engineer - build the platform at a global trading firm
+DevOps Engineer - build the platform at a global trading firm
+Saragossa
+Dublin, County Dublin, Ireland
+3 weeks ago
+Site Reliability Engineer
+Site Reliability Engineer
+Apple
+Dublin, County Dublin, Ireland
+4 months ago
+DevOps Engineer
+DevOps Engineer
+Intuition IT Solutions
+Dublin, County Dublin, Ireland
+3 days ago
+Site Reliability Engineer
+Site Reliability Engineer
+Susquehanna International Group
+Dublin, County Dublin, Ireland
+1 week ago
+DevOps Engineer | AI & Pharmaceutical Technology | Dublin | up to €65K
+DevOps Engineer | AI & Pharmaceutical Technology | Dublin | up to €65K
+Ingenio Global
+Dublin, County Dublin, Ireland
+2 days ago
+Show more jobs like this 
+People also viewed
+Site Reliability Engineer
+Site Reliability Engineer
+
+DOCOsoft
+
+Dublin, County Dublin, Ireland
+2 months ago
+Senior DevOps Engineer
+Senior DevOps Engineer
+
+Ripple
+
+Dublin, County Dublin, Ireland
+1 week ago
+Senior DevOps Engineer (Azure)
+Senior DevOps Engineer (Azure)
+
+Poppulo
+
+Dublin, County Dublin, Ireland
+1 week ago
+Software Engineer - Cloud SRE
+Software Engineer - Cloud SRE
+
+eBay
+
+Dublin, County Dublin, Ireland
+1 week ago
+Senior Devops Engineer
+Senior Devops Engineer
+
+Fruition Group Ireland
+
+Dublin, County Dublin, Ireland
+2 days ago
+Senior Cloud Engineer
+Senior Cloud Engineer
+
+Optum
+
+Dublin, County Dublin, Ireland
+1 month ago
+Senior Cloud Engineer,
+Senior Cloud Engineer,
+
+Optum
+
+Dublin, County Dublin, Ireland
+2 days ago
+Site Reliability Engineer III
+Site Reliability Engineer III
+
+RELX
+
+Dublin, County Dublin, Ireland
+2 months ago
+Site Reliability Engineer
+Site Reliability Engineer
+
+F5
+
+Dublin, County Dublin, Ireland
+6 days ago
+Systems Engineer, European Sovereign Cloud
+Systems Engineer, European Sovereign Cloud
+
+Amazon Web Services (AWS)
+
+Dublin, County Dublin, Ireland
+7 hours ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+Sign in to see who you already know at Version 1
+Sign in with Email
+
+or
+
+New to LinkedIn? Join now
+
+By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement, Privacy Policy, and Cookie Policy.
