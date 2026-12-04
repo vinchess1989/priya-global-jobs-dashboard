@@ -35987,5 +35987,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": "job_descriptions/rmb___rand_merchant__product_operations_manager_58fc7dd0.txt",
     "deletion_reason": "Deadline (2026-12-02) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Systems Analyst",
+    "company": "FNB South Africa",
+    "location": "Johannesburg, Gauteng, South Africa",
+    "url": "https://za.linkedin.com/jobs/view/systems-analyst-at-fnb-south-africa-4495715013",
+    "visited": "yes",
+    "matches_requirements": "maybe",
+    "reason": "The role focuses on requirements analysis and documentation which aligns with her background, but it is a Systems Analyst position rather than a dedicated Release/CM/DevOps role, and it requires visa sponsorship for South Africa.",
+    "id": "06f31840",
+    "source": "linkedin_za_requirements_engineer",
+    "added_at": "2026-12-04T02:09:23+02:00",
+    "posted_date": "2026-12-04",
+    "deadline": "2026-11-12",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-11-12) passed by more than 2 days and unreviewed"
   }
 ]
