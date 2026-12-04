@@ -1,0 +1,258 @@
+Title: Test Automation Engineer
+Company: Covalen
+Location: Galway, County Galway, Ireland
+URL: https://ie.linkedin.com/jobs/view/test-automation-engineer-at-covalen-4493671566
+Posted: 2026-11-28
+Deadline: N/A
+Reason: The role aligns with the candidate's expertise in CI/CD, quality engineering, and test automation, and it is located in Ireland, which is a target country.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Test Automation Engineer
+Covalen  Galway, County Galway, Ireland
+1 week ago  167 applicants
+  
+
+See who Covalen has hired for this role
+
+Apply
+Save
+
+Test Automation Engineer
+
+Galway, Ireland
+
+
+
+
+Role Overview:
+
+You will design, build and own the automated testing capability underpinning releases for a B2B SaaS platform serving enterprise clients.
+
+This is a hands-on engineering role. You will be responsible for replacing manual test execution with reliable, maintainable automation integrated into CI/CD pipelines, and for raising the overall quality engineering standard of the team.
+
+We are looking for someone with strong hands-on experience designing and building test automation frameworks from the ground up, as well as solid UI automation experience.
+
+
+
+
+Key Responsibilities:
+
+Automation design and development
+
+Design, build and maintain automated test frameworks covering functional, regression, API and end-to-end scenarios.
+Develop and maintain automated test suites for web applications, REST APIs and platform integrations.
+Identify existing manual test cases suitable for automation, prioritise them by risk and effort, and systematically convert them.
+Build and manage the test data, environments and fixtures needed to run suites reliably and repeatably.
+
+CI/CD and quality engineering
+
+Integrate automated test execution into CI/CD pipelines so that quality feedback is delivered on every build.
+Define and maintain quality gates, coverage targets and release criteria alongside engineering leads.
+Monitor suite health, investigate and eliminate flaky tests, and keep execution times within acceptable limits.
+Report on quality metrics — coverage, pass rates, defect escape rates — and use them to drive improvement.
+
+Quality assurance and collaboration
+
+Work with developers, DevOps and product stakeholders to define acceptance criteria and testable requirements from the outset.
+Perform exploratory and risk-based testing where automation is not appropriate, and carry out root-cause analysis on escaped defects.
+Support non-functional testing, including performance, load and security-related validation.
+Mentor colleagues in automation practice and promote quality ownership across the wider team.
+Evaluate and adopt new tooling, including AI-assisted testing approaches, where it demonstrably improves coverage or reduces effort.
+
+
+
+
+Education:
+
+A technology, engineering or computer science related bachelor’s degree, or equivalent demonstrable experience.
+
+Mandatory Candidate Requirements:
+
+3+ years’ experience in test automation within a commercial software or B2B SaaS environment.
+Strong programming ability in at least one of Python, Java, C# or JavaScript/TypeScript, with the capability to build and maintain a framework rather than only write scripts.
+Hands-on experience with modern UI automation tooling such as Playwright, Selenium or Cypress.
+Demonstrable experience automating API and integration testing (for example REST Assured, Postman/Newman, pytest or equivalent).
+Experience integrating automated tests into CI/CD pipelines, ideally Azure DevOps, and working with source control and branching workflows.
+Solid grounding in test design: risk-based prioritisation, coverage analysis, and knowing what should and should not be automated.
+Experience working in an Agile development environment.
+Native proficiency in spoken and written English, with the ability to communicate clearly with both technical and non-technical stakeholders.
+
+Desirable but not Mandatory:
+
+Performance and load testing experience (JMeter, k6, Locust or similar).
+Working knowledge of Azure cloud services, containerisation and infrastructure-as-code.
+SQL and database testing experience.
+Experience with AI-assisted test generation, maintenance or triage tooling.
+Security testing awareness (for example OWASP fundamentals).
+ISTQB or equivalent certification.
+
+
+
+
+What about you?
+
+This is the most important part. The role suits an engineer who takes genuine ownership of quality, is curious about why defects occur rather than just that they did, and who wants to build something durable rather than patch what exists.
+
+You will be joining a collaborative and highly regarded team where engineering standards are taken seriously, so we are looking for people who understand what it takes to sustain that.
+
+
+
+
+#CovalenLinkedIn
+
+#LI-JS5
+
+Show more 
+Seniority level
+Associate
+Employment type
+Full-time
+Industries
+Outsourcing and Offshoring Consulting and Software Development
+  
+
+Referrals increase your chances of interviewing at Covalen by 2x
+
+See who you know
+Get notified when a new job is posted.
+Set alert
+Similar jobs
+Software Developer – Quality & Test Automation
+Software Developer – Quality & Test Automation
+Cisco
+Galway, County Galway, Ireland
+1 week ago
+QA – SW Engineering (Systems)
+QA – SW Engineering (Systems)
+Hewlett Packard Enterprise
+Galway, County Galway, Ireland
+2 weeks ago
+Senior Software Quality Engineer
+Senior Software Quality Engineer
+Fidelity Investments
+Galway, County Galway, Ireland
+2 weeks ago
+Senior QA Engineer - Software Engineering
+Senior QA Engineer - Software Engineering
+Hewlett Packard Enterprise
+Galway, County Galway, Ireland
+2 weeks ago
+Principal Test Automation Engineer (Robotics & Test Systems) - Surgical
+Principal Test Automation Engineer (Robotics & Test Systems) - Surgical
+Medtronic
+Galway, County Galway, Ireland
+3 weeks ago
+Software Quality Engineer (QE)
+Software Quality Engineer (QE)
+Harvey Nash
+Galway, County Galway, Ireland
+1 week ago
+Show more jobs like this 
+People also viewed
+NPD & Quality Engineer II (Parkmore Galway)
+NPD & Quality Engineer II (Parkmore Galway)
+
+Integer Holdings Corporation
+
+Galway, County Galway, Ireland
+1 week ago
+Software Engineer - Engineering Operations
+Software Engineer - Engineering Operations
+
+Camunda
+
+County Galway, Ireland
+2 weeks ago
+2027 Graduate Automation Engineer
+2027 Graduate Automation Engineer
+
+NeoDyne
+
+Galway, County Galway, Ireland
+2 weeks ago
+DevOps Engineer - Machine Learning
+DevOps Engineer - Machine Learning
+
+Arm
+
+Galway, County Galway, Ireland
+4 days ago
+Senior Software Engineer
+Senior Software Engineer
+
+Fidelity Investments
+
+Galway, County Galway, Ireland
+3 weeks ago
+Calibration Engineer
+Calibration Engineer
+
+STERIS
+
+Galway, County Galway, Ireland
+2 weeks ago
+Software Engineer
+Software Engineer
+
+Genesys
+
+Aille, County Galway, Ireland
+1 month ago
+Quality Engineer
+Quality Engineer
+
+Life Science Recruitment
+
+Galway Metropolitan Area
+1 week ago
+Platform Engineer
+Platform Engineer
+
+Cisco
+
+Galway, County Galway, Ireland
+1 week ago
+Senior Systems Engineer - ACM
+Senior Systems Engineer - ACM
+
+Medtronic
+
+Galway, County Galway, Ireland
+4 days ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
