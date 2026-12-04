@@ -1,0 +1,226 @@
+Title: DevOps Engineer, People Engineering
+Company: Apple
+Location: Cork, County Cork, Ireland
+URL: https://ie.linkedin.com/jobs/view/devops-engineer-people-engineering-at-apple-4497391036
+Posted: 2026-12-05
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive experience in DevOps, CI/CD pipeline ownership, and infrastructure automation, and it is located in an eligible country (Ireland) with no mention of restricted citizenship or security clearance requirements.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+DevOps Engineer, People Engineering
+Apple  Cork, County Cork, Ireland
+19 hours ago  77 applicants
+  
+
+See who Apple has hired for this role
+
+Apply 
+Save
+Summary
+IS&T EMEIA brings together all IS&T functions across Europe, the Middle East, India, and Africa including Business Intelligence, Corporate and Customer Systems, Employee Experience and Productivity, Infrastructure Services, and Retail. The team partners with global leadership to deliver key programs at a regional level, navigating the unique complexity and scale of one of Apple's most diverse operating regions. IS&T EMEIA also leads Apple's IS&T Accessibility Center of Excellence, helping teams across Apple ensure that websites, internal systems, and services work for everyone.
+
+You'd join People Engineering, a small, global team that ships quickly while building for the long term. We craft durable, reliable systems and high-quality, user-centric experiences — bringing AI and system interoperability together to make every interaction intuitive, seamless, and genuinely useful.
+
+Description
+As a DevOps Engineer on the People Engineering team, you'll build, operate, and secure the infrastructure and delivery pipelines behind more than a hundred applications and services that Apple's employees use every day. These include web applications with Python and PHP back ends and internal Model Context Protocol (MCP) servers that connect Apple's tools and data to AI systems. You'll work across infrastructure as code, CI/CD, containers and orchestration, enterprise networking, and security, on both public cloud and self-hosted Linux servers.
+
+You will own services, pipelines, and infrastructure areas end to end, including problems that aren't well defined, and work independently on most of what you take on. You'll lead the technical design for your area and bring in senior engineers when a change reaches across many services or carries high risk, such as cluster upgrades, network or security changes, and database failover. Operational ownership is a big part of the role: monitoring service health, responding to incidents, and keeping services available for the people who depend on them. You'll work closely with software engineers and business partners in a small, globally distributed team where your work is visible from day one.
+
+Responsibilities
+
+Build and maintain CI/CD pipelines that automate testing, builds, and deployments across the team's applications and services
+Provision and manage infrastructure on public cloud and self-hosted Linux servers with infrastructure as code (e.g., Ansible, Pulumi), keeping environments repeatable and version-controlled
+Package, deploy, and operate containerized workloads on Docker and Kubernetes, including Helm charts, GitOps tooling such as ArgoCD, and safe cluster maintenance (node patching and drains, etcd health, workload rollouts)
+Deploy and operate internal MCP servers and the services that expose Apple's tools and data to AI systems
+Administer MySQL and other data stores, including replication, backup and restore, version upgrades, and failover
+Configure load balancing, proxies, firewalls and ACLs, DNS, and virtual IPs for the team's services, including single sign-on in front of web applications
+Manage secrets, TLS certificates and their lifecycle, mutual TLS, and certificate-based SSH access
+Run vulnerability and patch management across the server fleet and application dependencies
+Set up and maintain monitoring, logging, alerting, and tracing (e.g., Grafana, Splunk) so services stay observable and meet their availability targets
+Take part in the on-call rotation: triage alerts, restore service quickly, find root causes, and follow through on post-incident fixes
+Test backup, restore, and disaster-recovery procedures on a regular schedule
+Write automation in Python and Bash to remove manual work and keep environments consistent
+Work with software engineers to make applications easier to build, deploy, and operate
+
+
+Minimum Qualifications
+
+Experience in DevOps, site reliability, or systems engineering
+Strong Linux administration experience (building, securing, and running servers and virtual machines on internal or cloud infrastructure), with infrastructure as code (e.g., Pulumi, Terraform, Ansible) for multi-environment, version-controlled deployments
+Building and maintaining CI/CD pipelines (e.g., Jenkins, GitLab CI, GitHub Actions)
+Independently owning infrastructure, pipelines, or services through design, rollout, and production operation, including monitoring, alert triage, on-call, and root-cause analysis, with solid grounding in system and data security (secrets, TLS and certificate management, access control)
+
+
+Preferred Qualifications
+
+Experience running containerized workloads on Docker and Kubernetes, including Helm, GitOps tooling (e.g., ArgoCD), and cluster maintenance
+Experience running services on a public cloud platform and/or self-hosted virtualization (e.g., VMware)
+Experience administering MySQL and other data stores (e.g., Redis, Elasticsearch, OpenSearch), including replication, backup and restore, upgrades, and failover
+Experience with enterprise networking (load balancing, proxies, firewalls, DNS) and authentication (OIDC, single sign-on)
+Experience with HashiCorp Vault or similar secrets management, mutual TLS, and vulnerability and patch management, and with defending against AI-enabled attack vectors
+Deploying or operating AI services or MCP servers
+
+
+At Apple, we believe accessibility is a fundamental human right. You’ll find that idea reflected in everything here — in our culture, our benefits and our digital tools. By welcoming as many perspectives as possible, we help you build a career where you feel like you belong.
+
+Learn about accessibility in Apple’s workplace
+
+Role Number: 200695156-1418
+
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Computers and Electronics Manufacturing
+  
+
+Referrals increase your chances of interviewing at Apple by 2x
+
+See who you know
+
+Get notified about new DevOps Engineer jobs in Cork, County Cork, Ireland.
+
+Sign in to create job alert
+Similar jobs
+Site Reliability Engineer
+Site Reliability Engineer
+Apple
+Cork, County Cork, Ireland
+1 month ago
+DevOps Engineer, Radar Engineering
+DevOps Engineer, Radar Engineering
+Apple
+Cork, County Cork, Ireland
+1 month ago
+DevSecOps Engineer
+DevSecOps Engineer
+McKesson
+Cork, County Cork, Ireland
+2 weeks ago
+DevOps Engineer
+DevOps Engineer
+The Citco Group Limited
+Cork, County Cork, Ireland
+3 days ago
+Site Reliability Engineer
+Site Reliability Engineer
+McAfee
+Cork, County Cork, Ireland
+1 week ago
+Dev Ops Engineer
+Dev Ops Engineer
+Acuity
+Cork, County Cork, Ireland
+2 days ago
+Show more jobs like this 
+People also viewed
+Full Stack Engineer, Employee Engagement Engineering
+Full Stack Engineer, Employee Engagement Engineering
+
+Apple
+
+Cork, County Cork, Ireland
+1 month ago
+Sr. SRE Engineer
+Sr. SRE Engineer
+
+McKesson
+
+Cork, County Cork, Ireland
+2 weeks ago
+Site Reliability Engineer
+Site Reliability Engineer
+
+Acuity
+
+Cork, County Cork, Ireland
+1 day ago
+ML Engineer
+ML Engineer
+
+Apple
+
+Cork, County Cork, Ireland
+3 weeks ago
+Performance Engineer, Radar Engineering
+Performance Engineer, Radar Engineering
+
+Apple
+
+Cork, County Cork, Ireland
+1 month ago
+Software Automation Engineer, Localisation & Release Engineering
+Software Automation Engineer, Localisation & Release Engineering
+
+Apple
+
+Cork, County Cork, Ireland
+6 months ago
+Senior Full Stack Engineer, Employee Engagement Engineering
+Senior Full Stack Engineer, Employee Engagement Engineering
+
+Apple
+
+Cork, County Cork, Ireland
+2 months ago
+Apple Pay eCommerce Technical Specialist
+Apple Pay eCommerce Technical Specialist
+
+Apple
+
+Cork, County Cork, Ireland
+2 months ago
+Network Engineer, Core Network Services Operations
+Network Engineer, Core Network Services Operations
+
+Apple
+
+Cork, County Cork, Ireland
+2 months ago
+Employee Relations Business Partner
+Employee Relations Business Partner
+
+Apple
+
+Cork, County Cork, Ireland
+3 weeks ago
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
