@@ -36327,5 +36327,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-12-03) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Senior Semantics and Language Specialist",
+    "company": "Hays Recruitment",
+    "location": "Canberra, Australia",
+    "url": "https://au.jora.com/job/Language-Specialist-b4e6043c1ce6c722f44cbfd55296a10d",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires Australian citizenship and a Baseline security clearance, which the candidate does not possess.",
+    "id": "ba8bdac9",
+    "source": "jora_au_documentation_specialist",
+    "added_at": "2026-12-05T01:55:56+02:00",
+    "posted_date": "8h ago",
+    "deadline": "2026-06-30",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-06-30) passed by more than 2 days and unreviewed"
   }
 ]
