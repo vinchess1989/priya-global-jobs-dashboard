@@ -1,9 +1,9 @@
 {
   "pid": 37208,
   "started_at": "2026-12-05T01:13:36+02:00",
-  "heartbeat_at": "2026-12-05T01:47:28+02:00",
+  "heartbeat_at": "2026-12-05T01:51:12+02:00",
   "phase": "reviewing",
-  "detail": "Client Delivery Manager",
-  "last_scrape_ok_at": "2026-12-05T01:46:13+02:00",
+  "detail": "Business Documentation Coordinator",
+  "last_scrape_ok_at": "2026-12-05T01:50:07+02:00",
   "last_error": null
 }
