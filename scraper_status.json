@@ -1,10 +1,10 @@
 {
   "pid": 74852,
   "started_at": "2026-12-04T01:13:25+02:00",
-  "heartbeat_at": "2026-12-04T01:54:47+02:00",
+  "heartbeat_at": "2026-12-04T01:59:40+02:00",
   "phase": "reviewing",
-  "detail": "Quality & Document Control Engineer (1 Year Contract-Extendable)",
-  "last_scrape_ok_at": "2026-12-04T01:51:44+02:00",
+  "detail": "Expert en normes et conformit\u00e9 r\u00e9glementaire",
+  "last_scrape_ok_at": "2026-12-04T01:57:16+02:00",
   "last_error": {
     "at": "2026-12-04T01:15:26+02:00",
     "message": "jobbank_ca_devops_engineer: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=DevOps+Engineer&sort=D\", waiting until \"load\"\n"
