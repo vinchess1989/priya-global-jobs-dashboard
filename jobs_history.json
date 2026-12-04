@@ -60586,5 +60586,27 @@
     "applied": 6,
     "added": 0,
     "deleted": 0
+  },
+  {
+    "timestamp": "2026-12-05T01:35:29",
+    "total": 25307,
+    "yes": 3782,
+    "no": 14349,
+    "maybe": 6530,
+    "pending": 15,
+    "applied": 6,
+    "added": 15,
+    "deleted": 0
+  },
+  {
+    "timestamp": "2026-12-05T01:36:35",
+    "total": 25307,
+    "yes": 3786,
+    "no": 14356,
+    "maybe": 6534,
+    "pending": 0,
+    "applied": 6,
+    "added": 0,
+    "deleted": 0
   }
 ]
