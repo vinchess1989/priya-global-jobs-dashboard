@@ -1,0 +1,378 @@
+Title: Senior Technical Writer
+Company: Netcore
+Location: Mumbai, Maharashtra, India
+URL: https://in.linkedin.com/jobs/view/senior-technical-writer-at-netcore-4497521791
+Posted: 2026-12-05
+Deadline: N/A
+Reason: The role is a strong match for her technical writing and documentation experience, located in India, and does not violate any hard rejection criteria.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Senior Technical Writer
+Netcore  Mumbai, Maharashtra, India
+8 hours ago  37 applicants
+  
+
+See who Netcore has hired for this role
+
+Apply
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+
+Direct message the job poster from Netcore
+
+Trishna B.
+Trishna B.
+
+About Us
+
+Netcore.ai is a leading AI-powered B2B SaaS Customer Experience and Marketing Technology platform, helping 6,500+ brands across 20+ countries deliver personalized customer experiences at scale. Our engineering teams build highly scalable, cloud-native products that process billions of customer interactions every day.
+
+
+
+
+Position Overview
+
+We are looking for a Senior Technical Content Writer to own product documentation for our Customer Engagement (CE) and Product Experience (PX) platforms. You will write the user guides, API and SDK reference, release notes and in-product copy that marketers and developers at our client brands rely on every day. You will be the senior writer on the three-person Product Documentation Team, owning documentation end to end for the product areas assigned to you: from the engineering walkthrough, to the published page, to the numbers that tell us whether anyone read it.
+
+The job has two readers who want opposite things. A marketer wants the shortest path to a live campaign, in plain language. A developer wants an exact API reference with nothing glossed over. You will write for both, often about the same feature in the same week.
+
+This is a senior individual contributor role. You will mentor newer writers and review their drafts, but you will not have direct reports. You work daily with product managers, engineering leads, designers and customer success.
+
+
+
+
+Key Responsibilities
+
+1. Product documentation ownership
+
+o Own user documentation for your product areas end to end, from the engineering walkthrough to the published page.
+
+o Work from a PRD, a Jira scope and a conversation rather than a finished spec, and ask the questions the spec left out.
+
+o Keep documentation current as features change: review, rewrite and retire pages, not only add them.
+
+o Update screenshots and produce how-to videos where they help a user more than text does.
+
+2. API and developer documentation
+
+o Create and maintain API reference and SDK integration guides on the developer portal, working closely with engineering.
+
+o Work from the OpenAPI spec, make the calls yourself in Postman or curl, and flag where documented behaviour and actual behaviour disagree.
+
+o Document version migration paths, including the gaps customers hit when moving between API versions.
+
+3. Release notes and product communication
+
+o Write weekly release notes and changelog entries in our house style: capability-led and benefit-first. We describe what a customer can now do, never what used to be broken.
+
+o Contribute to newsletters and other product communications so that updates reach users, CSMs and support.
+
+o Support product marketing with technical accuracy on product blogs and enablement content.
+
+4. Product content inside the UI
+
+o Draft and review microcopy, empty states, error messages and onboarding text with designers in Figma, before the screen ships rather than after.
+
+5. Documentation quality and benchmarking
+
+o Benchmark our documentation against competing martech platforms and act on what the comparison shows.
+
+o Gather feedback from onboarding, support and customer success, and close the loop on it.
+
+o Structure content so that Docbot, our internal AI documentation assistant, can retrieve and answer from it, and fix the pages behind the questions it answers badly.
+
+6. Adoption and measurement
+
+o Track page views, search terms that return nothing, and support ticket volume on your product areas.
+
+o Bring that data to product reviews and use it to decide what to write next.
+
+7. Craft and mentoring
+
+o Keep the style guide current and review your peers' drafts honestly.
+
+o Help newer writers improve. You are not their manager. You are the standard they work to.
+
+
+
+
+Qualifications
+
+• Bachelor's degree in a relevant field such as English, technical writing, communications, computer science or engineering.
+
+• 3 to 5 years writing documentation for software products, preferably B2B SaaS. We care more about what you have shipped than the number.
+
+• Both audiences, proven. End-user documentation for non-technical users and developer-facing API or SDK content. If you have done only one, tell us how you would approach the other.
+
+• Technical enough to verify, not just transcribe. You can read an OpenAPI spec, make the request
+
+yourself, and tell when the documentation and the product disagree. Comfortable with JSON,
+
+authentication flows and webhooks.
+
+• Docs-as-code. Git, Markdown, review through pull requests, and a documentation platform or
+
+static site generator you have used in production.
+
+• You write plainly. Short sentences, concrete nouns, no filler. You cut your own word count. A
+
+marketer should finish your page knowing exactly what to click next.
+
+• You work from messy input. A half-finished PRD, a Slack thread and twenty minutes with an engineer is a normal brief here.
+
+• You take editorial feedback directly and give it the same way. Reviewing a colleague's draft
+
+honestly is part of this job.
+
+• A portfolio we can read. Published documentation, or samples you are free to share.
+
+
+
+
+Good to Have
+
+• Martech, CRM, CDP or marketing automation experience. You already know what a segment, a journey and a campaign are, so you will be useful in week one rather than month three.
+
+• Documentation for mobile SDKs: iOS, Android, React Native or Flutter.
+
+• UX writing or content design experience, including working inside Figma with designers.
+
+• Hands-on with AI-assisted documentation, such as structuring content for retrieval or correcting an assistant's answers.
+
+• Information architecture work: restructuring a documentation set, not only adding pages to someone else's structure.
+
+• Experience producing how-to videos or other visual documentation.
+
+• Experience documenting for multiple regions or locales
+
+
+
+
+Why Join Us?
+
+Build products used by 6,500+ global brands.
+Solve engineering challenges at scale using modern technologies.
+Work with cloud-native architectures, distributed systems, AI-powered development tools, and a high-performing engineering team.
+Thrive in a culture of ownership, innovation, and continuous learning.
+
+
+
+
+Global Recognitions
+
+Leader in Commerce Search and Product Discovery in The Forrester Wave 2023
+The only Forrester-rated global vendor in Product Discovery, Cross Channel Marketing Hubs and Email.
+Leader in Marketing Platforms in G2’s Winter 2024 Grid
+Top 20 global Google Cloud Partner
+Appraised at Level 3 of ISACA’s CMMI® by Equalitas Certifications Limited
+Great Place to Work® for six consecutive years in India
+
+
+
+
+Know More About Us
+
+Agentic Marketing Platform: Co-Marketer
+Our Growth Story: *The Proficorn Playbook – How Netcore Built a $100M+ ARR Business Without VC Funding*
+Life at Netcore: Explore our culture, and employee experiences
+Blogs
+Customer Success Stories
+Product & Tech Documentation
+Be a Proficorn: Watch/listen to our podcast of Netcore’s leaders in conversation with industry experts
+
+
+
+
+~ Netcore is an equal opportunity employer.
+
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Technology, Information and Internet
+  
+
+Referrals increase your chances of interviewing at Netcore by 2x
+
+See who you know
+
+Get notified about new Senior Technical Writer jobs in Mumbai, Maharashtra, India.
+
+Sign in to create job alert
+Jobs
+Principal Technical Writer jobs
+Senior Technical Writer
+Similar jobs
+Senior Technical Writer
+Senior Technical Writer
+MongoDB
+Mumbai, Maharashtra, India
+1 week ago
+Technical Writer
+Technical Writer
+Liebherr Group
+Navi Mumbai, Maharashtra, India
+1 week ago
+Technical Writer
+Technical Writer
+Tata Consultancy Services
+Mumbai, Maharashtra, India
+2 weeks ago
+Technical Writer
+Technical Writer
+OMP
+Mumbai Metropolitan Region
+2 weeks ago
+Job Title: Technical writer
+Job Title: Technical writer
+Qloron Pvt Ltd
+Mumbai Metropolitan Region
+2 months ago
+Analyst—Information Developer / Technical Writer
+Analyst—Information Developer / Technical Writer
+Nasdaq
+Mumbai Metropolitan Region
+4 days ago
+Show more jobs like this 
+People also viewed
+Document Controller
+Document Controller
+
+Pall Corporation
+
+Navi Mumbai, Maharashtra, India
+1 week ago
+Instructional Designer
+Instructional Designer
+
+Teradata
+
+Navi Mumbai, Maharashtra, India
+6 days ago
+Strategy Lead, India
+Strategy Lead, India
+
+Apple
+
+Mumbai, Maharashtra, India
+4 weeks ago
+Technical content Writer-Data
+Technical content Writer-Data
+
+OnPoint Insights
+
+Borivali, Maharashtra, India
+2 weeks ago
+Manager
+Manager
+
+PwC India
+
+Mumbai, Maharashtra, India
+1 week ago
+PepsiCo
+PepsiCo
+
+Space Food Club
+
+Mumbai, Maharashtra, India
+4 months ago
+Content Design Specialist
+Content Design Specialist
+
+IDFC FIRST Bank
+
+Thane, Maharashtra, India
+2 weeks ago
+Document Controller
+Document Controller
+
+Larsen & Toubro
+
+Mumbai Metropolitan Region
+1 week ago
+Senior Scientific Writer
+Senior Scientific Writer
+
+Galderma
+
+Mumbai, Maharashtra, India
+6 days ago
+Product Associate - Technical Content Writer
+Product Associate - Technical Content Writer
+
+LogiNext
+
+Mumbai, Maharashtra, India
+5 months ago
+Similar Searches
+Principal Technical Writer jobs
+122 open jobs
+Lead Technical Writer jobs
+583 open jobs
+Staff Technical Writer jobs
+127 open jobs
+Senior Technical Editor jobs
+574 open jobs
+Contract Technical Writer jobs
+1,281 open jobs
+Senior Information Architect jobs
+55 open jobs
+Senior Information Developer jobs
+176 open jobs
+Information Developer jobs
+52,946 open jobs
+Documentation Manager jobs
+2,067 open jobs
+Technical Writer jobs
+4,402 open jobs
+Senior Content Developer jobs
+720 open jobs
+Consulting Editor jobs
+32 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app

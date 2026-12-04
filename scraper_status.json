@@ -1,12 +1,9 @@
 {
-  "pid": 74852,
-  "started_at": "2026-12-04T01:13:25+02:00",
-  "heartbeat_at": "2026-12-04T02:26:10+02:00",
-  "phase": "run_finished",
-  "detail": "105 lower-yield targets and 0 jobs left for the next run",
-  "last_scrape_ok_at": "2026-12-04T02:24:35+02:00",
-  "last_error": {
-    "at": "2026-12-04T01:15:26+02:00",
-    "message": "jobbank_ca_devops_engineer: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=DevOps+Engineer&sort=D\", waiting until \"load\"\n"
-  }
+  "pid": 37208,
+  "started_at": "2026-12-05T01:13:36+02:00",
+  "heartbeat_at": "2026-12-05T01:17:18+02:00",
+  "phase": "reviewing",
+  "detail": "DevOps Engineer",
+  "last_scrape_ok_at": "2026-12-05T01:16:22+02:00",
+  "last_error": null
 }

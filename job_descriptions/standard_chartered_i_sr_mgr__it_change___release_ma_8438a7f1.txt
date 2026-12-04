@@ -1,0 +1,368 @@
+Title: Sr Mgr, IT Change & Release Manager - F&T
+Company: Standard Chartered India
+Location: Chennai, Tamil Nadu, India
+URL: https://in.linkedin.com/jobs/view/sr-mgr-it-change-release-manager-f-t-at-standard-chartered-india-4497383900
+Posted: 2026-12-05
+Deadline: N/A
+Reason: The role perfectly aligns with her extensive experience in release management, CI/CD, and governance within a regulated environment, and it is located in India, one of her target countries.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+Sr Mgr, IT Change & Release Manager - F&T
+Standard Chartered India  Chennai, Tamil Nadu, India
+17 hours ago  86 applicants
+  
+
+See who Standard Chartered India has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+Job Summary
+
+The Scrum Master, Change & Release Manager is a key enabling role responsible for creating a healthy Agile delivery environment and coordinating safe, predictable releases into production. The role facilitates Scrum ceremonies, coaches teams and Product Owners, removes impediments, manages delivery dependencies, and maintains transparent plans and metrics. It owns release cadence, readiness, change implementation planning and cross-functional coordination, ensuring that releases meet Technology Delivery Assurance, ITSM, software delivery lifecycle, risk and control requirements. Working closely with Product Owners, Engineering Leads, architects, testing, SRE, operations, security, vendors and business stakeholders, the role drives continuous improvement and reliable delivery of customer and business value.
+
+Key Responsibilities
+
+Strategy
+
+
+Partner with Product Owners and Engineering Leads to translate the prioritised book of work into integrated sprint, dependency and release plans across multiple teams.
+Establish an effective release strategy, cadence and governance model aligned with Agile delivery, ITSM, DevOps, technology standards and business priorities.
+
+
+Business
+
+
+Own and coordinate product delivery and releases involving multiple squads, applications, interfaces and third parties.
+Facilitate sprint planning, daily stand-ups, backlog refinement, sprint reviews and retrospectives, ensuring clear goals, sustainable commitments and transparent progress.
+Prepare clear stakeholder communications covering scope, milestones, dependencies, risks, decisions, release schedules and changes to implementation plans.
+
+
+Processes
+
+
+Maintain high-quality backlogs and delivery records in Azure DevOps or Jira, including the mapping of epics, features, stories, dependencies and releases.
+Coordinate end-to-end release readiness, including test completion and sign-offs, release work items, change records, implementation and rollback plans, run books, approvals, production cutover, post-deployment validation and closure.
+Measure and publish delivery and release performance, identify bottlenecks, and drive simplification, automation and continuous improvement across the path to production.
+
+
+People & Talent
+
+
+Act as a true leader who serves, coach and facilitator, helping teams adopt Agile values, improve self-management, resolve conflict and build a culture of trust, inclusion and accountability.
+Coach Product Owners and team members in backlog management, work decomposition, estimation, dependency management, feedback and outcome-focused ways of working.
+
+
+Risk Management
+
+
+Identify, assess, track and escalate delivery, change and release risks, issues, assumptions and dependencies, ensuring clear owners, mitigations and closure criteria.
+Protect production stability by challenging incomplete scope, inadequate testing, unresolved defects, missing approvals, scheduling conflicts and weak rollback or recovery arrangements.
+
+
+Governance
+
+
+Ensure releases comply with Change Delivery Standards, Technology Delivery Assurance, ITSM, software delivery lifecycle, security, resilience and operational readiness requirements.
+Lead or support release readiness reviews, CAB submissions and presentations, run-plan walkthroughs, production cutover calls, post-implementation reviews and lessons learnt.
+Maintain accurate release schedules, governance materials, decision logs, evidence packs and management reporting.
+Work with teams to ensure artefacts and approvals are complete, traceable and retained in the approved systems of record.
+
+
+Regulatory & Business Conduct
+
+
+Display exemplary conduct and live by the Group’s Values and Code of Conduct.
+Take personal responsibility for embedding the highest standards of ethics, including regulatory and business conduct, across Standard Chartered Bank. This includes understanding and ensuring compliance with, in letter and spirit, all applicable laws, regulations, guidelines and the Group Code of Conduct.
+Effectively and collaboratively identify, escalate, mitigate and resolve risk, conduct and compliance matters.
+
+
+Key stakeholders
+
+
+Product Owners, Engineering Leads, Delivery Leads, architects, developers, testers and business change teams
+SRE, production support, infrastructure, security, risk, control, service management and Change Advisory Board stakeholders
+External vendors, implementation partners and dependent upstream and downstream teams
+
+
+Other Responsibilities
+
+
+Embed the Bank’s values and ways of working, support audit and assurance requests, contribute to Agile and release-management communities of practice, and undertake other responsibilities reasonably aligned to the role.
+
+
+Skills And Experience
+
+Role Responsibilities / Skillsets
+
+
+Facilitate Agile ceremonies across one or more squads, maintain delivery rhythm, and coach teams in Scrum values, empirical planning, self-management and continuous improvement.
+Partner with Product Owners to maintain prioritised, refined and outcome-focused backlogs with clear acceptance criteria, dependencies, capacity assumptions and release alignment.
+Remove impediments, coordinate cross-team and third-party dependencies, and escalate structural blockers with clear business impact and recommended actions.
+Own integrated release plans and calendars, defining scope, milestones, environments, deployment sequence, responsibilities, dependencies and contingency arrangements.
+Lead release readiness reviews and ensure testing, defect disposition, non-functional requirements, operational readiness, security, risk, control and business approvals are complete before deployment.
+Create and govern change records, release work items, implementation and rollback plans, run books, CAB materials, release notes, stakeholder communications and evidence packs.
+Coordinate production cutover, pipeline approvals, validation, early-life support, incident triage, post-implementation review and formal closure.
+Maintain reliable records and dashboards in Azure DevOps or Jira, ServiceNow and Confluence, using delivery and release metrics to identify trends and improve predictability and quality.
+Drive improvement of the path to production through standardisation, automation, reusable templates, learning from retrospectives and post-implementation reviews, and adoption of DevOps practices.
+Apply sound judgement in balancing delivery speed, customer value, operational resilience, compliance and production stability.
+
+
+Priority Skills
+
+
+Release management
+Agile Software Development
+Change Enablement and IT Service Management
+Software Development Lifecycle and Application Lifecycle Management
+DevOps, CI/CD and Pipeline Governance
+Delivery Analytics, Reporting and Dashboarding
+
+
+Qualifications
+
+
+Typically 8–10+ years of experience in software delivery, technology change, release management or related roles, including substantial experience as a Scrum Master or Agile delivery lead.
+Proven experience coordinating complex enterprise releases across multiple applications, squads, environments, interfaces and vendors in a regulated organisation.
+Strong practical understanding of Scrum, Agile, SDLC, ITIL change enablement, release management, DevOps, CI/CD, testing, operational readiness and production support.
+Hands-on proficiency with Azure DevOps or Jira, ServiceNow, Confluence and delivery or release reporting tools; experience with pipeline management is preferred.
+Strong facilitation, stakeholder engagement, negotiation, conflict resolution, written communication and executive reporting skills.
+Demonstrated ability to understand technical dependencies, create detailed implementation plans, manage risk and controls, and make evidence-based decisions under time pressure.
+A collaborative, action-oriented and customer-focused individual who creates clarity, builds trust and encourages teams to learn and improve.
+Banking or financial-services experience and exposure to large-scale enterprise platforms are advantageous.
+
+
+Education
+
+
+Bachelor’s degree in Computer Science, Engineering, Information Technology, Business, or an equivalent discipline
+
+
+Training
+
+
+Formal training in Scrum or Agile delivery, change enablement, release management, IT service management and project delivery
+
+
+Certifications
+
+
+Certified ScrumMaster or Professional Scrum Master certification is preferred. ITIL Foundation and PMP, PRINCE2 or SAFe certification are advantageous.
+
+
+languages
+
+
+English
+
+
+About Standard Chartered
+
+We're a global bank connecting clients to our differentiated network, offering growth opportunities in the world's most dynamic markets. Our strategy, which combines cross-border capabilities and leading wealth management expertise, helps us deliver our purpose - to drive commerce and prosperity through our unique diversity.
+
+Over our 170-year history, and across a unique geographical footprint connecting Asia, Africa and the Middle East to each other and the world, we've built a bank like no other, with diverse capabilities and partnerships that set us apart.
+
+What We Offer
+
+
+Being part of an inclusive and values driven organisation, one that embraces and celebrates our unique diversity, across our teams, business functions, and geographies.
+In line with our Fair Pay Charter, we offer a competitive salary and benefits to support your mental, physical, financial and social wellbeing.
+Core bank funding for retirement savings, medical and life insurance, with flexible and voluntary benefits available in some locations.
+Time-off including annual leave, parental/maternity (20 weeks), sabbatical (12 months maximum) and volunteering leave (3 days), along with minimum global standards for annual and public holiday, which is combined to 30 days minimum.
+Flexible working options based around home and office locations, with flexible working patterns.
+Proactive wellbeing support through Unmind, a market-leading digital wellbeing platform, development courses for resilience and other human skills, global employee assistance programme, sick leave, mental health first-aiders and self-help toolkits.
+A continuous learning culture to support your growth, with opportunities to reskill and upskill and access to physical, virtual, and digital learning.
+
+
+Visit our careers website to learn more about us: www.sc.com/careers.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Banking
+  
+
+Referrals increase your chances of interviewing at Standard Chartered India by 2x
+
+See who you know
+
+Get notified about new Senior Information Technology Manager jobs in Chennai, Tamil Nadu, India.
+
+Sign in to create job alert
+Jobs
+Senior Technology Manager jobs
+Sr Mgr, IT Change & Release Manager - F&T
+Similar jobs
+Technology Services Lead
+Technology Services Lead
+WPP
+Chennai, Tamil Nadu, India
+2 weeks ago
+Group Lead - ITO Applications
+Group Lead - ITO Applications
+Nordex Group
+Chennai, Tamil Nadu, India
+1 month ago
+Senior Manager
+Senior Manager
+Bank of America
+Chennai, Tamil Nadu, India
+6 days ago
+Transition Manager
+Transition Manager
+Hexaware Technologies
+Chennai, Tamil Nadu, India
+1 week ago
+Senior Delivery Lead - Technology - GBS IND
+Senior Delivery Lead - Technology - GBS IND
+Bank of America
+Chennai, Tamil Nadu, India
+1 week ago
+Senior Project Manager
+Senior Project Manager
+DHL
+Chennai, Tamil Nadu, India
+3 weeks ago
+Show more jobs like this 
+People also viewed
+Senior Manager, macOS Endpoint Engineering & Support
+Senior Manager, macOS Endpoint Engineering & Support
+
+Pfizer
+
+Chennai, Tamil Nadu, India
+6 hours ago
+Manager - Tech Consulting - FS - CNS - TC - TECHNOLOGY STRATEGY & TRANSFORMATION - Chennai
+Manager - Tech Consulting - FS - CNS - TC - TECHNOLOGY STRATEGY & TRANSFORMATION - Chennai
+
+EY
+
+Chennai, Tamil Nadu, India
+2 weeks ago
+Operations Manager 7
+Operations Manager 7
+
+U.S. Bank
+
+Chennai, Tamil Nadu, India
+1 week ago
+Manager
+Manager
+
+PwC India
+
+Chennai, Tamil Nadu, India
+1 week ago
+Group Manager
+Group Manager
+
+Concentrix
+
+Chennai, Tamil Nadu, India
+1 week ago
+Consulting Senior Manager
+Consulting Senior Manager
+
+Cognizant
+
+Chennai, Tamil Nadu, India
+2 weeks ago
+Sr Service Delivery-M221I07
+Sr Service Delivery-M221I07
+
+Matthews International
+
+Greater Chennai Area
+2 weeks ago
+Technical Program manager
+Technical Program manager
+
+Larsen & Toubro
+
+Chennai, Tamil Nadu, India
+1 month ago
+Associate Director, Process Management Insights & Adoption
+Associate Director, Process Management Insights & Adoption
+
+Standard Chartered India
+
+Chennai, Tamil Nadu, India
+1 month ago
+Director IT, Service Now
+Director IT, Service Now
+
+Axiom
+
+Chennai, Tamil Nadu, India
+2 days ago
+Similar Searches
+Senior Technology Manager jobs
+392 open jobs
+Director of Information Technology jobs
+89 open jobs
+Director Network Engineering jobs
+163 open jobs
+Senior Manager Sap jobs
+119 open jobs
+Information Technology Manager jobs
+4,151 open jobs
+Head of Information Technology jobs
+349 open jobs
+Desktop Manager jobs
+709 open jobs
+Information Technology Operations Manager jobs
+41 open jobs
+Senior Network Manager jobs
+160 open jobs
+Application Support Manager jobs
+729 open jobs
+Information Security Architect jobs
+456 open jobs
+Head of Infrastructure jobs
+713 open jobs
+Show more 
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app

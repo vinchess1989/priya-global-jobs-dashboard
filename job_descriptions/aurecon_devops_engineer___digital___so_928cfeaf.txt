@@ -1,0 +1,256 @@
+Title: DevOps Engineer - Digital / Solution Development
+Company: Aurecon
+Location: Melbourne, Victoria, Australia
+URL: https://au.linkedin.com/jobs/view/devops-engineer-digital-solution-development-at-aurecon-4498528219
+Posted: 2026-12-05
+Deadline: Open until filled
+Reason: The role aligns perfectly with the candidate's extensive experience in CI/CD, release management, and Azure-based DevOps, and it is located in an eligible country (Australia) without any stated restrictions on visa sponsorship.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+LinkedIn respects your privacy
+
+LinkedIn and 3rd parties use essential and non-essential cookies to provide, secure, analyze and improve our Services, and to show you relevant ads (including professional and job ads) on and off LinkedIn. Learn more in our Cookie Policy.
+
+Select Accept to consent or Reject to decline non-essential cookies for this use. You can update your choices at any time in your settings.
+
+Accept Reject
+Skip to main content
+LinkedIn
+Jobs
+Clear text
+Clear text
+Sign in
+Join now
+DevOps Engineer - Digital / Solution Development
+Aurecon  Melbourne, Victoria, Australia
+11 hours ago   Be among the first 25 applicants
+  
+
+See who Aurecon has hired for this role
+
+Apply 
+Save
+Use AI to assess how you fit
+
+Get AI-powered advice on this job and more exclusive features.
+
+Am I a good fit for this job?
+Tailor my resume
+At Aurecon, we are engineering optimists who see the world differently. We ask what is possible and turn ideas into impact. Here, you will bring your expertise to challenges that matter, alongside people who think boldly and are determined to make a difference.
+
+What You Will Do
+
+As a DevOps Engineer in our Digital team based in Melbourne, you will help our software move from commit to production securely and reliably. Working across internal development teams, you will build and improve Azure-based deployment pipelines, support production releases and help modernise our delivery lifecycle, including emerging AI-assisted practices.
+
+
+Build, maintain and troubleshoot GitHub Actions CI/CD pipelines covering build, test, packaging and production deployment.
+Operate Azure PaaS services and AKS environments, deploying containerised microservices with Docker, Helm and Azure Container Registry.
+Maintain Terraform infrastructure as code for secure, repeatable cloud provisioning and platform changes.
+Coordinate releases through Octopus Deploy and improve deployment patterns, rollback and operational automation using PowerShell, Python or Bash.
+Embed security scanning (SAST, DAST and dependency scanning) and monitoring into delivery workflows, and lead learning from incidents.
+Partner with development teams to improve platform reliability and introduce AI-assisted SDLC practices safely.
+
+
+Your Experience And Expertise
+
+
+3+ years of hands-on DevOps, platform or Azure cloud engineering experience, including production releases and support.
+Strong practical Microsoft Azure experience, including Azure PaaS (App Service, Azure Functions, Azure SQL, Storage, Key Vault, API Management) and Azure Kubernetes Service (AKS), with the ability to deliver core DevOps tasks independently.
+Hands-on Kubernetes and Helm deployments, containerisation, and infrastructure as code using Terraform.
+Practical scripting skills in PowerShell, Python or Bash.
+Experience embedding security into CI/CD, including SAST, DAST and dependency scanning, with a DevSecOps mindset.
+Hands-on use of AI coding assistants (such as GitHub Copilot) in day-to-day engineering, with an understanding of their risks.
+
+
+Highly Regarded Qualifications And Experience
+
+
+Building or operating agentic AI workflows in the agentic SDLC, including Model Context Protocol (MCP) integrations.
+Microsoft Certified: DevOps Engineer Expert
+Microsoft Certified: Azure Administrator Associate
+A relevant technical degree, or equivalent practical experience.
+
+
+How We Support Your Growth
+
+Engineering possibilities for your career means having room to shape what comes next. You bring your ambition and commitment to lifelong learning, and we provide the foundation and development to help you turn your aspirations into achievement.
+
+The Aurecon Way guides how we think, act and work together, what we value and how we invest in our people. You will be part of a culture built on clear expectations, optimism and determination, where you can feel safe, included and empowered to speak openly, think boldly and deliver brilliantly.
+
+Who We Are
+
+We are an engineering consultancy with more than 6,000 people across Australia, New Zealand and Asia. We believe the world needs people who can engineer possibilities; people who can create infrastructure that makes life better for people and the planet. That is why we are here - to bring ideas to life, the Aurecon way.
+
+Ready to explore what’s possible?
+
+If this sounds like your next step, we would love to hear from you. We value diverse experiences and welcome applications for flexible working arrangements. For recruitment adjustments, contact WorkplaceAdjustment@aurecongroup.com.
+
+Our hiring decisions are made by people, not AI. We are interested in your thinking and experience, so please ensure your application reflects your authentic perspective.
+Show more 
+Seniority level
+Mid-Senior level
+Employment type
+Full-time
+Industries
+Engineering Services
+  
+
+Referrals increase your chances of interviewing at Aurecon by 2x
+
+See who you know
+
+Get notified about new DevOps Engineer jobs in Melbourne, Victoria, Australia.
+
+Sign in to create job alert
+Jobs
+Graduate Civil Engineer jobs
+DevOps Engineer - Digital / Solution Development
+Similar jobs
+DevOps Engineer - Platform & Product Engineering Consultant
+DevOps Engineer - Platform & Product Engineering Consultant
+Accenture Australia
+Melbourne, Victoria, Australia
+1 month ago
+DevOps Engineer
+DevOps Engineer
+Iron Mountain
+Melbourne, Victoria, Australia
+2 days ago
+Data Platform Engineer
+Data Platform Engineer
+Jetstar Airways
+Melbourne, Victoria, Australia
+4 days ago
+DevOps Engineer
+DevOps Engineer
+Iron Mountain
+Truganina, Victoria, Australia
+2 days ago
+DevSecOps Engineer
+DevSecOps Engineer
+Bupa Australia
+Melbourne, Victoria, Australia
+4 days ago
+DevOps Engineer
+DevOps Engineer
+Pentana Solutions
+Melbourne, Victoria, Australia
+2 days ago
+Show more jobs like this 
+People also viewed
+Platform Engineer
+Platform Engineer
+
+Open Universities Australia
+
+Docklands, Victoria, Australia
+2 weeks ago
+Cloud Engineer
+Cloud Engineer
+
+Origin Energy
+
+Melbourne, Victoria, Australia
+3 weeks ago
+Senior Devops Engineer
+Senior Devops Engineer
+
+Searchability®
+
+Greater Melbourne Area
+A$130,000 - A$160,000
+1 week ago
+Lead Engineer (Cloud & DevOps)
+Lead Engineer (Cloud & DevOps)
+
+LAB3
+
+Melbourne, Victoria, Australia
+2 weeks ago
+Systems Development Engineer
+Systems Development Engineer
+
+Amazon Web Services (AWS)
+
+Melbourne, Victoria, Australia
+2 days ago
+Cloud Engineer
+Cloud Engineer
+
+Capgemini
+
+Melbourne, Victoria, Australia
+4 days ago
+Engineering Manager - Cloud Platform Engineering
+Engineering Manager - Cloud Platform Engineering
+
+Medibank
+
+Melbourne, Victoria, Australia
+1 week ago
+Cloud Engineer Cloud Ops
+Cloud Engineer Cloud Ops
+
+Teradata
+
+Melbourne, Victoria, Australia
+1 week ago
+Platform Engineer
+Platform Engineer
+
+Hays
+
+Melbourne, Victoria, Australia
+3 weeks ago
+Software Engineer, DevOps
+Software Engineer, DevOps
+
+H2O.ai
+
+Melbourne, Victoria, Australia
+2 weeks ago
+Similar Searches
+Graduate Civil Engineer jobs
+876 open jobs
+Graduate Structural Engineer jobs
+965 open jobs
+Project Support Engineer jobs
+976 open jobs
+Engineering Geologist jobs
+146 open jobs
+Undergraduate Engineer jobs
+608 open jobs
+Acoustic Consultant jobs
+18 open jobs
+Principal Electrical Engineer jobs
+165 open jobs
+Coastal Engineer jobs
+460 open jobs
+Principal Structural Engineer jobs
+198 open jobs
+Client Project Manager jobs
+3,597 open jobs
+More searches 
+LinkedIn
+© 2026
+About
+Accessibility
+User Agreement
+Privacy Policy
+Cookie Policy
+Copyright Policy
+Brand Policy
+Guest Controls
+Community Guidelines
+Language
+
+LINKEDIN
+
+Know when new jobs open up
+
+Never miss a job alert with the new LinkedIn app for Windows.
+
+Get the app
