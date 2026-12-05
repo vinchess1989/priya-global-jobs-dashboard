@@ -36361,5 +36361,39 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-12-01) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Senior Solution Specialist | M365",
+    "company": "Datacom",
+    "location": "Auckland, Auckland, New Zealand",
+    "url": "https://nz.linkedin.com/jobs/view/senior-solution-specialist-m365-at-datacom-4492225535",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The job explicitly requires New Zealand Citizenship or Permanent Residency and states that no visa sponsorship is available, which disqualifies the candidate.",
+    "id": "727614c9",
+    "source": "linkedin_nz_documentation_specialist",
+    "added_at": "2026-12-05T02:12:40+02:00",
+    "posted_date": "2 viikkoa sitten",
+    "deadline": "N/A",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Requires US citizenship / no visa sponsorship"
+  },
+  {
+    "title": "Operations Continuous Improvement Specialist",
+    "company": "Foodstuffs South Island",
+    "location": "Christchurch, Canterbury, New Zealand",
+    "url": "https://nz.linkedin.com/jobs/view/operations-continuous-improvement-specialist-at-foodstuffs-south-island-4495735515",
+    "visited": "yes",
+    "matches_requirements": "maybe",
+    "reason": "While the role involves process improvement and documentation, it is focused on supply chain operations rather than the candidate's core background in software release management, CI/CD, or regulated technical quality assurance.",
+    "id": "eb54032f",
+    "source": "linkedin_nz_documentation_specialist",
+    "added_at": "2026-12-05T02:12:40+02:00",
+    "posted_date": "1 p\u00e4iv\u00e4 sitten",
+    "deadline": "2026-10-29",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-10-29) passed by more than 2 days and unreviewed"
   }
 ]
