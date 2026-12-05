@@ -36344,5 +36344,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-06-30) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "Engineering Quality and Safety Compliance Manager",
+    "company": "Rex Airlines",
+    "location": "Sydney, New South Wales, Australia",
+    "url": "https://au.linkedin.com/jobs/view/engineering-quality-and-safety-compliance-manager-at-rex-airlines-4487430514",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires specific aviation industry qualifications (CASR Parts 42, 145, 147) and experience in aircraft maintenance/aviation quality management, which the candidate does not possess.",
+    "id": "3774b503",
+    "source": "linkedin_au_quality_manager",
+    "added_at": "2026-12-05T02:00:18+02:00",
+    "posted_date": "2026-11-14",
+    "deadline": "2026-12-01",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Deadline (2026-12-01) passed by more than 2 days and unreviewed"
   }
 ]
