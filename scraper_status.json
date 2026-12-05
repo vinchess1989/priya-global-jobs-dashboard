@@ -1,9 +1,9 @@
 {
   "pid": 37208,
   "started_at": "2026-12-05T01:13:36+02:00",
-  "heartbeat_at": "2026-12-05T02:24:36+02:00",
+  "heartbeat_at": "2026-12-05T02:26:12+02:00",
   "phase": "reviewing",
-  "detail": "IMMS Systems Design Authority",
-  "last_scrape_ok_at": "2026-12-05T02:23:25+02:00",
+  "detail": "Product Support Advisor",
+  "last_scrape_ok_at": "2026-12-05T02:25:40+02:00",
   "last_error": null
 }
