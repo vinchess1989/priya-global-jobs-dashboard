@@ -36395,5 +36395,22 @@
     "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
     "description_file": null,
     "deletion_reason": "Deadline (2026-10-29) passed by more than 2 days and unreviewed"
+  },
+  {
+    "title": "SC Cleared Business Analyst | \u00a360,000 - \u00a370,000 |",
+    "company": "Opus Recruitment Solutions",
+    "location": "South West, England, United Kingdom",
+    "url": "https://uk.linkedin.com/jobs/view/sc-cleared-business-analyst-%C2%A360-000-%C2%A370-000-at-opus-recruitment-solutions-4497536339",
+    "visited": "yes",
+    "matches_requirements": "no",
+    "reason": "The role requires active SC clearance and explicitly states that no visa sponsorship is available, both of which disqualify the candidate.",
+    "id": "8548fb41",
+    "source": "linkedin_uk_requirements_engineer",
+    "added_at": "2026-12-05T02:18:00+02:00",
+    "posted_date": "2026-12-05",
+    "deadline": "N/A",
+    "eval_model": "gemini-vineeth-bits/gemini-3.1-flash-lite",
+    "description_file": null,
+    "deletion_reason": "Requires US citizenship / no visa sponsorship"
   }
 ]
