@@ -1,0 +1,216 @@
+Title: DevOps and Security Engineer(Cyber)
+Company: Wissen Technology
+Location: Glasgow, Lanarkshire, UK
+URL: https://www.reed.co.uk/jobs/devops-and-security-engineercyber/57651816
+Posted: 2026-12-04
+Deadline: N/A
+Reason: The role aligns with the candidate's extensive experience in DevOps, CI/CD, configuration management, and working within regulated environments, and it is located in the UK.
+
+========================================
+JOB DESCRIPTION:
+========================================
+
+Jobs
+Courses
+Career advice
+Recruiting? Post a job
+Register CV
+Saved jobs
+Sign in
+What
+Where
+Search jobs
+Browse jobs
+Search results
+Home
+Information Technology
+Engineer
+Security Engineer
+Job details
+PromotedNewEarly BirdEasy Apply
+DevOps and Security Engineer(Cyber)
+Yesterday by Wissen Technology
+£40,000 per annum
+Glasgow, Lanarkshire
+Permanent, full-time
+Hybrid
+Skills: 
+Devops, Cyber security
+ + 3 more
+Apply now
+Save
+Full job description
+
+Role type: Full time/Permanent
+
+Experience: 6+ years in infrastructure or DevOps, with at least 3 years in security or data protection tooling
+
+
+
+
+Role summary
+
+Hands-on DevOps engineer in the bank's Cyber Data Protection team. You will engineer, automate and scale the platforms that discover, classify and protect sensitive data across the enterprise, and onboard new data protection tools into the bank's global ecosystem.
+
+Key responsibilities
+
+Engineer and operate data scanning platforms covering file shares, SharePoint/O365, databases and cloud storage.
+
+Rapidly prototype and evaluate new data protection tools, and take the chosen ones through to production.
+
+Integrate tools with the enterprise ecosystem, including AD/LDAP, SIEM, ticketing (ServiceNow) and the CMDB.
+
+Automate deployment, configuration, upgrades and patching of scanning infrastructure.
+
+Build and maintain CI/CD pipelines for tooling and policy deployments.
+
+Monitor scan coverage, performance and failures, and tune the platforms for scale.
+
+Support DLP and classification policy rollout with the Cyber and business teams.
+
+Take part in design and code reviews.
+
+Keep all work aligned with security policy, regulatory requirements and the risk control framework.
+
+Share knowledge across global teams and contribute to monthly status reporting.
+
+
+
+
+Must-have skills
+
+Strong Windows Server and Linux administration in a large enterprise.
+
+Automation using Python and PowerShell.
+
+Configuration management and infrastructure-as-code with Ansible and/or Terraform.
+
+CI/CD and Git, using Jenkins, GitLab or Azure DevOps.
+
+Integrating systems through REST APIs, with working knowledge of AD/LDAP and service accounts.
+
+Understanding of data protection concepts: DLP, data discovery and classification, data at rest versus data in motion.
+
+Operating in a regulated environment, including change management and audit evidence.
+
+
+
+
+Good-to-have skills
+
+Hands-on with one or more data protection platforms: Microsoft Purview, Symantec/Broadcom DLP, BigID, Varonis, Netskope, or a classification tool such as Titus or Boldon James.
+
+SIEM and logging with Splunk or ELK.
+
+Docker and Kubernetes/OpenShift.
+
+Azure or AWS, particularly scanning storage and SaaS.
+
+Prior experience in the cyber function of a bank or other BFSI organisation.
+
+Certifications such as CISSP, Security+, or a vendor certification for any of the platforms above.
+
+Skills
+Cyber securityDevopsbanking domainInfrastructureBanking data protection
+Share
+Hide
+Add skills to your profile and be found by recruiters.
+Create profile
+Similar Jobs
+Project Planner
+2 days ago by Atkins Realis
+Competitive salary
+Glasgow, Lanarkshire
+Permanent, full-time
+See more jobs like this
+Reference: 57651816
+Please note that Reed.co.uk will only ask for passport or driving licence details where necessary and through official, secure channels.
+Report this job 
+Create alerts for similar jobs
+DevOps and Security Engineer(Cyber)
+Glasgow
+Edit
+Email address
+Create alert
+By creating an alert, you agree to the Terms and conditions applicable to our service and acknowledge that your personal data will be used in accordance with our Privacy policy and you will receive emails and communications about jobs and career related topics.
+Recommended courses
+Microsoft Certified Azure Security Engineer Associate
+Online, Self-paced
+£395
+AWS CodePipeline: DevOps CI/CD Masterclass 2023
+Online, Self-paced
+£15
+DevOps Engineer Career Change Bootcamp | Fortray
+Online with live classes
+£3,999.99
+View IT security courses
+Posted by Wissen Technology
+View all jobs and profile
+JOBS
+Contact us
+Job search
+Recruiter directory
+Remote jobs
+Browse jobs
+Browse locations
+Popular searches
+Career advice
+Tax calculator
+Average salary checker
+Help
+Contact a REED office
+Sitemap
+RECRUITER
+Recruiter site
+Post a job
+CV Search
+Recruitment agencies
+Recruiter Advice
+COURSES
+Help
+Contact us
+Find a course
+View all subjects
+Discount courses
+Free courses
+Awarding body directory
+Career guides
+Advertise a course
+Courses sitemap
+MORE FROM Reed.co.uk
+About us
+Careers at Reed.co.uk
+Press office
+Corporate governance
+Modern slavery statement
+REED
+Tempzone: timesheets & holiday
+Authorise timesheets
+Reed Group Services
+Reed Specialist Recruitment
+Reed Learning
+Reed in Partnership
+Careers with REED
+James Reed - Official Site
+Podcast - James Reed: all about business
+ESG & sustainability
+Learn how Reed is leading the way in philanthropy
+Introducing our new podcast
+New
+
+James Reed: all about business
+
+Listen here
+Manage Preferences,Security, Privacy, Terms & Conditions
+
+COPYRIGHT © Reed.co.uk 2026
+
+We Value Your Privacy
+We and our 1042 partners use cookies and process your data to personalise content and ads, measure performance and improve our services. You can update or withdraw your consent at any time via Manage Preferences. See our Privacy Policy.
+We and our partners process data to provide:
+
+Use precise geolocation data. Actively scan device characteristics for identification. Store and/or access information on a device. Personalised advertising and content, advertising and content measurement, audience research and services development.
+Partner List
+
+Show Purposes
+Reject All I Accept
